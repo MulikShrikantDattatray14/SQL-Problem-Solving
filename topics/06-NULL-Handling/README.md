@@ -1,0 +1,37 @@
+# NULL Handling
+
+[Master index](../../PROBLEM-INDEX.md). Source links retain original question and solution sections; avoid viewing answers before attempting. Provisional entries require full review.
+
+## Easy
+
+10 entries.
+
+| ID | Question | Review | Historical status |
+|---|---|---|---|
+| BC-01-009 | [9.Sql Find Customer Referee](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/1.%20Intro%20to%20SQL%20and%20Advanced%20Select/9.Sql%20Find%20Customer%20Referee.md>) | Source inspected | Historical coursework reported; individual evidence pending |
+| BC-0A-019 | [19.Customer counts per region with NULLs labeled](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/A.%20PNP%20easy/19.Customer%20counts%20per%20region%20with%20NULLs%20labeled.md>) | Provisional | Historical coursework reported; individual evidence pending |
+| PNP-A091 | [Three counts, three different answers. Explain each](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/11.%20NULL%20Logic/A091.%20Three%20counts%2C%20three%20different%20answers.%20Explain%20each.md>) | Provisional | Source indexed; pending independent verification |
+| PNP-A092 | [Sort salaries descending but push NULLs to the bottom — MySQL has](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/11.%20NULL%20Logic/A092.%20Sort%20salaries%20descending%20but%20push%20NULLs%20to%20the%20bottom%20%E2%80%94%20MySQL%20has.md>) | Provisional | Source indexed; pending independent verification |
+| PNP-A093 | [Show a usable contact value from the first non-null of three colum](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/11.%20NULL%20Logic/A093.%20Show%20a%20usable%20contact%20value%20from%20the%20first%20non-null%20of%20three%20colum.md>) | Provisional | Source indexed; pending independent verification |
+| PNP-A094 | [Join two tables on a column that contains NULLs and still match th](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/11.%20NULL%20Logic/A094.%20Join%20two%20tables%20on%20a%20column%20that%20contains%20NULLs%20and%20still%20match%20th.md>) | Provisional | Source indexed; pending independent verification |
+| PNP-A095 | [Why does AVG disagree with SUM  COUNT(), and how do you make them](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/11.%20NULL%20Logic/A095.%20Why%20does%20AVG%20disagree%20with%20SUM%20%20COUNT%28%29%2C%20and%20how%20do%20you%20make%20them.md>) | Provisional | Source indexed; pending independent verification |
+| PNP-P006 | [Most expensive products that are never discounted](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/11.%20NULL%20Logic/P006.%20Most%20expensive%20products%20that%20are%20never%20discounted.md>) | Provisional | Verified reattempt |
+| PNP-P007 | [Discount amount and percentage per product](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/1.%20Intro%20to%20SQL%20and%20Advanced%20Select/P007.%20Discount%20amount%20and%20percentage%20per%20product.md>) | Source inspected | Previously solved baseline |
+| PNP-P024 | [Suppliers outside India or with no email](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/11.%20NULL%20Logic/P024.%20Suppliers%20outside%20India%20or%20with%20no%20email.md>) | Provisional | Source indexed; pending independent verification |
+
+## Medium
+
+0 entries.
+
+| ID | Question | Review | Historical status |
+|---|---|---|---|
+
+
+## Hard
+
+0 entries.
+
+| ID | Question | Review | Historical status |
+|---|---|---|---|
+
+
