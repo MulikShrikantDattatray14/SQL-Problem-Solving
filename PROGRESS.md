@@ -1,8 +1,15 @@
 # Progress
 
-- PNP indexed: 205
-- Bosscoder/archive indexed: 128 (includes one conceptual resource and 26 PNP Easy entries)
-- Unique question count: pending overlap audit
-- Newly independently solved in this repository: 0
-- Historical solutions: reconcile with original evidence; do not reset or double-count.
-- Full question and answer migration: pending private visibility and provenance review.
+- Source inventory: 333 entries (205 PNP, 128 Bosscoder/archive).
+- Candidate exercises: 332; one conceptual resource excluded.
+- Topic and provisional difficulty index: 332/332.
+- Source-inspected classifications: 20/332.
+- Remaining source inspections: 312.
+- Confirmed unique problem count: pending duplicate audit.
+- Topic indexes: 16, each with Easy/Medium/Hard sections.
+- Individual question folders: not yet created.
+- Original course questions and official solutions: linked to original source, not copied to public repository without redistribution permission.
+- Newly independently solved in this repository: 0.
+- Historical status: preserved from source register; actual learner SQL migration and verification pending.
+
+[Master index](PROBLEM-INDEX.md) · [Duplicate audit](DUPLICATE-AUDIT.md)
