@@ -4,7 +4,7 @@ Title-level candidates only unless marked source reviewed. Do not merge until re
 
 | Source A | Source B | Decision |
 |---|---|---|
-| BC-02-006 | BC-05-004 | Pending source comparison |
+| BC-02-006 | BC-05-004 | Confirmed duplicate: same schema, prompt requirements, sample and expected output. Canonical BC-02-006; retain BC-05-004 as source alias. |
 | BC-04-004 | BC-05-005 | Pending source comparison |
 | BC-05-001 | BC-08-004 | Pending source comparison |
 | BC-08-003 | BC-08-008 | Pending source comparison |
@@ -17,3 +17,7 @@ Title-level candidates only unless marked source reviewed. Do not merge until re
 | PNP-A004 | BC-01-013 | Reviewed: retain related variants; different schemas and output requirements |
 
 Excluded resource: BC-00-001 (SQL Logical Query Processing Order), not an exercise. The 26 PNP Easy archive entries remain candidates pending overlap review.
+
+| PNP-A012 | BC-07-005 | Reviewed: retain variants, different direct-report threshold, schema and output. |
+
+Known maximum unique candidate count: 331 after one confirmed duplicate; final count pending.
