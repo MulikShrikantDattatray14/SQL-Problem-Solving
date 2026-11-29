@@ -1,6 +1,6 @@
 # Advanced Business Analytics
 
-[Master index](../../PROBLEM-INDEX.md). Source links retain original question and solution sections; avoid viewing answers before attempting. Provisional entries require full review.
+[Master index](../../PROBLEM-INDEX.md). Provisional entries require source review. BC-05-004 is an alias of BC-02-006; do not count twice.
 
 ## Easy
 
@@ -12,7 +12,7 @@
 
 ## Medium
 
-15 entries.
+14 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
@@ -20,7 +20,6 @@
 | BC-07-002 | [2.Sql Grand Slam Titles](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/2.Sql%20Grand%20Slam%20Titles.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | BC-07-003 | [3.Sql Customer Who Visited But Did Not Make Any Transactions](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/3.Sql%20Customer%20Who%20Visited%20But%20Did%20Not%20Make%20Any%20Transactions.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | BC-07-004 | [4.Sql Average Time Of Process Per Machine](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/4.Sql%20Average%20Time%20Of%20Process%20Per%20Machine.md>) | Provisional | Historical coursework reported; individual evidence pending |
-| BC-07-005 | [5.Sql Managers With At Least 5 Direct Reports](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/5.Sql%20Managers%20With%20At%20Least%205%20Direct%20Reports.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | BC-07-006 | [6.Sql Average Selling Price](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/6.Sql%20Average%20Selling%20Price.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | PNP-P073 | [Category share of list-price value latest vs previous year](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/15.%20Analytics%20and%20Performance/P073.%20Category%20share%20of%20list-price%20value%20latest%20vs%20previous%20year.md>) | Provisional | Source indexed; pending independent verification |
 | PNP-P083 | [Underperforming sub-categories in the last six months](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/15.%20Analytics%20and%20Performance/P083.%20Underperforming%20sub-categories%20in%20the%20last%20six%20months.md>) | Provisional | Source indexed; pending independent verification |
