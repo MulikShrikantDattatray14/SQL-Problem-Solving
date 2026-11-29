@@ -1,0 +1,11 @@
+# SQL Problem Solving
+
+Topic-wise practice bank for 205 PNP questions and 128 indexed Bosscoder/archive entries. Initial source inventory: 333 entries, not 333 unique coding problems.
+
+- [Source inventory](SOURCE-REGISTER.md)
+- [Problem index and classification policy](PROBLEM-INDEX.md)
+- [Progress and verification](PROGRESS.md)
+- [Question folder template](templates/README.md)
+
+## Workflow
+Review exact source, classify by primary topic and Easy/Medium/Hard, retain original IDs and secondary tags, independently attempt, verify, compare official solution, save original and corrected attempts. Never invent official solutions or credit imported work as a new solve. Full paid-course content is not copied while this repository is public.
