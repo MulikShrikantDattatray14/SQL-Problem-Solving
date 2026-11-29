@@ -1,6 +1,6 @@
 # Subqueries
 
-[Master index](../../PROBLEM-INDEX.md). Source links retain original question and solution sections; avoid viewing answers before attempting. Provisional entries require full review.
+[Master index](../../PROBLEM-INDEX.md). Provisional entries require source review. BC-05-004 is an alias of BC-02-006; do not count twice.
 
 ## Easy
 
@@ -12,11 +12,12 @@
 
 ## Medium
 
-25 entries.
+26 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
 | BC-01-003 | [3.Sql Binary Tree Nodes](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/1.%20Intro%20to%20SQL%20and%20Advanced%20Select/3.Sql%20Binary%20Tree%20Nodes.md>) | Source inspected | Historical coursework reported; individual evidence pending |
+| BC-02-010 | [10.Sql Ollivander Inventory](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/2.%20Joins/10.Sql%20Ollivander%20Inventory.md>) | Source inspected | Historical coursework reported; individual evidence pending |
 | BC-06-001 | [1.Sql Students With Invalid Departments](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/6.%20SubQueries/1.Sql%20Students%20With%20Invalid%20Departments.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | BC-06-002 | [2.Sql Employees Who Manager Has Left The Company](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/6.%20SubQueries/2.Sql%20Employees%20Who%20Manager%20Has%20Left%20The%20Company.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | BC-06-003 | [3.Sql Exchange Seats](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/6.%20SubQueries/3.Sql%20Exchange%20Seats.md>) | Provisional | Historical coursework reported; individual evidence pending |
