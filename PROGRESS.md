@@ -1,15 +1,14 @@
 # Progress
 
 - Source inventory: 333 entries (205 PNP, 128 Bosscoder/archive).
-- Candidate exercises: 332; one conceptual resource excluded.
-- Topic and provisional difficulty index: 332/332.
-- Source-inspected classifications: 20/332.
-- Remaining source inspections: 312.
-- Confirmed unique problem count: pending duplicate audit.
-- Topic indexes: 16, each with Easy/Medium/Hard sections.
-- Individual question folders: not yet created.
-- Original course questions and official solutions: linked to original source, not copied to public repository without redistribution permission.
-- Newly independently solved in this repository: 0.
-- Historical status: preserved from source register; actual learner SQL migration and verification pending.
+- Candidate exercise entries: 332 (one conceptual resource excluded).
+- Confirmed duplicates: 1 alias, BC-05-004 -> BC-02-006; at most 331 unique candidates; final audit pending.
+- Source-inspected classifications: 58/332; 274 provisional.
+- All 25 original PNP JOIN questions and all 12 original Bosscoder JOIN assignments inspected; related variants also reviewed.
+- Individual PNP JOIN problem folders: 25 created. Bosscoder and other individual folders pending.
+- All 16 topic indexes exist; current classification changes synchronized.
+- Official answers: archive provenance inspected for reviewed batches; deferred original PDFs/ZIP/lecture answers not independently verified.
+- Public repository links original course material instead of republishing it.
+- Newly independently solved: 0; historical learner evidence reconciliation pending.
 
 [Master index](PROBLEM-INDEX.md) · [Duplicate audit](DUPLICATE-AUDIT.md)
