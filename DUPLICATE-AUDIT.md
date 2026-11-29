@@ -1,0 +1,19 @@
+# Duplicate and variant audit
+
+Title-level candidates only unless marked source reviewed. Do not merge until requirements, schema, constraints, output and solution restrictions match.
+
+| Source A | Source B | Decision |
+|---|---|---|
+| BC-02-006 | BC-05-004 | Pending source comparison |
+| BC-04-004 | BC-05-005 | Pending source comparison |
+| BC-05-001 | BC-08-004 | Pending source comparison |
+| BC-08-003 | BC-08-008 | Pending source comparison |
+| BC-08-006 | BC-08-007 | Pending source comparison |
+| BC-08-001 | BC-08-009 | Pending source comparison |
+| BC-01-007 | BC-08-010 | Pending source comparison |
+| BC-05-011 | BC-10-003 | Pending source comparison |
+| BC-05-012 | BC-10-004 | Pending source comparison |
+| PNP-A030 | PNP-P032 | Pending source comparison |
+| PNP-A004 | BC-01-013 | Reviewed: retain related variants; different schemas and output requirements |
+
+Excluded resource: BC-00-001 (SQL Logical Query Processing Order), not an exercise. The 26 PNP Easy archive entries remain candidates pending overlap review.
