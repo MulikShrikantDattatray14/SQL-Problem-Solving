@@ -4,7 +4,7 @@
 
 ## Easy
 
-15 entries.
+16 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
@@ -23,6 +23,7 @@
 | BC-0A-013 | [13.Top 10 products by units sold](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/A.%20PNP%20easy/13.Top%2010%20products%20by%20units%20sold.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | PNP-P002 | [Ten highest-priced products](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/1.%20Intro%20to%20SQL%20and%20Advanced%20Select/P002.%20Ten%20highest-priced%20products.md>) | Source inspected | Verified reattempt |
 | PNP-P008 | [Price band labels](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/1.%20Intro%20to%20SQL%20and%20Advanced%20Select/P008.%20Price%20band%20labels.md>) | Source inspected | Previously solved baseline |
+| BC-08-010 | [10.Sql Japanese Cities Attributes](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/8.%20Advance%20string%20functions%2C%20regex%20and%20clause/10.Sql%20Japanese%20Cities%20Attributes.md>) | Source inspected | Historical solved badge; duplicate alias of BC-01-007; archived learner SQL not independently tested |
 
 ## Medium
 
@@ -38,5 +39,4 @@
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
-
 
