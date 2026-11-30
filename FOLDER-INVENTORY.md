@@ -312,20 +312,20 @@
 | BC-07-003 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-07-003/README.md) |
 | BC-07-004 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-07-004/README.md) |
 | BC-07-006 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-07-006/README.md) |
-| PNP-P073 | Advanced-Business-Analytics | Hard | Missing | `topics/15-Advanced-Business-Analytics/Hard/PNP-P073` |
-| PNP-P083 | Advanced-Business-Analytics | Hard | Missing | `topics/15-Advanced-Business-Analytics/Hard/PNP-P083` |
-| PNP-P099 | Advanced-Business-Analytics | Expert | Missing | `topics/15-Advanced-Business-Analytics/Expert/PNP-P099` |
-| PNP-P100 | Advanced-Business-Analytics | Expert | Missing | `topics/15-Advanced-Business-Analytics/Expert/PNP-P100` |
-| PNP-X001 | Advanced-Business-Analytics | Medium | Missing | `topics/15-Advanced-Business-Analytics/Medium/PNP-X001` |
-| PNP-X002 | Advanced-Business-Analytics | Medium | Missing | `topics/15-Advanced-Business-Analytics/Medium/PNP-X002` |
-| PNP-X003 | Advanced-Business-Analytics | Hard | Missing | `topics/15-Advanced-Business-Analytics/Hard/PNP-X003` |
-| PNP-X004 | Advanced-Business-Analytics | Hard | Missing | `topics/15-Advanced-Business-Analytics/Hard/PNP-X004` |
-| PNP-X005 | Advanced-Business-Analytics | Medium | Missing | `topics/15-Advanced-Business-Analytics/Medium/PNP-X005` |
-| PNP-P062 | Advanced-Business-Analytics | Hard | Missing | `topics/15-Advanced-Business-Analytics/Hard/PNP-P062` |
-| PNP-P063 | Advanced-Business-Analytics | Hard | Missing | `topics/15-Advanced-Business-Analytics/Hard/PNP-P063` |
-| PNP-P067 | Advanced-Business-Analytics | Hard | Missing | `topics/15-Advanced-Business-Analytics/Hard/PNP-P067` |
-| PNP-P094 | Advanced-Business-Analytics | Expert | Missing | `topics/15-Advanced-Business-Analytics/Expert/PNP-P094` |
-| PNP-P098 | Advanced-Business-Analytics | Expert | Missing | `topics/15-Advanced-Business-Analytics/Expert/PNP-P098` |
+| PNP-P073 | Advanced-Business-Analytics | Hard | Present | [Open folder](topics/15-Advanced-Business-Analytics/Hard/PNP-P073/README.md) |
+| PNP-P083 | Advanced-Business-Analytics | Hard | Present | [Open folder](topics/15-Advanced-Business-Analytics/Hard/PNP-P083/README.md) |
+| PNP-P099 | Advanced-Business-Analytics | Expert | Present | [Open folder](topics/15-Advanced-Business-Analytics/Expert/PNP-P099/README.md) |
+| PNP-P100 | Advanced-Business-Analytics | Expert | Present | [Open folder](topics/15-Advanced-Business-Analytics/Expert/PNP-P100/README.md) |
+| PNP-X001 | Advanced-Business-Analytics | Medium | Present | [Open folder](topics/15-Advanced-Business-Analytics/Medium/PNP-X001/README.md) |
+| PNP-X002 | Advanced-Business-Analytics | Medium | Present | [Open folder](topics/15-Advanced-Business-Analytics/Medium/PNP-X002/README.md) |
+| PNP-X003 | Advanced-Business-Analytics | Hard | Present | [Open folder](topics/15-Advanced-Business-Analytics/Hard/PNP-X003/README.md) |
+| PNP-X004 | Advanced-Business-Analytics | Hard | Present | [Open folder](topics/15-Advanced-Business-Analytics/Hard/PNP-X004/README.md) |
+| PNP-X005 | Advanced-Business-Analytics | Medium | Present | [Open folder](topics/15-Advanced-Business-Analytics/Medium/PNP-X005/README.md) |
+| PNP-P062 | Advanced-Business-Analytics | Hard | Present | [Open folder](topics/15-Advanced-Business-Analytics/Hard/PNP-P062/README.md) |
+| PNP-P063 | Advanced-Business-Analytics | Hard | Present | [Open folder](topics/15-Advanced-Business-Analytics/Hard/PNP-P063/README.md) |
+| PNP-P067 | Advanced-Business-Analytics | Hard | Present | [Open folder](topics/15-Advanced-Business-Analytics/Hard/PNP-P067/README.md) |
+| PNP-P094 | Advanced-Business-Analytics | Expert | Present | [Open folder](topics/15-Advanced-Business-Analytics/Expert/PNP-P094/README.md) |
+| PNP-P098 | Advanced-Business-Analytics | Expert | Present | [Open folder](topics/15-Advanced-Business-Analytics/Expert/PNP-P098/README.md) |
 | BC-02-005 | Query-Optimisation-and-Data-Modification | Easy | Missing | `topics/16-Query-Optimisation-and-Data-Modification/Easy/BC-02-005` |
 | PNP-A087 | Query-Optimisation-and-Data-Modification | Hard | Missing | `topics/16-Query-Optimisation-and-Data-Modification/Hard/PNP-A087` |
 | PNP-P096 | Query-Optimisation-and-Data-Modification | Expert | Missing | `topics/16-Query-Optimisation-and-Data-Modification/Expert/PNP-P096` |
@@ -409,3 +409,7 @@ Parent tree audit confirmed 285 canonical folders. Created all eight canonical G
 ## Batch 13
 
 Parent tree audit confirmed 293 canonical folders. Created all 15 canonical Data Quality and Deduplication question folders in master-index order. Data Quality and Deduplication: 15/15, none missing. Overall: 308/326, 18 missing. No existing question files changed or new solves credited.
+
+## Batch 14
+
+Parent tree audit confirmed 308 canonical folders. Created all 14 canonical Advanced Business Analytics question folders in master-index order. Advanced Business Analytics: 14/14, none missing. Overall: 322/326, 4 missing. No existing question files changed or new solves credited.
