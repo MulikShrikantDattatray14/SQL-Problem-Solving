@@ -50,7 +50,7 @@
 
 ## Medium
 
-29 entries.
+31 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
@@ -83,6 +83,8 @@
 | PNP-P059 | [Basket size by month](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/4.%20Aggregation/P059.%20Basket%20size%20by%20month.md>) | Source inspected | Source indexed; pending independent verification |
 | BC-05-003 | [3.Sql Confirmation Rate](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/3.Sql%20Confirmation%20Rate.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 | BC-05-006 | [6.Sql Customers Who Bought A And B But Not C](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/6.Sql%20Customers%20Who%20Bought%20A%20And%20B%20But%20Not%20C.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-05-009 | [9.Sql Number Of Calls Between Two Persons](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/9.Sql%20Number%20Of%20Calls%20Between%20Two%20Persons.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-05-010 | [10.Sql Countries Where You Can Safely Invest In](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/10.Sql%20Countries%20Where%20You%20Can%20Safely%20Invest%20In.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 
 ## Hard
 
