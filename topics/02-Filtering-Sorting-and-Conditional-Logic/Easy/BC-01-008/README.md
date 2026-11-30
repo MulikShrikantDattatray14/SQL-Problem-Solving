@@ -14,3 +14,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `84a72a915e646a7f591de76d162b86b5da8be0fb`.
+- Recorded solved badge 2026-10-26; SQLite and SQL Server submissions present. No official solution supplied in archive.
+- Static review: Both predicates required; strict population boundary excludes equality and NULL population.
+- Source link, primary topic and reviewer-estimated Easy rating checked. No independent execution or new learner solve credited.
