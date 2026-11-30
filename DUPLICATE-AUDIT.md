@@ -6,7 +6,7 @@ Title-level candidates only unless marked source reviewed. Do not merge until re
 |---|---|---|
 | BC-02-006 | BC-05-004 | Confirmed duplicate: same schema, prompt requirements, sample and expected output. Canonical BC-02-006; retain BC-05-004 as source alias. |
 | BC-04-004 | BC-05-005 | Confirmed duplicate: identical schema, constraints, first-order immediate percentage, sample and output. Canonical BC-04-004; BC-05-005 retained as alias. |
-| BC-05-001 | BC-08-004 | Pending source comparison |
+| BC-05-001 | BC-08-004 | Source reviewed: retain related variants; same schema, metrics and example, but BC-05-001 requires query_name ordering while BC-08-004 permits any order. Archived alternate approaches retained. |
 | BC-08-003 | BC-08-008 | Pending source comparison |
 | BC-08-006 | BC-08-007 | Pending source comparison |
 | BC-08-001 | BC-08-009 | Pending source comparison |
