@@ -157,8 +157,8 @@
 | BC-06-001 | Subqueries | Easy | Present | [Open folder](topics/07-Subqueries/Easy/BC-06-001/README.md) |
 | BC-06-002 | Subqueries | Easy | Present | [Open folder](topics/07-Subqueries/Easy/BC-06-002/README.md) |
 | PNP-A036 | Subqueries | Easy | Present | [Open folder](topics/07-Subqueries/Easy/PNP-A036/README.md) |
-| BC-01-003 | Subqueries | Medium | Missing | `topics/07-Subqueries/Medium/BC-01-003` |
-| BC-02-010 | Subqueries | Medium | Missing | `topics/07-Subqueries/Medium/BC-02-010` |
+| BC-01-003 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/BC-01-003/README.md) |
+| BC-02-010 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/BC-02-010/README.md) |
 | BC-06-003 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/BC-06-003/README.md) |
 | BC-06-006 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/BC-06-006/README.md) |
 | PNP-A002 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/PNP-A002/README.md) |
@@ -369,3 +369,7 @@ Parent tree audit confirmed 164 canonical folders. Created all 14 canonical Stri
 ## Batch 5
 
 Parent tree audit confirmed 178 canonical folders. Created all 10 canonical NULL Handling folders. NULL Handling: 10/10, none missing. Overall: 188/326, 138 missing. No existing question files changed or new solves credited.
+
+## Batch 6
+
+Parent tree audit confirmed 188 canonical folders. Created the two remaining canonical Subquery folders. Subqueries: 25/25, none missing. Overall: 190/326, 136 missing. No existing question files changed or new solves credited.
