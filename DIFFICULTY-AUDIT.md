@@ -444,3 +444,31 @@ All 14 archived records carry an explicit UNRATED badge. Preserve that provenanc
 | BC-09-014 | Medium | Medium | Archive UNRATED; retained reviewer estimate |
 
 11 Medium and 3 Hard estimates, no rating changes. 302/332 difficulty records reconciled; 30 remain.
+
+## Bosscoder — batch 10 (BC-10-001–BC-10-004)
+
+All four archived records carry an explicit UNRATED badge. Retain current reviewer estimates, not provider ratings. Original class materials not independently verified.
+
+| ID | Previous index | Reconciled | Provenance |
+|---|---|---|---|
+| BC-10-001 | Medium | Medium | Archive UNRATED; retained reviewer estimate |
+| BC-10-002 | Medium | Medium | Archive UNRATED; retained reviewer estimate |
+| BC-10-003 | Hard | Hard | Archive UNRATED; retained reviewer estimate |
+| BC-10-004 | Hard | Hard | Archive UNRATED; retained reviewer estimate |
+
+2 Medium, 2 Hard; no rating changes.
+
+## Regular Bosscoder cumulative verification
+
+All 101 expected IDs appear exactly once in both master and audit, with matching ratings. Distribution: {"Easy":58,"Medium":36,"Hard":7}. 100 archived UNRATED records retain reviewer estimates; one archived MEDIUM badge (BC-07-002) retains unverified provider provenance. No rating changes across regular Bosscoder batches.
+
+| Alias | Canonical ID | Alias rating | Canonical rating |
+|---|---|---|---|
+| BC-05-004 | BC-02-006 | Easy | Easy |
+| BC-05-005 | BC-04-004 | Medium | Medium |
+| BC-05-011 | BC-10-003 | Hard | Hard |
+| BC-05-012 | BC-10-004 | Hard | Hard |
+| BC-08-008 | BC-08-003 | Easy | Easy |
+| BC-08-010 | BC-01-007 | Easy | Easy |
+
+All six known alias pairs match. 306/332 difficulty records reconciled; 26 archived exercises remain.
