@@ -207,7 +207,7 @@
 | BC-09-004 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/BC-09-004/README.md) |
 | BC-09-005 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/BC-09-005/README.md) |
 | BC-09-006 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/BC-09-006/README.md) |
-| BC-09-007 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/BC-09-007` |
+| BC-09-007 | Gaps-and-Islands | Hard | Present | [Open folder](topics/13-Gaps-and-Islands/Hard/BC-09-007/README.md) |
 | BC-09-008 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/BC-09-008/README.md) |
 | BC-09-009 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/BC-09-009/README.md) |
 | BC-09-011 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/BC-09-011/README.md) |
@@ -267,7 +267,7 @@
 | PNP-A049 | Recursive-CTEs | Medium | Present | [Open folder](topics/11-Recursive-CTEs/Medium/PNP-A049/README.md) |
 | PNP-A050 | Recursive-CTEs | Hard | Present | [Open folder](topics/11-Recursive-CTEs/Hard/PNP-A050/README.md) |
 | BC-10-003 | Window-Functions | Hard | Present | [Open folder](topics/10-Window-Functions/Hard/BC-10-003/README.md) |
-| BC-10-004 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/BC-10-004` |
+| BC-10-004 | Gaps-and-Islands | Hard | Present | [Open folder](topics/13-Gaps-and-Islands/Hard/BC-10-004/README.md) |
 | PNP-A048 | Recursive-CTEs | Hard | Present | [Open folder](topics/11-Recursive-CTEs/Hard/PNP-A048/README.md) |
 | PNP-P005 | Date-and-Time | Easy | Present | [Open folder](topics/12-Date-and-Time/Easy/PNP-P005/README.md) |
 | PNP-A096 | Date-and-Time | Medium | Present | [Open folder](topics/12-Date-and-Time/Medium/PNP-A096/README.md) |
@@ -286,12 +286,12 @@
 | PNP-P075 | Date-and-Time | Hard | Present | [Open folder](topics/12-Date-and-Time/Hard/PNP-P075/README.md) |
 | PNP-P085 | Date-and-Time | Hard | Present | [Open folder](topics/12-Date-and-Time/Hard/PNP-P085/README.md) |
 | PNP-P091 | Date-and-Time | Expert | Present | [Open folder](topics/12-Date-and-Time/Expert/PNP-P091/README.md) |
-| PNP-A080 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/PNP-A080` |
-| PNP-A082 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/PNP-A082` |
-| PNP-A081 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/PNP-A081` |
-| PNP-A083 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/PNP-A083` |
-| PNP-A084 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/PNP-A084` |
-| PNP-P065 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/PNP-P065` |
+| PNP-A080 | Gaps-and-Islands | Hard | Present | [Open folder](topics/13-Gaps-and-Islands/Hard/PNP-A080/README.md) |
+| PNP-A082 | Gaps-and-Islands | Hard | Present | [Open folder](topics/13-Gaps-and-Islands/Hard/PNP-A082/README.md) |
+| PNP-A081 | Gaps-and-Islands | Hard | Present | [Open folder](topics/13-Gaps-and-Islands/Hard/PNP-A081/README.md) |
+| PNP-A083 | Gaps-and-Islands | Hard | Present | [Open folder](topics/13-Gaps-and-Islands/Hard/PNP-A083/README.md) |
+| PNP-A084 | Gaps-and-Islands | Hard | Present | [Open folder](topics/13-Gaps-and-Islands/Hard/PNP-A084/README.md) |
+| PNP-P065 | Gaps-and-Islands | Hard | Present | [Open folder](topics/13-Gaps-and-Islands/Hard/PNP-P065/README.md) |
 | PNP-A085 | Data-Quality-and-Deduplication | Easy | Missing | `topics/14-Data-Quality-and-Deduplication/Easy/PNP-A085` |
 | PNP-A086 | Data-Quality-and-Deduplication | Medium | Missing | `topics/14-Data-Quality-and-Deduplication/Medium/PNP-A086` |
 | PNP-A088 | Data-Quality-and-Deduplication | Hard | Missing | `topics/14-Data-Quality-and-Deduplication/Hard/PNP-A088` |
@@ -401,3 +401,7 @@ Parent tree audit confirmed 261 canonical folders. Created all seven canonical R
 ## Batch 11
 
 Parent tree audit confirmed 268 canonical folders. Created all 17 canonical Date and Time question folders in master-index order. Date and Time: 17/17, none missing. Overall: 285/326, 41 missing. No existing question files changed or new solves credited.
+
+## Batch 12
+
+Parent tree audit confirmed 285 canonical folders. Created all eight canonical Gaps and Islands question folders in master-index order. Gaps and Islands: 8/8, none missing. Overall: 293/326, 33 missing. No existing question files changed or new solves credited.
