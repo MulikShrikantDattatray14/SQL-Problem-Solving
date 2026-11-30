@@ -2,6 +2,8 @@
 
 [Master index](../../PROBLEM-INDEX.md). Provisional entries require source review. BC-05-005 is a source alias of BC-04-004, not a separate exercise. Historical SQL is not independently verified.
 
+Difficulty provenance: PNP-A016, PNP-A017, PNP-A018, PNP-A019, PNP-A020, PNP-A021, PNP-A022, PNP-A023, PNP-A024, PNP-A025 use individually checked archived practice estimates, not original-course difficulty ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
+
 ## Easy
 
 44 entries.

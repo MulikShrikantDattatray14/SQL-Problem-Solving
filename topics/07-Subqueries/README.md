@@ -2,6 +2,8 @@
 
 [Master index](../../PROBLEM-INDEX.md). Provisional entries require source review. No learner completion credited.
 
+Difficulty provenance: PNP-A002 use individually checked archived practice estimates, not original-course difficulty ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
+
 ## Easy
 
 3 entries.

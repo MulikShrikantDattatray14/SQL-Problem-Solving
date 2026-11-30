@@ -4,6 +4,8 @@
 
 Confirmed duplicate source aliases are retained for traceability, not counted as distinct practice problems.
 
+Difficulty provenance: PNP-A003, PNP-A015 use individually checked archived practice estimates, not original-course difficulty ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
+
 ## Easy
 
 1 entries.
