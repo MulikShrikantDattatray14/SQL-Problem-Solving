@@ -16,4 +16,4 @@ Review exact source, classify by primary topic and Easy/Medium/Hard, retain orig
 - [Duplicate and variant audit](DUPLICATE-AUDIT.md)
 - [Current progress and remaining source verification](PROGRESS.md)
 
-20 classifications have been inspected against source documents; 312 remain provisional. All 16 topic indexes contain Easy, Medium and Hard sections. The public repository links to existing source material rather than republishing unlicensed course content.
+121 classifications have been inspected against archived source documents; 211 remain provisional. See PROGRESS.md for current counts. All 16 topic indexes contain Easy, Medium and Hard sections. The public repository links to existing source material rather than republishing unlicensed course content.
