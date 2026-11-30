@@ -37,7 +37,7 @@
 
 ## Medium
 
-15 entries.
+16 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
@@ -56,6 +56,7 @@
 | PNP-P039 | [Categories with no products, and categories with products but no s](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/2.%20Joins/P039.%20Categories%20with%20no%20products%2C%20and%20categories%20with%20products%20but%20no%20s.md>) | Source inspected | Source indexed; pending independent verification |
 | PNP-P046 | [Same-brand products where one costs at least twice the other](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/2.%20Joins/P046.%20Same-brand%20products%20where%20one%20costs%20at%20least%20twice%20the%20other.md>) | Source inspected | Source indexed; pending independent verification |
 | PNP-P053 | [Thirty-day sign-up to purchase conversion by country](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/2.%20Joins/P053.%20Thirty-day%20sign-up%20to%20purchase%20conversion%20by%20country.md>) | Source inspected | Source indexed; pending independent verification |
+| BC-05-008 | [8.Sql Evaluate Boolean Expressions](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/8.Sql%20Evaluate%20Boolean%20Expressions.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 
 ## Hard
 
@@ -65,4 +66,3 @@
 |---|---|---|---|
 | PNP-P070 | [Sub-categories most often bought together](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/2.%20Joins/P070.%20Sub-categories%20most%20often%20bought%20together.md>) | Source inspected | Source indexed; pending independent verification |
 | PNP-P077 | [Single-source products and the value at risk](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/2.%20Joins/P077.%20Single-source%20products%20and%20the%20value%20at%20risk.md>) | Source inspected | Source indexed; pending independent verification |
-
