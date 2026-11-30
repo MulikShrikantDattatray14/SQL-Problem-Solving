@@ -2,7 +2,7 @@
 
 - Source inventory: 333 entries (205 PNP, 101 regular Bosscoder exercises, 26 archive exercises, one conceptual resource).
 - Candidate exercise entries: 332; at most 326 unique after six confirmed duplicate aliases: BC-05-004 -> BC-02-006, BC-05-005 -> BC-04-004, BC-05-011 -> BC-10-003, BC-05-012 -> BC-10-004, BC-08-008 -> BC-08-003, BC-08-010 -> BC-01-007. Final duplicate audit pending.
-- Source-inspected classifications: 310/332 (205 PNP, 105 Bosscoder/archive); 22 provisional.
+- Source-inspected classifications: 315/332 (205 PNP, 110 Bosscoder/archive); 17 provisional.
 - Original PNP JOIN, Sorting/Grouping, Aggregation and Subquery categories (25, 13, 20 and 21 records) and Bosscoder corresponding categories (12, 11, 10 and 6 records) reviewed. Some source-category records reclassified under different primary topics.
 - Individual problem folders: 59 recorded created (25 PNP JOIN, 7 Bosscoder aggregation, 21 PNP subquery-category records, 6 Bosscoder subquery-category records); full folder read-back and canonical index links pending.
 - Bosscoder CTE assignment source records fully inspected; later recursive-CTE duplicate versions also reviewed. Difficulty is reviewer-estimated where source is unrated.
@@ -34,5 +34,7 @@
 - Official answers: archived provenance reviewed for inspected records; deferred original course answer materials not independently verified. Bosscoder subquery records contain archived SQLite submissions but no supplied official solutions.
 - Public repository links original course material rather than republishing without permission.
 - New independent learner solves: 0. Historical learner submissions require separate reconciliation and execution verification.
+
+- Bosscoder archive JOIN batch: BC-0A-010, 011, 015, 016, 021 inspected; all source-rated Easy, recorded solved 2026-10-13, archived SQLite and SQL Server learner queries and sections labeled Official solution; original provider provenance not independently established. All five report illustrative SQLite execution, not independently rerun. Checks: 010 inner join excludes empty genres and grouping by ID/name; 011 assigned rep guarantee and name concatenation; 015/016 inner joins assume matching foreign keys to preserve all orders/products; 021 anti-join learner tests TrackId while reference tests PlaylistId (equivalent only if TrackId non-null for matches). Retain existing JOIN taxonomy; 010 also aggregation. Images not separately inspected. No new learner solves or folders.
 
 [Master index](PROBLEM-INDEX.md) · [Duplicate audit](DUPLICATE-AUDIT.md)
