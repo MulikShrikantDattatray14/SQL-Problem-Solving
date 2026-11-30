@@ -10,6 +10,8 @@ Difficulty provenance: BC-02-001, BC-02-002, BC-02-003, BC-02-004, BC-02-006, BC
 
 Difficulty provenance: BC-05-004, BC-05-008 are explicitly UNRATED in archived source records; current index ratings are retained reviewer estimates, not provider ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
 
+Difficulty provenance: BC-07-003, BC-07-004, BC-07-005, BC-07-006 are explicitly UNRATED in archived source records; current index ratings are retained reviewer estimates, not provider ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
+
 ## Easy
 
 29 entries.
