@@ -124,16 +124,16 @@
 | PNP-P052 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P052/README.md) |
 | PNP-P054 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P054/README.md) |
 | PNP-P055 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P055/README.md) |
-| PNP-P059 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P059` |
-| PNP-P084 | GROUP-BY-and-Aggregation | Hard | Missing | `topics/04-GROUP-BY-and-Aggregation/Hard/PNP-P084` |
+| PNP-P059 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P059/README.md) |
+| PNP-P084 | GROUP-BY-and-Aggregation | Hard | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Hard/PNP-P084/README.md) |
 | BC-01-012 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-01-012` |
 | BC-08-001 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-001` |
 | BC-08-002 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-002` |
-| BC-08-003 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-08-003` |
-| BC-08-004 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-08-004` |
+| BC-08-003 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-08-003/README.md) |
+| BC-08-004 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-08-004/README.md) |
 | BC-08-005 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-005` |
-| BC-08-006 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-08-006` |
-| BC-08-007 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-08-007` |
+| BC-08-006 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-08-006/README.md) |
+| BC-08-007 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-08-007/README.md) |
 | BC-08-009 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-009` |
 | BC-08-011 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-011` |
 | BC-08-012 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-012` |
@@ -179,14 +179,14 @@
 | PNP-A038 | Subqueries | Hard | Present | [Open folder](topics/07-Subqueries/Hard/PNP-A038/README.md) |
 | PNP-A078 | Subqueries | Hard | Present | [Open folder](topics/07-Subqueries/Hard/PNP-A078/README.md) |
 | PNP-P080 | Subqueries | Hard | Present | [Open folder](topics/07-Subqueries/Hard/PNP-P080/README.md) |
-| BC-05-001 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-05-001` |
-| BC-05-002 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-05-002` |
-| BC-05-003 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-003` |
-| BC-05-006 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-006` |
+| BC-05-001 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-05-001/README.md) |
+| BC-05-002 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-05-002/README.md) |
+| BC-05-003 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-003/README.md) |
+| BC-05-006 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-006/README.md) |
 | BC-05-007 | Set-Operations | Medium | Missing | `topics/09-Set-Operations/Medium/BC-05-007` |
 | BC-05-008 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/BC-05-008/README.md) |
-| BC-05-009 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-009` |
-| BC-05-010 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-010` |
+| BC-05-009 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-009/README.md) |
+| BC-05-010 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-010/README.md) |
 | PNP-A040 | CTEs | Medium | Missing | `topics/08-CTEs/Medium/PNP-A040` |
 | PNP-A041 | CTEs | Medium | Missing | `topics/08-CTEs/Medium/PNP-A041` |
 | PNP-A043 | CTEs | Medium | Missing | `topics/08-CTEs/Medium/PNP-A043` |
@@ -307,7 +307,7 @@
 | PNP-P093 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P093` |
 | PNP-P095 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P095` |
 | PNP-P086 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P086` |
-| BC-07-001 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-07-001` |
+| BC-07-001 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-07-001/README.md) |
 | BC-07-002 | Set-Operations | Medium | Missing | `topics/09-Set-Operations/Medium/BC-07-002` |
 | BC-07-003 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-07-003/README.md) |
 | BC-07-004 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-07-004/README.md) |
@@ -357,3 +357,7 @@ Parent tree audit confirmed 101 canonical folders, including four added by inter
 ## Batch 3B
 
 Parent tree audit confirmed 126 canonical folders. Created next 25 missing Aggregation folders in master-index order. Aggregation: 61/74 canonical folders, 13 missing. Overall: 151/326, 175 missing. No existing question files changed or new solves credited.
+
+## Batch 3C
+
+Parent tree audit confirmed 151 canonical folders. Created all 13 remaining Aggregation folders in master-index order. Aggregation: 74/74 canonical folders, none missing; two confirmed aliases remain mapped to canonical IDs. Overall: 164/326, 162 missing. No existing question files changed or new solves credited.
