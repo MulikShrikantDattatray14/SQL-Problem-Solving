@@ -187,13 +187,13 @@
 | BC-05-008 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/BC-05-008/README.md) |
 | BC-05-009 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-009/README.md) |
 | BC-05-010 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-010/README.md) |
-| PNP-A040 | CTEs | Medium | Missing | `topics/08-CTEs/Medium/PNP-A040` |
-| PNP-A041 | CTEs | Medium | Missing | `topics/08-CTEs/Medium/PNP-A041` |
-| PNP-A043 | CTEs | Medium | Missing | `topics/08-CTEs/Medium/PNP-A043` |
-| PNP-A044 | CTEs | Medium | Missing | `topics/08-CTEs/Medium/PNP-A044` |
-| PNP-A045 | CTEs | Medium | Missing | `topics/08-CTEs/Medium/PNP-A045` |
-| PNP-P030 | CTEs | Medium | Missing | `topics/08-CTEs/Medium/PNP-P030` |
-| PNP-A042 | CTEs | Hard | Missing | `topics/08-CTEs/Hard/PNP-A042` |
+| PNP-A040 | CTEs | Medium | Present | [Open folder](topics/08-CTEs/Medium/PNP-A040/README.md) |
+| PNP-A041 | CTEs | Medium | Present | [Open folder](topics/08-CTEs/Medium/PNP-A041/README.md) |
+| PNP-A043 | CTEs | Medium | Present | [Open folder](topics/08-CTEs/Medium/PNP-A043/README.md) |
+| PNP-A044 | CTEs | Medium | Present | [Open folder](topics/08-CTEs/Medium/PNP-A044/README.md) |
+| PNP-A045 | CTEs | Medium | Present | [Open folder](topics/08-CTEs/Medium/PNP-A045/README.md) |
+| PNP-P030 | CTEs | Medium | Present | [Open folder](topics/08-CTEs/Medium/PNP-P030/README.md) |
+| PNP-A042 | CTEs | Hard | Present | [Open folder](topics/08-CTEs/Hard/PNP-A042/README.md) |
 | BC-01-004 | Set-Operations | Easy | Missing | `topics/09-Set-Operations/Easy/BC-01-004` |
 | BC-06-004 | Set-Operations | Medium | Present | [Open folder](topics/09-Set-Operations/Medium/BC-06-004/README.md) |
 | BC-06-005 | Set-Operations | Medium | Present | [Open folder](topics/09-Set-Operations/Medium/BC-06-005/README.md) |
@@ -373,3 +373,7 @@ Parent tree audit confirmed 178 canonical folders. Created all 10 canonical NULL
 ## Batch 6
 
 Parent tree audit confirmed 188 canonical folders. Created the two remaining canonical Subquery folders. Subqueries: 25/25, none missing. Overall: 190/326, 136 missing. No existing question files changed or new solves credited.
+
+## Batch 7
+
+Parent tree audit confirmed 190 canonical folders. Created all seven canonical CTE question folders. CTEs: 7/7, none missing. Overall: 197/326, 129 missing. No existing question files changed or new solves credited.
