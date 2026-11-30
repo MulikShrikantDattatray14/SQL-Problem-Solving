@@ -266,3 +266,25 @@ All five archived question records explicitly state that the bundle assigns no d
 ## PNP cumulative verification
 
 All 205 expected IDs appear exactly once in both audit and master index, and ratings agree. Distribution: {"Easy":44,"Medium":102,"Hard":44,"Expert":15}. Total corrections: 46; 205/332 difficulty records reconciled, 127 remaining. Practical ratings are archived source-assigned labels; Advanced and Extra are archived estimates. Original materials not independently verified.
+
+## Bosscoder — batch 1 (BC-01-001–BC-01-013)
+
+All 13 archived records carry an explicit UNRATED badge. Preserve that provenance and retain current index practice estimates; do not treat them as source-assigned ratings. No original course material independently reopened.
+
+| ID | Previous index | Reconciled | Provenance |
+|---|---|---|---|
+| BC-01-001 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-01-002 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-01-003 | Medium | Medium | Archive UNRATED; retained reviewer estimate |
+| BC-01-004 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-01-005 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-01-006 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-01-007 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-01-008 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-01-009 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-01-010 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-01-011 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-01-012 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-01-013 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+
+12 Easy and 1 Medium estimates, no rating changes. 218/332 difficulty records reconciled; 114 remain.
