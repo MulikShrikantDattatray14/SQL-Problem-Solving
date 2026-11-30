@@ -183,7 +183,7 @@
 | BC-05-002 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-05-002/README.md) |
 | BC-05-003 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-003/README.md) |
 | BC-05-006 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-006/README.md) |
-| BC-05-007 | Set-Operations | Medium | Missing | `topics/09-Set-Operations/Medium/BC-05-007` |
+| BC-05-007 | Set-Operations | Medium | Present | [Open folder](topics/09-Set-Operations/Medium/BC-05-007/README.md) |
 | BC-05-008 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/BC-05-008/README.md) |
 | BC-05-009 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-009/README.md) |
 | BC-05-010 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-010/README.md) |
@@ -194,11 +194,11 @@
 | PNP-A045 | CTEs | Medium | Present | [Open folder](topics/08-CTEs/Medium/PNP-A045/README.md) |
 | PNP-P030 | CTEs | Medium | Present | [Open folder](topics/08-CTEs/Medium/PNP-P030/README.md) |
 | PNP-A042 | CTEs | Hard | Present | [Open folder](topics/08-CTEs/Hard/PNP-A042/README.md) |
-| BC-01-004 | Set-Operations | Easy | Missing | `topics/09-Set-Operations/Easy/BC-01-004` |
+| BC-01-004 | Set-Operations | Easy | Present | [Open folder](topics/09-Set-Operations/Easy/BC-01-004/README.md) |
 | BC-06-004 | Set-Operations | Medium | Present | [Open folder](topics/09-Set-Operations/Medium/BC-06-004/README.md) |
 | BC-06-005 | Set-Operations | Medium | Present | [Open folder](topics/09-Set-Operations/Medium/BC-06-005/README.md) |
 | PNP-A007 | Set-Operations | Medium | Present | [Open folder](topics/09-Set-Operations/Medium/PNP-A007/README.md) |
-| PNP-A026 | Set-Operations | Medium | Missing | `topics/09-Set-Operations/Medium/PNP-A026` |
+| PNP-A026 | Set-Operations | Medium | Present | [Open folder](topics/09-Set-Operations/Medium/PNP-A026/README.md) |
 | PNP-P057 | Set-Operations | Medium | Present | [Open folder](topics/09-Set-Operations/Medium/PNP-P057/README.md) |
 | BC-0A-026 | Window-Functions | Easy | Missing | `topics/10-Window-Functions/Easy/BC-0A-026` |
 | BC-09-001 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-001` |
@@ -308,7 +308,7 @@
 | PNP-P095 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P095` |
 | PNP-P086 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P086` |
 | BC-07-001 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-07-001/README.md) |
-| BC-07-002 | Set-Operations | Medium | Missing | `topics/09-Set-Operations/Medium/BC-07-002` |
+| BC-07-002 | Set-Operations | Medium | Present | [Open folder](topics/09-Set-Operations/Medium/BC-07-002/README.md) |
 | BC-07-003 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-07-003/README.md) |
 | BC-07-004 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-07-004/README.md) |
 | BC-07-006 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-07-006/README.md) |
@@ -377,3 +377,7 @@ Parent tree audit confirmed 188 canonical folders. Created the two remaining can
 ## Batch 7
 
 Parent tree audit confirmed 190 canonical folders. Created all seven canonical CTE question folders. CTEs: 7/7, none missing. Overall: 197/326, 129 missing. No existing question files changed or new solves credited.
+
+## Batch 8
+
+Parent tree audit confirmed 197 canonical folders. Created the four remaining canonical Set Operations question folders. Set Operations: 8/8, none missing. Overall: 201/326, 125 missing. No existing question files changed or new solves credited.
