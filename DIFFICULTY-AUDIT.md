@@ -472,3 +472,25 @@ All 101 expected IDs appear exactly once in both master and audit, with matching
 | BC-08-010 | BC-01-007 | Easy | Easy |
 
 All six known alias pairs match. 306/332 difficulty records reconciled; 26 archived exercises remain.
+
+## Additional archive — batch 1 (BC-0A-001–BC-0A-013)
+
+All 13 archived records carry explicit EASY badges. Preserve these badges without claiming independent confirmation of provider provenance. Original question images and provider materials not independently verified. Existing primary topics, source links and historical statuses retained.
+
+| ID | Previous index | Reconciled | Provenance |
+|---|---|---|---|
+| BC-0A-001 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-002 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-003 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-004 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-005 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-006 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-007 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-008 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-009 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-010 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-011 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-012 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-013 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+
+13 Easy, no rating changes. 319/332 difficulty records reconciled; 13 remain.
