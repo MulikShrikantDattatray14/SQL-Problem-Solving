@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-11-30
+
+- Archived source blob: `ff4daccbae10d314223aaf2ca9f079701e7674db`.
+- Archived solved badge dated 2026-10-26; SQLite and SQL Server submissions present. Archive attributes matching reference SQL to supplied handout; handout not independently available in this review. Static review: composite key avoids duplicate IDs; strict positive threshold matches requirement.
+- Source link and folder topic/difficulty checked against master index. Static inspection only; no independent execution or new learner solve credited.
