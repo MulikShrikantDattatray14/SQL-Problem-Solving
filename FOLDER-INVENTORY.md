@@ -96,34 +96,34 @@
 | PNP-P012 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P012/README.md) |
 | PNP-P013 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P013/README.md) |
 | PNP-P014 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P014/README.md) |
-| PNP-P021 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P021` |
-| PNP-P022 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P022` |
-| PNP-P025 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P025` |
-| BC-03-004 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/BC-03-004` |
-| BC-03-005 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/BC-03-005` |
-| BC-03-010 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/BC-03-010` |
+| PNP-P021 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P021/README.md) |
+| PNP-P022 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P022/README.md) |
+| PNP-P025 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P025/README.md) |
+| BC-03-004 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-03-004/README.md) |
+| BC-03-005 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-03-005/README.md) |
+| BC-03-010 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-03-010/README.md) |
 | BC-04-004 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-04-004/README.md) |
 | BC-04-005 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-04-005/README.md) |
 | BC-04-006 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-04-006/README.md) |
-| PNP-A017 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A017` |
-| PNP-A018 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A018` |
-| PNP-A019 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A019` |
-| PNP-A021 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A021` |
-| PNP-A022 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A022` |
-| PNP-A023 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A023` |
-| PNP-A024 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A024` |
-| PNP-A025 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A025` |
-| PNP-A027 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A027` |
-| PNP-A039 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A039` |
-| PNP-P035 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P035` |
-| PNP-P036 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P036` |
-| PNP-P047 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P047` |
-| PNP-P048 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P048` |
-| PNP-P050 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P050` |
-| PNP-P051 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P051` |
-| PNP-P052 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P052` |
-| PNP-P054 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P054` |
-| PNP-P055 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P055` |
+| PNP-A017 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A017/README.md) |
+| PNP-A018 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A018/README.md) |
+| PNP-A019 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A019/README.md) |
+| PNP-A021 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A021/README.md) |
+| PNP-A022 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A022/README.md) |
+| PNP-A023 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A023/README.md) |
+| PNP-A024 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A024/README.md) |
+| PNP-A025 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A025/README.md) |
+| PNP-A027 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A027/README.md) |
+| PNP-A039 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A039/README.md) |
+| PNP-P035 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P035/README.md) |
+| PNP-P036 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P036/README.md) |
+| PNP-P047 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P047/README.md) |
+| PNP-P048 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P048/README.md) |
+| PNP-P050 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P050/README.md) |
+| PNP-P051 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P051/README.md) |
+| PNP-P052 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P052/README.md) |
+| PNP-P054 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P054/README.md) |
+| PNP-P055 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P055/README.md) |
 | PNP-P059 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P059` |
 | PNP-P084 | GROUP-BY-and-Aggregation | Hard | Missing | `topics/04-GROUP-BY-and-Aggregation/Hard/PNP-P084` |
 | BC-01-012 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-01-012` |
@@ -353,3 +353,7 @@ Parent tree audit: 76 folders, 250 missing. Added 21 canonical JOIN folders; 25 
 ## Batch 3A
 
 Parent tree audit confirmed 101 canonical folders, including four added by intervening commit. Created first 25 missing Aggregation folders in master-index order. Aggregation: 36/74 canonical folders, 38 missing. Overall: 126/326, 200 missing. No existing question files changed or new solves credited.
+
+## Batch 3B
+
+Parent tree audit confirmed 126 canonical folders. Created next 25 missing Aggregation folders in master-index order. Aggregation: 61/74 canonical folders, 13 missing. Overall: 151/326, 175 missing. No existing question files changed or new solves credited.
