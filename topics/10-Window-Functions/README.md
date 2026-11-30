@@ -2,6 +2,8 @@
 
 [Master index](../../PROBLEM-INDEX.md). Source links retain original question and solution sections; avoid viewing answers before attempting. Provisional entries require full review.
 
+Confirmed duplicate source aliases are retained for traceability, not counted as distinct practice problems.
+
 ## Easy
 
 1 entries.
@@ -73,13 +75,14 @@
 
 ## Hard
 
-5 entries.
+7 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
+| BC-05-011 | [11.Sql Find The Quiet Students In All Exams](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/11.Sql%20Find%20The%20Quiet%20Students%20In%20All%20Exams.md>) | Source inspected | Historical unsolved in this archive; duplicate alias of BC-10-003; later archived learner SQL not independently tested |
 | BC-09-010 | [10.Sql Consecutive Available Seats](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/9.%20Windowing%20Functions/10.Sql%20Consecutive%20Available%20Seats.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | PNP-A054 | [Percentile position of each salary within the company](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/9.%20Windowing%20Functions/A054.%20Percentile%20position%20of%20each%20salary%20within%20the%20company.md>) | Provisional | Source indexed; pending independent verification |
 | PNP-A059 | [Days between each customer's consecutive orders](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/9.%20Windowing%20Functions/A059.%20Days%20between%20each%20customer%27s%20consecutive%20orders.md>) | Provisional | Source indexed; pending independent verification |
 | PNP-A072 | [Median salary — MySQL has no MEDIAN function](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/9.%20Windowing%20Functions/A072.%20Median%20salary%20%E2%80%94%20MySQL%20has%20no%20MEDIAN%20function.md>) | Provisional | Source indexed; pending independent verification |
 | PNP-P078 | [Expensive within their sub-category but selling below its median](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/9.%20Windowing%20Functions/P078.%20Expensive%20within%20their%20sub-category%20but%20selling%20below%20its%20median.md>) | Provisional | Source indexed; pending independent verification |
-
+| BC-10-003 | [3.Sql Find The Quiet Students In All Exams](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/10.%20Recursive%20CTE/3.Sql%20Find%20The%20Quiet%20Students%20In%20All%20Exams.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
