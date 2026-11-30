@@ -329,3 +329,22 @@ All 11 archived records carry an explicit UNRATED badge. Preserve that provenanc
 | BC-03-011 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
 
 8 Easy and 3 Medium estimates, no rating changes. 241/332 difficulty records reconciled; 91 remain.
+
+## Bosscoder — batch 4 (BC-04-001–BC-04-010)
+
+All 10 archived records carry an explicit UNRATED badge. Preserve that provenance and retain current index practice estimates; do not treat them as source-assigned ratings. No original course material independently reopened. Existing canonical topics and duplicate relationships retained.
+
+| ID | Previous index | Reconciled | Provenance |
+|---|---|---|---|
+| BC-04-001 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-04-002 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-04-003 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-04-004 | Medium | Medium | Archive UNRATED; retained reviewer estimate |
+| BC-04-005 | Medium | Medium | Archive UNRATED; retained reviewer estimate |
+| BC-04-006 | Medium | Medium | Archive UNRATED; retained reviewer estimate |
+| BC-04-007 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-04-008 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-04-009 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-04-010 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+
+7 Easy and 3 Medium estimates, no rating changes. 251/332 difficulty records reconciled; 81 remain.
