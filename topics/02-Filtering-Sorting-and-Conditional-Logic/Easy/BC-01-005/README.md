@@ -14,3 +14,7 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-11-30
+
+Archive blob 04c688afc86a05985404531cb19beb13b72f5db4. Recorded solved 2026-10-26; SQLite and SQL Server submissions present. Archived handout reference agrees in branch order and predicates. Static review: equality boundary rejected correctly; NULL sides may fall through to a misleading label; NULL policy unspecified. Original handout not independently authenticated. No independent execution or new learner solve credited.
