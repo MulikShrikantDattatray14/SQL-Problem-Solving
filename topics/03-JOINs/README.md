@@ -4,7 +4,7 @@
 
 ## Easy
 
-26 entries.
+29 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
@@ -34,6 +34,9 @@
 | PNP-P017 | [Orders with payment type and shipper](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/2.%20Joins/P017.%20Orders%20with%20payment%20type%20and%20shipper.md>) | Source inspected | Previously solved baseline |
 | PNP-P018 | [Customers with no order in the last 90 days](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/2.%20Joins/P018.%20Customers%20with%20no%20order%20in%20the%20last%2090%20days.md>) | Source inspected | Previously solved baseline |
 | PNP-P019 | [Units sold per product](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/2.%20Joins/P019.%20Units%20sold%20per%20product.md>) | Source inspected | Previously solved baseline |
+| BC-07-003 | [3.Sql Customer Who Visited But Did Not Make Any Transactions](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/3.Sql%20Customer%20Who%20Visited%20But%20Did%20Not%20Make%20Any%20Transactions.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-07-004 | [4.Sql Average Time Of Process Per Machine](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/4.Sql%20Average%20Time%20Of%20Process%20Per%20Machine.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-07-006 | [6.Sql Average Selling Price](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/6.Sql%20Average%20Selling%20Price.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 
 ## Medium
 
