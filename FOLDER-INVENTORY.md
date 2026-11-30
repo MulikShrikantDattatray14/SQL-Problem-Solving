@@ -326,10 +326,10 @@
 | PNP-P067 | Advanced-Business-Analytics | Hard | Present | [Open folder](topics/15-Advanced-Business-Analytics/Hard/PNP-P067/README.md) |
 | PNP-P094 | Advanced-Business-Analytics | Expert | Present | [Open folder](topics/15-Advanced-Business-Analytics/Expert/PNP-P094/README.md) |
 | PNP-P098 | Advanced-Business-Analytics | Expert | Present | [Open folder](topics/15-Advanced-Business-Analytics/Expert/PNP-P098/README.md) |
-| BC-02-005 | Query-Optimisation-and-Data-Modification | Easy | Missing | `topics/16-Query-Optimisation-and-Data-Modification/Easy/BC-02-005` |
-| PNP-A087 | Query-Optimisation-and-Data-Modification | Hard | Missing | `topics/16-Query-Optimisation-and-Data-Modification/Hard/PNP-A087` |
-| PNP-P096 | Query-Optimisation-and-Data-Modification | Expert | Missing | `topics/16-Query-Optimisation-and-Data-Modification/Expert/PNP-P096` |
-| PNP-P089 | Query-Optimisation-and-Data-Modification | Expert | Missing | `topics/16-Query-Optimisation-and-Data-Modification/Expert/PNP-P089` |
+| BC-02-005 | Query-Optimisation-and-Data-Modification | Easy | Present | [Open folder](topics/16-Query-Optimisation-and-Data-Modification/Easy/BC-02-005/README.md) |
+| PNP-A087 | Query-Optimisation-and-Data-Modification | Hard | Present | [Open folder](topics/16-Query-Optimisation-and-Data-Modification/Hard/PNP-A087/README.md) |
+| PNP-P096 | Query-Optimisation-and-Data-Modification | Expert | Present | [Open folder](topics/16-Query-Optimisation-and-Data-Modification/Expert/PNP-P096/README.md) |
+| PNP-P089 | Query-Optimisation-and-Data-Modification | Expert | Present | [Open folder](topics/16-Query-Optimisation-and-Data-Modification/Expert/PNP-P089/README.md) |
 
 ## Confirmed aliases (no separate folder)
 
@@ -413,3 +413,7 @@ Parent tree audit confirmed 293 canonical folders. Created all 15 canonical Data
 ## Batch 14
 
 Parent tree audit confirmed 308 canonical folders. Created all 14 canonical Advanced Business Analytics question folders in master-index order. Advanced Business Analytics: 14/14, none missing. Overall: 322/326, 4 missing. No existing question files changed or new solves credited.
+
+## Batch 15
+
+Parent tree audit confirmed 322 canonical folders. Created all four remaining canonical Query Optimisation and Data Modification question folders in master-index order. Overall: 326/326, zero missing; all 16 primary topics arranged. Six confirmed aliases retain canonical mappings. No existing question files changed or new solves credited. Folder arrangement is separate from content, source completeness and solution correctness audits.
