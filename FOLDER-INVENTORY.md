@@ -251,22 +251,22 @@
 | PNP-P058 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/PNP-P058/README.md) |
 | PNP-P060 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/PNP-P060/README.md) |
 | PNP-P068 | Window-Functions | Hard | Present | [Open folder](topics/10-Window-Functions/Hard/PNP-P068/README.md) |
-| PNP-P074 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/PNP-P074` |
-| PNP-P079 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/PNP-P079` |
-| PNP-P082 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/PNP-P082` |
-| PNP-P097 | Window-Functions | Expert | Missing | `topics/10-Window-Functions/Expert/PNP-P097` |
-| BC-09-010 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/BC-09-010` |
-| PNP-A054 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A054` |
-| PNP-A059 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A059` |
-| PNP-A072 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/PNP-A072` |
-| PNP-P078 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/PNP-P078` |
+| PNP-P074 | Window-Functions | Hard | Present | [Open folder](topics/10-Window-Functions/Hard/PNP-P074/README.md) |
+| PNP-P079 | Window-Functions | Hard | Present | [Open folder](topics/10-Window-Functions/Hard/PNP-P079/README.md) |
+| PNP-P082 | Window-Functions | Hard | Present | [Open folder](topics/10-Window-Functions/Hard/PNP-P082/README.md) |
+| PNP-P097 | Window-Functions | Expert | Present | [Open folder](topics/10-Window-Functions/Expert/PNP-P097/README.md) |
+| BC-09-010 | Window-Functions | Hard | Present | [Open folder](topics/10-Window-Functions/Hard/BC-09-010/README.md) |
+| PNP-A054 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/PNP-A054/README.md) |
+| PNP-A059 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/PNP-A059/README.md) |
+| PNP-A072 | Window-Functions | Hard | Present | [Open folder](topics/10-Window-Functions/Hard/PNP-A072/README.md) |
+| PNP-P078 | Window-Functions | Hard | Present | [Open folder](topics/10-Window-Functions/Hard/PNP-P078/README.md) |
 | BC-10-001 | Recursive-CTEs | Medium | Missing | `topics/11-Recursive-CTEs/Medium/BC-10-001` |
 | BC-10-002 | Recursive-CTEs | Medium | Missing | `topics/11-Recursive-CTEs/Medium/BC-10-002` |
 | PNP-A046 | Recursive-CTEs | Medium | Missing | `topics/11-Recursive-CTEs/Medium/PNP-A046` |
 | PNP-A047 | Recursive-CTEs | Medium | Missing | `topics/11-Recursive-CTEs/Medium/PNP-A047` |
 | PNP-A049 | Recursive-CTEs | Medium | Missing | `topics/11-Recursive-CTEs/Medium/PNP-A049` |
 | PNP-A050 | Recursive-CTEs | Hard | Missing | `topics/11-Recursive-CTEs/Hard/PNP-A050` |
-| BC-10-003 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/BC-10-003` |
+| BC-10-003 | Window-Functions | Hard | Present | [Open folder](topics/10-Window-Functions/Hard/BC-10-003/README.md) |
 | BC-10-004 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/BC-10-004` |
 | PNP-A048 | Recursive-CTEs | Hard | Missing | `topics/11-Recursive-CTEs/Hard/PNP-A048` |
 | PNP-P005 | Date-and-Time | Easy | Missing | `topics/12-Date-and-Time/Easy/PNP-P005` |
@@ -389,3 +389,7 @@ Parent tree audit confirmed 201 canonical folders. Created the first 25 missing 
 ## Batch 9B
 
 Parent tree audit confirmed 226 canonical folders. Created the next 25 missing canonical Window Functions question folders in master-index order. Window Functions: 50/60, 10 missing. Overall: 251/326, 75 missing. No existing question files changed or new solves credited.
+
+## Batch 9C
+
+Parent tree audit confirmed 251 canonical folders. Created all ten remaining canonical Window Functions question folders in master-index order. Window Functions: 60/60, none missing; one confirmed alias remains mapped to its canonical ID. Overall: 261/326, 65 missing. No existing question files changed or new solves credited.
