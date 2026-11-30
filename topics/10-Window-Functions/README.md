@@ -14,7 +14,7 @@ Confirmed duplicate source aliases are retained for traceability, not counted as
 
 ## Medium
 
-52 entries.
+47 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
@@ -65,18 +65,17 @@ Confirmed duplicate source aliases are retained for traceability, not counted as
 | PNP-P049 | [Top three products by units in each category](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/9.%20Windowing%20Functions/P049.%20Top%20three%20products%20by%20units%20in%20each%20category.md>) | Source inspected | Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred |
 | PNP-P058 | [Each customer's latest order](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/9.%20Windowing%20Functions/P058.%20Each%20customer%27s%20latest%20order.md>) | Source inspected | Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred |
 | PNP-P060 | [Sub-category share of its category](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/9.%20Windowing%20Functions/P060.%20Sub-category%20share%20of%20its%20category.md>) | Source inspected | Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred |
+
+## Hard
+
+12 entries.
+
+| ID | Question | Review | Historical status |
+|---|---|---|---|
 | PNP-P068 | [Second-highest spender in each state, counting delivered orders on](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/9.%20Windowing%20Functions/P068.%20Second-highest%20spender%20in%20each%20state%2C%20counting%20delivered%20orders%20on.md>) | Source inspected | Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred |
 | PNP-P074 | [Customers whose latest order is below their own average](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/9.%20Windowing%20Functions/P074.%20Customers%20whose%20latest%20order%20is%20below%20their%20own%20average.md>) | Source inspected | Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred |
 | PNP-P079 | [At which order does a customer cross 10,000 in spend](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/9.%20Windowing%20Functions/P079.%20At%20which%20order%20does%20a%20customer%20cross%2010%2C000%20in%20spend.md>) | Source inspected | Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred |
 | PNP-P082 | [Each customer's favourite category](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/9.%20Windowing%20Functions/P082.%20Each%20customer%27s%20favourite%20category.md>) | Source inspected | Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred |
-| PNP-P097 | [What do customers buy on their second order](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/9.%20Windowing%20Functions/P097.%20What%20do%20customers%20buy%20on%20their%20second%20order.md>) | Source inspected | Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred |
-
-## Hard
-
-8 entries.
-
-| ID | Question | Review | Historical status |
-|---|---|---|---|
 | BC-05-011 | [11.Sql Find The Quiet Students In All Exams](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/11.Sql%20Find%20The%20Quiet%20Students%20In%20All%20Exams.md>) | Source inspected | Historical unsolved in this archive; duplicate alias of BC-10-003; later archived learner SQL not independently tested |
 | BC-09-003 | [3.Sql Department Top Three Salaries](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/9.%20Windowing%20Functions/3.Sql%20Department%20Top%20Three%20Salaries.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 | BC-09-010 | [10.Sql Consecutive Available Seats](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/9.%20Windowing%20Functions/10.Sql%20Consecutive%20Available%20Seats.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
@@ -85,3 +84,11 @@ Confirmed duplicate source aliases are retained for traceability, not counted as
 | PNP-A072 | [Median salary — MySQL has no MEDIAN function](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/9.%20Windowing%20Functions/A072.%20Median%20salary%20%E2%80%94%20MySQL%20has%20no%20MEDIAN%20function.md>) | Source inspected | Source not-solved badge; learner SQL pending; original MySQL answer deferred |
 | PNP-P078 | [Expensive within their sub-category but selling below its median](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/9.%20Windowing%20Functions/P078.%20Expensive%20within%20their%20sub-category%20but%20selling%20below%20its%20median.md>) | Source inspected | Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred |
 | BC-10-003 | [3.Sql Find The Quiet Students In All Exams](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/10.%20Recursive%20CTE/3.Sql%20Find%20The%20Quiet%20Students%20In%20All%20Exams.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+
+## Expert
+
+1 entries.
+
+| ID | Question | Review | Historical status |
+|---|---|---|---|
+| PNP-P097 | [What do customers buy on their second order](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/9.%20Windowing%20Functions/P097.%20What%20do%20customers%20buy%20on%20their%20second%20order.md>) | Source inspected | Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred |

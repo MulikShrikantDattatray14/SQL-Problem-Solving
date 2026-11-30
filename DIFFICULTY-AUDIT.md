@@ -1,0 +1,110 @@
+# Difficulty reconciliation
+
+## Practical SQL — complete (100/100)
+
+Archived question records explicitly attribute their difficulty to the Practical SQL course PDF. P001–P025 Easy; P026–P060 Medium; P061–P085 Hard; P086–P100 Expert. All 100 archived labels individually inspected across successive batches. Original PDF itself not independently reopened. Other collections pending.
+
+| ID | Previous index | Reconciled | Provenance |
+|---|---|---|---|
+| PNP-P001 | Easy | Easy | Archived source-assigned label |
+| PNP-P002 | Easy | Easy | Archived source-assigned label |
+| PNP-P003 | Easy | Easy | Archived source-assigned label |
+| PNP-P004 | Easy | Easy | Archived source-assigned label |
+| PNP-P005 | Easy | Easy | Archived source-assigned label |
+| PNP-P006 | Easy | Easy | Archived source-assigned label |
+| PNP-P007 | Easy | Easy | Archived source-assigned label |
+| PNP-P008 | Easy | Easy | Archived source-assigned label |
+| PNP-P009 | Easy | Easy | Archived source-assigned label |
+| PNP-P010 | Easy | Easy | Archived source-assigned label |
+| PNP-P011 | Easy | Easy | Archived source-assigned label |
+| PNP-P012 | Easy | Easy | Archived source-assigned label |
+| PNP-P013 | Easy | Easy | Archived source-assigned label |
+| PNP-P014 | Easy | Easy | Archived source-assigned label |
+| PNP-P015 | Easy | Easy | Archived source-assigned label |
+| PNP-P016 | Easy | Easy | Archived source-assigned label |
+| PNP-P017 | Easy | Easy | Archived source-assigned label |
+| PNP-P018 | Easy | Easy | Archived source-assigned label |
+| PNP-P019 | Easy | Easy | Archived source-assigned label |
+| PNP-P020 | Medium | Easy | Archived source-assigned label |
+| PNP-P021 | Easy | Easy | Archived source-assigned label |
+| PNP-P022 | Easy | Easy | Archived source-assigned label |
+| PNP-P023 | Easy | Easy | Archived source-assigned label |
+| PNP-P024 | Easy | Easy | Archived source-assigned label |
+| PNP-P025 | Easy | Easy | Archived source-assigned label |
+| PNP-P026 | Medium | Medium | Archived source-assigned label |
+| PNP-P027 | Medium | Medium | Archived source-assigned label |
+| PNP-P028 | Medium | Medium | Archived source-assigned label |
+| PNP-P029 | Medium | Medium | Archived source-assigned label |
+| PNP-P030 | Medium | Medium | Archived source-assigned label |
+| PNP-P031 | Medium | Medium | Archived source-assigned label |
+| PNP-P032 | Medium | Medium | Archived source-assigned label |
+| PNP-P033 | Medium | Medium | Archived source-assigned label |
+| PNP-P034 | Medium | Medium | Archived source-assigned label |
+| PNP-P035 | Medium | Medium | Archived source-assigned label |
+| PNP-P036 | Medium | Medium | Archived source-assigned label |
+| PNP-P037 | Medium | Medium | Archived source-assigned label |
+| PNP-P038 | Medium | Medium | Archived source-assigned label |
+| PNP-P039 | Medium | Medium | Archived source-assigned label |
+| PNP-P040 | Medium | Medium | Archived source-assigned label |
+| PNP-P041 | Medium | Medium | Archived source-assigned label |
+| PNP-P042 | Medium | Medium | Archived source-assigned label |
+| PNP-P043 | Medium | Medium | Archived source-assigned label |
+| PNP-P044 | Medium | Medium | Archived source-assigned label |
+| PNP-P045 | Medium | Medium | Archived source-assigned label |
+| PNP-P046 | Medium | Medium | Archived source-assigned label |
+| PNP-P047 | Medium | Medium | Archived source-assigned label |
+| PNP-P048 | Medium | Medium | Archived source-assigned label |
+| PNP-P049 | Medium | Medium | Archived source-assigned label |
+| PNP-P050 | Medium | Medium | Archived source-assigned label |
+| PNP-P051 | Medium | Medium | Archived source-assigned label |
+| PNP-P052 | Medium | Medium | Archived source-assigned label |
+| PNP-P053 | Medium | Medium | Archived source-assigned label |
+| PNP-P054 | Medium | Medium | Archived source-assigned label |
+| PNP-P055 | Medium | Medium | Archived source-assigned label |
+| PNP-P056 | Medium | Medium | Archived source-assigned label |
+| PNP-P057 | Medium | Medium | Archived source-assigned label |
+| PNP-P058 | Medium | Medium | Archived source-assigned label |
+| PNP-P059 | Medium | Medium | Archived source-assigned label |
+| PNP-P060 | Medium | Medium | Archived source-assigned label |
+| PNP-P061 | Hard | Hard | Archived source-assigned label |
+| PNP-P062 | Hard | Hard | Archived source-assigned label |
+| PNP-P063 | Hard | Hard | Archived source-assigned label |
+| PNP-P064 | Medium | Hard | Archived source-assigned label |
+| PNP-P065 | Hard | Hard | Archived source-assigned label |
+| PNP-P066 | Medium | Hard | Archived source-assigned label |
+| PNP-P067 | Hard | Hard | Archived source-assigned label |
+| PNP-P068 | Medium | Hard | Archived source-assigned label |
+| PNP-P069 | Medium | Hard | Archived source-assigned label |
+| PNP-P070 | Hard | Hard | Archived source-assigned label |
+| PNP-P071 | Medium | Hard | Archived source-assigned label |
+| PNP-P072 | Medium | Hard | Archived source-assigned label |
+| PNP-P073 | Medium | Hard | Archived source-assigned label |
+| PNP-P074 | Medium | Hard | Archived source-assigned label |
+| PNP-P075 | Hard | Hard | Archived source-assigned label |
+| PNP-P076 | Medium | Hard | Archived source-assigned label |
+| PNP-P077 | Hard | Hard | Archived source-assigned label |
+| PNP-P078 | Hard | Hard | Archived source-assigned label |
+| PNP-P079 | Medium | Hard | Archived source-assigned label |
+| PNP-P080 | Hard | Hard | Archived source-assigned label |
+| PNP-P081 | Medium | Hard | Archived source-assigned label |
+| PNP-P082 | Medium | Hard | Archived source-assigned label |
+| PNP-P083 | Medium | Hard | Archived source-assigned label |
+| PNP-P084 | Hard | Hard | Archived source-assigned label |
+| PNP-P085 | Hard | Hard | Archived source-assigned label |
+| PNP-P086 | Hard | Expert | Archived source-assigned label |
+| PNP-P087 | Medium | Expert | Archived source-assigned label |
+| PNP-P088 | Medium | Expert | Archived source-assigned label |
+| PNP-P089 | Hard | Expert | Archived source-assigned label |
+| PNP-P090 | Medium | Expert | Archived source-assigned label |
+| PNP-P091 | Hard | Expert | Archived source-assigned label |
+| PNP-P092 | Medium | Expert | Archived source-assigned label |
+| PNP-P093 | Medium | Expert | Archived source-assigned label |
+| PNP-P094 | Hard | Expert | Archived source-assigned label |
+| PNP-P095 | Medium | Expert | Archived source-assigned label |
+| PNP-P096 | Medium | Expert | Archived source-assigned label |
+| PNP-P097 | Medium | Expert | Archived source-assigned label |
+| PNP-P098 | Hard | Expert | Archived source-assigned label |
+| PNP-P099 | Medium | Expert | Archived source-assigned label |
+| PNP-P100 | Medium | Expert | Archived source-assigned label |
+
+29 rating corrections; 71 unchanged. No learner status or source links altered. Five affected topic indexes regrouped; master summary counts regenerated. Remaining 232 ratings not reconciled.
