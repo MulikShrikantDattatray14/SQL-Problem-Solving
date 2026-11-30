@@ -1,6 +1,6 @@
 # CTEs
 
-[Master index](../../PROBLEM-INDEX.md). Provisional entries require source review. BC-05-004 is an alias of BC-02-006; do not count twice.
+[Master index](../../PROBLEM-INDEX.md). Provisional entries require source review. BC-05-005 is a source alias of BC-04-004, not a separate exercise. Historical SQL is not independently verified.
 
 ## Easy
 
@@ -12,14 +12,13 @@
 
 ## Medium
 
-16 entries.
+15 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
 | BC-05-001 | [1.Sql Queries Quality And Percentage](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/1.Sql%20Queries%20Quality%20And%20Percentage.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | BC-05-002 | [2.Sql Percentage Of Users Attended A Contest](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/2.Sql%20Percentage%20Of%20Users%20Attended%20A%20Contest.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | BC-05-003 | [3.Sql Confirmation Rate](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/3.Sql%20Confirmation%20Rate.md>) | Provisional | Historical coursework reported; individual evidence pending |
-| BC-05-005 | [5.Sql Find Immediate Delivery Ii](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/5.Sql%20Find%20Immediate%20Delivery%20Ii.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | BC-05-006 | [6.Sql Customers Who Bought A And B But Not C](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/6.Sql%20Customers%20Who%20Bought%20A%20And%20B%20But%20Not%20C.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | BC-05-007 | [7.Sql Team Total In Football Tournaments](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/7.Sql%20Team%20Total%20In%20Football%20Tournaments.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | BC-05-008 | [8.Sql Evaluate Boolean Expressions](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/8.Sql%20Evaluate%20Boolean%20Expressions.md>) | Provisional | Historical coursework reported; individual evidence pending |
