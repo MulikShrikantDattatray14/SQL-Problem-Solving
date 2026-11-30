@@ -16,6 +16,11 @@ Title-level candidates only unless marked source reviewed. Do not merge until re
 | PNP-A030 | PNP-P032 | Reviewed: retain related variants. A030 covers all categories; P032 restricts to Beverages 5009 and requires category average output and explicit sorting. |
 | PNP-A004 | BC-01-013 | Reviewed: retain related variants; different schemas and output requirements |
 
+| PNP-A007 | PNP-P033 | Retain variants: explicit set operator and ID-only output versus commerce catalogue columns and sorting. |
+| PNP-A014 | PNP-A035 | Retain variants: find employees managing nobody versus explicit NOT IN NULL debugging task. |
+| PNP-A038 | BC-03-005 | Retain variants: Audio-only purchases across orders and items versus all products in direct customer-product table. |
+| PNP-A031 | PNP-P031 | Retain variants: commerce version requires customer name, average benchmark, percentage above average and sorting. |
+
 Excluded resource: BC-00-001 (SQL Logical Query Processing Order), not an exercise. The 26 PNP Easy archive entries remain candidates pending overlap review.
 
 | PNP-A012 | BC-07-005 | Reviewed: retain variants, different direct-report threshold, schema and output. |
