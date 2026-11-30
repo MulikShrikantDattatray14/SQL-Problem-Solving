@@ -11,8 +11,8 @@ Title-level candidates only unless marked source reviewed. Do not merge until re
 | BC-08-006 | BC-08-007 | Pending source comparison |
 | BC-08-001 | BC-08-009 | Pending source comparison |
 | BC-01-007 | BC-08-010 | Pending source comparison |
-| BC-05-011 | BC-10-003 | Pending source comparison |
-| BC-05-012 | BC-10-004 | Pending source comparison |
+| BC-05-011 | BC-10-003 | Confirmed duplicate: identical quiet-student definition, exam sample, output and ordering. Canonical BC-10-003 retains later archived learner solution; earlier unsolved status preserved at alias BC-05-011. |
+| BC-05-012 | BC-10-004 | Confirmed duplicate: identical daily-state interval requirements, 2019 date bounds, example and ordered output. Canonical BC-10-004 retains later archived learner solution; BC-05-012 preserved as source alias. |
 | PNP-A030 | PNP-P032 | Reviewed: retain related variants. A030 covers all categories; P032 restricts to Beverages 5009 and requires category average output and explicit sorting. |
 | PNP-A004 | BC-01-013 | Reviewed: retain related variants; different schemas and output requirements |
 
@@ -27,4 +27,4 @@ Excluded resource: BC-00-001 (SQL Logical Query Processing Order), not an exerci
 
 | PNP-A012 | BC-07-005 | Reviewed: retain variants, different direct-report threshold, schema and output. |
 
-Known maximum unique candidate count: 330 after two confirmed duplicates; final count pending.
+Known maximum unique candidate count: 328 after four confirmed duplicates; final count pending.
