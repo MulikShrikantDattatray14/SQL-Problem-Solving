@@ -12,10 +12,11 @@
 
 ## Medium
 
-5 entries.
+6 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
+| BC-05-007 | [7.Sql Team Total In Football Tournaments](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/7.Sql%20Team%20Total%20In%20Football%20Tournaments.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 | BC-06-004 | [4.Sql Movie Ratings](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/6.%20SubQueries/4.Sql%20Movie%20Ratings.md>) | Source inspected | Historical solved badge; archived SQLite SQL present; not independently tested |
 | BC-06-005 | [5.Sql Friend Requests Ii Who Has The Most Friends](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/6.%20SubQueries/5.Sql%20Friend%20Requests%20Ii%20Who%20Has%20The%20Most%20Friends.md>) | Source inspected | Historical solved badge; archived SQLite SQL present; not independently tested |
 | PNP-A007 | [Product IDs that exist in products but were never ordered — set-op](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/6.%20SubQueries/A007.%20Product%20IDs%20that%20exist%20in%20products%20but%20were%20never%20ordered%20%E2%80%94%20set-op.md>) | Source inspected | Source indexed; pending independent verification |
@@ -28,5 +29,4 @@
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
-
 
