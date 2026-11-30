@@ -63,10 +63,10 @@
 | PNP-P053 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/PNP-P053/README.md) |
 | PNP-P070 | JOINs | Hard | Present | [Open folder](topics/03-JOINs/Hard/PNP-P070/README.md) |
 | PNP-P077 | JOINs | Hard | Present | [Open folder](topics/03-JOINs/Hard/PNP-P077/README.md) |
-| BC-03-001 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-001` |
-| BC-03-002 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-002` |
-| BC-03-003 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-003` |
-| BC-03-006 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-006` |
+| BC-03-001 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-001/README.md) |
+| BC-03-002 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-002/README.md) |
+| BC-03-003 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-003/README.md) |
+| BC-03-006 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-006/README.md) |
 | BC-03-007 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-007` |
 | BC-03-008 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-008` |
 | BC-03-009 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-009` |
