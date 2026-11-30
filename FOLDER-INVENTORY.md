@@ -292,21 +292,21 @@
 | PNP-A083 | Gaps-and-Islands | Hard | Present | [Open folder](topics/13-Gaps-and-Islands/Hard/PNP-A083/README.md) |
 | PNP-A084 | Gaps-and-Islands | Hard | Present | [Open folder](topics/13-Gaps-and-Islands/Hard/PNP-A084/README.md) |
 | PNP-P065 | Gaps-and-Islands | Hard | Present | [Open folder](topics/13-Gaps-and-Islands/Hard/PNP-P065/README.md) |
-| PNP-A085 | Data-Quality-and-Deduplication | Easy | Missing | `topics/14-Data-Quality-and-Deduplication/Easy/PNP-A085` |
-| PNP-A086 | Data-Quality-and-Deduplication | Medium | Missing | `topics/14-Data-Quality-and-Deduplication/Medium/PNP-A086` |
-| PNP-A088 | Data-Quality-and-Deduplication | Hard | Missing | `topics/14-Data-Quality-and-Deduplication/Hard/PNP-A088` |
-| PNP-A089 | Data-Quality-and-Deduplication | Medium | Missing | `topics/14-Data-Quality-and-Deduplication/Medium/PNP-A089` |
-| PNP-A090 | Data-Quality-and-Deduplication | Medium | Missing | `topics/14-Data-Quality-and-Deduplication/Medium/PNP-A090` |
-| PNP-P037 | Data-Quality-and-Deduplication | Medium | Missing | `topics/14-Data-Quality-and-Deduplication/Medium/PNP-P037` |
-| PNP-P071 | Data-Quality-and-Deduplication | Hard | Missing | `topics/14-Data-Quality-and-Deduplication/Hard/PNP-P071` |
-| PNP-P072 | Data-Quality-and-Deduplication | Hard | Missing | `topics/14-Data-Quality-and-Deduplication/Hard/PNP-P072` |
-| PNP-P087 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P087` |
-| PNP-P088 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P088` |
-| PNP-P090 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P090` |
-| PNP-P092 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P092` |
-| PNP-P093 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P093` |
-| PNP-P095 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P095` |
-| PNP-P086 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P086` |
+| PNP-A085 | Data-Quality-and-Deduplication | Easy | Present | [Open folder](topics/14-Data-Quality-and-Deduplication/Easy/PNP-A085/README.md) |
+| PNP-A086 | Data-Quality-and-Deduplication | Medium | Present | [Open folder](topics/14-Data-Quality-and-Deduplication/Medium/PNP-A086/README.md) |
+| PNP-A088 | Data-Quality-and-Deduplication | Hard | Present | [Open folder](topics/14-Data-Quality-and-Deduplication/Hard/PNP-A088/README.md) |
+| PNP-A089 | Data-Quality-and-Deduplication | Medium | Present | [Open folder](topics/14-Data-Quality-and-Deduplication/Medium/PNP-A089/README.md) |
+| PNP-A090 | Data-Quality-and-Deduplication | Medium | Present | [Open folder](topics/14-Data-Quality-and-Deduplication/Medium/PNP-A090/README.md) |
+| PNP-P037 | Data-Quality-and-Deduplication | Medium | Present | [Open folder](topics/14-Data-Quality-and-Deduplication/Medium/PNP-P037/README.md) |
+| PNP-P071 | Data-Quality-and-Deduplication | Hard | Present | [Open folder](topics/14-Data-Quality-and-Deduplication/Hard/PNP-P071/README.md) |
+| PNP-P072 | Data-Quality-and-Deduplication | Hard | Present | [Open folder](topics/14-Data-Quality-and-Deduplication/Hard/PNP-P072/README.md) |
+| PNP-P087 | Data-Quality-and-Deduplication | Expert | Present | [Open folder](topics/14-Data-Quality-and-Deduplication/Expert/PNP-P087/README.md) |
+| PNP-P088 | Data-Quality-and-Deduplication | Expert | Present | [Open folder](topics/14-Data-Quality-and-Deduplication/Expert/PNP-P088/README.md) |
+| PNP-P090 | Data-Quality-and-Deduplication | Expert | Present | [Open folder](topics/14-Data-Quality-and-Deduplication/Expert/PNP-P090/README.md) |
+| PNP-P092 | Data-Quality-and-Deduplication | Expert | Present | [Open folder](topics/14-Data-Quality-and-Deduplication/Expert/PNP-P092/README.md) |
+| PNP-P093 | Data-Quality-and-Deduplication | Expert | Present | [Open folder](topics/14-Data-Quality-and-Deduplication/Expert/PNP-P093/README.md) |
+| PNP-P095 | Data-Quality-and-Deduplication | Expert | Present | [Open folder](topics/14-Data-Quality-and-Deduplication/Expert/PNP-P095/README.md) |
+| PNP-P086 | Data-Quality-and-Deduplication | Expert | Present | [Open folder](topics/14-Data-Quality-and-Deduplication/Expert/PNP-P086/README.md) |
 | BC-07-001 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-07-001/README.md) |
 | BC-07-002 | Set-Operations | Medium | Present | [Open folder](topics/09-Set-Operations/Medium/BC-07-002/README.md) |
 | BC-07-003 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-07-003/README.md) |
@@ -405,3 +405,7 @@ Parent tree audit confirmed 268 canonical folders. Created all 17 canonical Date
 ## Batch 12
 
 Parent tree audit confirmed 285 canonical folders. Created all eight canonical Gaps and Islands question folders in master-index order. Gaps and Islands: 8/8, none missing. Overall: 293/326, 33 missing. No existing question files changed or new solves credited.
+
+## Batch 13
+
+Parent tree audit confirmed 293 canonical folders. Created all 15 canonical Data Quality and Deduplication question folders in master-index order. Data Quality and Deduplication: 15/15, none missing. Overall: 308/326, 18 missing. No existing question files changed or new solves credited.
