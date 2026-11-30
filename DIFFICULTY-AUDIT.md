@@ -399,3 +399,25 @@ Five archived records carry an explicit UNRATED badge; BC-07-002 carries a MEDIU
 | BC-07-006 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
 
 4 Easy and 2 Medium; five reviewer estimates and one archived rating badge, no rating changes. 275/332 difficulty records reconciled; 57 remain.
+
+## Bosscoder — batch 8 (BC-08-001–BC-08-013)
+
+All 13 archived records carry an explicit UNRATED badge. Preserve that provenance and retain current index practice estimates; do not treat them as source-assigned ratings. No original course material independently reopened. Existing canonical topics and duplicate relationships retained. BC-08-008 aliases BC-08-003 and BC-08-010 aliases BC-01-007; both pairs agree on Easy reviewer estimates. No new duplicate classifications made in this difficulty-only batch.
+
+| ID | Previous index | Reconciled | Provenance |
+|---|---|---|---|
+| BC-08-001 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-08-002 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-08-003 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-08-004 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-08-005 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-08-006 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-08-007 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-08-008 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-08-009 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-08-010 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-08-011 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-08-012 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+| BC-08-013 | Easy | Easy | Archive UNRATED; retained reviewer estimate |
+
+13 Easy estimates, no rating changes. 288/332 difficulty records reconciled; 44 remain.
