@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-11-30
+
+- Archived source blob: `763532394ecb9fc40b0589f5e2e11aea7115ab2e`.
+- Archived solved badge dated 2026-10-26; SQLite and SQL Server submissions present. Archive attributes Boolean multiplication reference to supplied handout; handout not independently authenticated. Static review: final SQLite multiplication can return NULL for odd ID with NULL name; archived CASE alternative avoids this. SQL Server adaptation uses CASE.
+- Source link and folder topic/difficulty checked against master index. Static inspection only; no independent execution or new learner solve credited.
