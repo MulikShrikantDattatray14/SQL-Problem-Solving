@@ -4,7 +4,7 @@
 
 ## Easy
 
-36 entries.
+39 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
@@ -44,10 +44,13 @@
 | PNP-P021 | [Top five customers by number of orders](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/3.%20Sorting%20and%20Grouping/P021.%20Top%20five%20customers%20by%20number%20of%20orders.md>) | Source inspected | Source indexed; pending independent verification |
 | PNP-P022 | [Orders with more than eight line items](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/3.%20Sorting%20and%20Grouping/P022.%20Orders%20with%20more%20than%20eight%20line%20items.md>) | Source inspected | Source indexed; pending independent verification |
 | PNP-P025 | [Customer sign-ups by year and quarter](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/3.%20Sorting%20and%20Grouping/P025.%20Customer%20sign-ups%20by%20year%20and%20quarter.md>) | Source inspected | Source indexed; pending independent verification |
+| BC-08-004 | [4.Sql Queries Quality And Percentage](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/8.%20Advance%20string%20functions%2C%20regex%20and%20clause/4.Sql%20Queries%20Quality%20And%20Percentage.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-05-001 | [1.Sql Queries Quality And Percentage](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/1.Sql%20Queries%20Quality%20And%20Percentage.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-05-002 | [2.Sql Percentage Of Users Attended A Contest](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/2.Sql%20Percentage%20Of%20Users%20Attended%20A%20Contest.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 
 ## Medium
 
-27 entries.
+29 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
@@ -78,6 +81,8 @@
 | PNP-P054 | [Weighted vs simple average discount by sub-category](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/4.%20Aggregation/P054.%20Weighted%20vs%20simple%20average%20discount%20by%20sub-category.md>) | Source inspected | Source indexed; pending independent verification |
 | PNP-P055 | [Category list-price value latest year vs previous year](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/4.%20Aggregation/P055.%20Category%20list-price%20value%20latest%20year%20vs%20previous%20year.md>) | Source inspected | Source indexed; pending independent verification |
 | PNP-P059 | [Basket size by month](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/4.%20Aggregation/P059.%20Basket%20size%20by%20month.md>) | Source inspected | Source indexed; pending independent verification |
+| BC-05-003 | [3.Sql Confirmation Rate](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/3.Sql%20Confirmation%20Rate.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-05-006 | [6.Sql Customers Who Bought A And B But Not C](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/6.Sql%20Customers%20Who%20Bought%20A%20And%20B%20But%20Not%20C.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 
 ## Hard
 
@@ -86,4 +91,3 @@
 | ID | Question | Review | Historical status |
 |---|---|---|---|
 | PNP-P084 | [Delivery time by state and shipper with subtotals](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/4.%20Aggregation/P084.%20Delivery%20time%20by%20state%20and%20shipper%20with%20subtotals.md>) | Source inspected | Source indexed; pending independent verification |
-
