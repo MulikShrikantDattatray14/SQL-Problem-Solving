@@ -14,3 +14,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `8b453dd21d0f4007d460b89f08dd610a71527318`.
+- Recorded solved badge 2026-10-26; SQLite and SQL Server submissions present. No official solution supplied in archive.
+- Static review: Both archived projections match the five-column schema; no ordering required. Country-code equality depends on collation.
+- Source link, primary topic and reviewer-estimated Easy rating checked. No independent execution or new learner solve credited.
