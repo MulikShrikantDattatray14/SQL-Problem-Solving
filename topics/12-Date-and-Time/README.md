@@ -2,6 +2,8 @@
 
 [Master index](../../PROBLEM-INDEX.md). Source links retain original question and solution sections; avoid viewing answers before attempting. Provisional entries require full review.
 
+Difficulty provenance: PNP-A096, PNP-A097, PNP-A098, PNP-A099, PNP-A100 use individually checked archived practice estimates, not original-course difficulty ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
+
 ## Easy
 
 2 entries.

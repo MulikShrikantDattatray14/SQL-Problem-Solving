@@ -8,6 +8,8 @@ Difficulty provenance: PNP-A003, PNP-A015 use individually checked archived prac
 
 Difficulty provenance: PNP-A051, PNP-A052, PNP-A053, PNP-A054, PNP-A055, PNP-A056, PNP-A057, PNP-A058, PNP-A059, PNP-A060, PNP-A061, PNP-A062, PNP-A063, PNP-A064, PNP-A065, PNP-A066, PNP-A067, PNP-A068, PNP-A069, PNP-A070, PNP-A071, PNP-A072, PNP-A073, PNP-A074, PNP-A075 use individually checked archived practice estimates, not original-course difficulty ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
 
+Difficulty provenance: PNP-A076, PNP-A077, PNP-A079 use individually checked archived practice estimates, not original-course difficulty ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
+
 ## Easy
 
 6 entries.

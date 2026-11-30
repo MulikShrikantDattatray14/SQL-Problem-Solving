@@ -4,6 +4,8 @@
 
 Confirmed duplicate source aliases are retained for traceability, not counted as distinct practice problems.
 
+Difficulty provenance: PNP-A080, PNP-A081, PNP-A082, PNP-A083, PNP-A084 use individually checked archived practice estimates, not original-course difficulty ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
+
 ## Easy
 
 0 entries.
@@ -14,19 +16,20 @@ Confirmed duplicate source aliases are retained for traceability, not counted as
 
 ## Medium
 
-2 entries.
+0 entries.
+
+| ID | Question | Review | Historical status |
+|---|---|---|---|
+
+
+## Hard
+
+9 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
 | PNP-A080 | [Find the missing order_id ranges in the sequence](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/13.%20Gaps%20and%20Islands/A080.%20Find%20the%20missing%20order_id%20ranges%20in%20the%20sequence.md>) | Source inspected | Source not-solved badge; learner SQL pending; original MySQL answer deferred |
 | PNP-A082 | [Longest ordering streak per customer, in days](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/13.%20Gaps%20and%20Islands/A082.%20Longest%20ordering%20streak%20per%20customer%2C%20in%20days.md>) | Source inspected | Source not-solved badge; learner SQL pending; original MySQL answer deferred |
-
-## Hard
-
-7 entries.
-
-| ID | Question | Review | Historical status |
-|---|---|---|---|
 | BC-05-012 | [12.Sql Report Contiguous Dates](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/12.Sql%20Report%20Contiguous%20Dates.md>) | Source inspected | Historical unsolved in this archive; duplicate alias of BC-10-004; later archived learner SQL not independently tested |
 | BC-09-007 | [7.Sql Find The Start And End Number Of Continuous Ranges](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/9.%20Windowing%20Functions/7.Sql%20Find%20The%20Start%20And%20End%20Number%20Of%20Continuous%20Ranges.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 | BC-10-004 | [4.Sql Report Contiguous Dates](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/10.%20Recursive%20CTE/4.Sql%20Report%20Contiguous%20Dates.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |

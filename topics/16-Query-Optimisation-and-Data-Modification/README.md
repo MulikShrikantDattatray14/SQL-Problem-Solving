@@ -2,6 +2,8 @@
 
 [Master index](../../PROBLEM-INDEX.md). Provisional entries require source review. BC-05-004 is an alias of BC-02-006; do not count twice.
 
+Difficulty provenance: PNP-A087 use individually checked archived practice estimates, not original-course difficulty ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
+
 ## Easy
 
 1 entries.
@@ -12,19 +14,19 @@
 
 ## Medium
 
-1 entries.
-
-| ID | Question | Review | Historical status |
-|---|---|---|---|
-| PNP-A087 | [Actually delete the duplicates, keeping the lowest payment_id](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/14.%20Data%20Quality%20and%20Deduplication/A087.%20Actually%20delete%20the%20duplicates%2C%20keeping%20the%20lowest%20payment_id.md>) | Source inspected | Source not-solved badge; learner SQL pending; original MySQL answer deferred |
-
-## Hard
-
 0 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
 
+
+## Hard
+
+1 entries.
+
+| ID | Question | Review | Historical status |
+|---|---|---|---|
+| PNP-A087 | [Actually delete the duplicates, keeping the lowest payment_id](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/14.%20Data%20Quality%20and%20Deduplication/A087.%20Actually%20delete%20the%20duplicates%2C%20keeping%20the%20lowest%20payment_id.md>) | Source inspected | Source not-solved badge; learner SQL pending; original MySQL answer deferred |
 
 ## Expert
 

@@ -2,33 +2,34 @@
 
 [Master index](../../PROBLEM-INDEX.md). Source links retain original question and solution sections; avoid viewing answers before attempting. Provisional entries require full review.
 
+Difficulty provenance: PNP-A085, PNP-A086, PNP-A088, PNP-A089, PNP-A090 use individually checked archived practice estimates, not original-course difficulty ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
+
 ## Easy
 
-0 entries.
-
-| ID | Question | Review | Historical status |
-|---|---|---|---|
-
-
-## Medium
-
-6 entries.
+1 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
 | PNP-A085 | [Find every duplicated (order_id, paid_at) combination in payments](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/14.%20Data%20Quality%20and%20Deduplication/A085.%20Find%20every%20duplicated%20%28order_id%2C%20paid_at%29%20combination%20in%20payments.md>) | Source inspected | Source not-solved badge; learner SQL pending; original MySQL answer deferred |
+
+## Medium
+
+4 entries.
+
+| ID | Question | Review | Historical status |
+|---|---|---|---|
 | PNP-A086 | [Return one clean row per key, keeping the earliest payment](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/14.%20Data%20Quality%20and%20Deduplication/A086.%20Return%20one%20clean%20row%20per%20key%2C%20keeping%20the%20earliest%20payment.md>) | Source inspected | Source not-solved badge; learner SQL pending; original MySQL answer deferred |
-| PNP-A088 | [Why does this fail, and how do you make MySQL accept it](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/14.%20Data%20Quality%20and%20Deduplication/A088.%20Why%20does%20this%20fail%2C%20and%20how%20do%20you%20make%20MySQL%20accept%20it.md>) | Source inspected | Source not-solved badge; learner SQL pending; original MySQL answer deferred |
 | PNP-A089 | [How many duplicate groups exist, and how many extra rows do they a](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/14.%20Data%20Quality%20and%20Deduplication/A089.%20How%20many%20duplicate%20groups%20exist%2C%20and%20how%20many%20extra%20rows%20do%20they%20a.md>) | Source inspected | Source not-solved badge; learner SQL pending; original MySQL answer deferred |
 | PNP-A090 | [Keep only the newest record per natural key when the table has a v](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/14.%20Data%20Quality%20and%20Deduplication/A090.%20Keep%20only%20the%20newest%20record%20per%20natural%20key%20when%20the%20table%20has%20a%20v.md>) | Source inspected | Source not-solved badge; learner SQL pending; original MySQL answer deferred |
 | PNP-P037 | [Prove no order was paid with a method that is not allowed](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/14.%20Data%20Quality%20and%20Deduplication/P037.%20Prove%20no%20order%20was%20paid%20with%20a%20method%20that%20is%20not%20allowed.md>) | Source inspected | Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred |
 
 ## Hard
 
-2 entries.
+3 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
+| PNP-A088 | [Why does this fail, and how do you make MySQL accept it](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/14.%20Data%20Quality%20and%20Deduplication/A088.%20Why%20does%20this%20fail%2C%20and%20how%20do%20you%20make%20MySQL%20accept%20it.md>) | Source inspected | Source not-solved badge; learner SQL pending; original MySQL answer deferred |
 | PNP-P071 | [Deduplicate customer accounts by email](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/14.%20Data%20Quality%20and%20Deduplication/P071.%20Deduplicate%20customer%20accounts%20by%20email.md>) | Source inspected | Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred |
 | PNP-P072 | [Same product on several lines of one order split or duplicate](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/14.%20Data%20Quality%20and%20Deduplication/P072.%20Same%20product%20on%20several%20lines%20of%20one%20order%20split%20or%20duplicate.md>) | Source inspected | Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred |
 
