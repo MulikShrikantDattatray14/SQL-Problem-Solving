@@ -1,6 +1,6 @@
 # Canonical question folder inventory
 
-332 source exercise records; 326 working canonical questions after six confirmed aliases. Folder presence verified against the parent Git tree; new paths added in this commit. Existing files are preserved. Source records and historical solutions remain linked, not copied. Folder presence is not solution verification.
+332 source exercise records; 326 working canonical questions after six confirmed aliases. Folder presence reconciled against the current parent Git tree and new paths added in the latest batch. Existing files are preserved. Source records and historical solutions remain linked, not copied. Folder presence is not solution verification.
 
 | ID | Topic | Difficulty | Folder status | Folder or planned path |
 |---|---|---|---|---|
@@ -21,20 +21,20 @@
 | BC-0A-013 | Filtering-Sorting-and-Conditional-Logic | Easy | Present | [Open folder](topics/02-Filtering-Sorting-and-Conditional-Logic/Easy/BC-0A-013/README.md) |
 | PNP-P002 | Filtering-Sorting-and-Conditional-Logic | Easy | Present | [Open folder](topics/02-Filtering-Sorting-and-Conditional-Logic/Easy/PNP-P002/README.md) |
 | PNP-P008 | Filtering-Sorting-and-Conditional-Logic | Easy | Present | [Open folder](topics/02-Filtering-Sorting-and-Conditional-Logic/Easy/PNP-P008/README.md) |
-| BC-01-013 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-01-013` |
-| BC-02-001 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-02-001` |
-| BC-02-002 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-02-002` |
-| BC-02-003 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-02-003` |
-| BC-02-006 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-02-006` |
-| BC-02-007 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-02-007` |
-| BC-02-008 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-02-008` |
-| BC-02-011 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-02-011` |
-| BC-02-012 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-02-012` |
-| BC-0A-010 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-0A-010` |
-| BC-0A-011 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-0A-011` |
-| BC-0A-015 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-0A-015` |
-| BC-0A-016 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-0A-016` |
-| BC-0A-021 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-0A-021` |
+| BC-01-013 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-01-013/README.md) |
+| BC-02-001 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-02-001/README.md) |
+| BC-02-002 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-02-002/README.md) |
+| BC-02-003 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-02-003/README.md) |
+| BC-02-006 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-02-006/README.md) |
+| BC-02-007 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-02-007/README.md) |
+| BC-02-008 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-02-008/README.md) |
+| BC-02-011 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-02-011/README.md) |
+| BC-02-012 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-02-012/README.md) |
+| BC-0A-010 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-0A-010/README.md) |
+| BC-0A-011 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-0A-011/README.md) |
+| BC-0A-015 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-0A-015/README.md) |
+| BC-0A-016 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-0A-016/README.md) |
+| BC-0A-021 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-0A-021/README.md) |
 | PNP-A001 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/PNP-A001/README.md) |
 | PNP-A004 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/PNP-A004/README.md) |
 | PNP-A005 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/PNP-A005/README.md) |
@@ -46,9 +46,9 @@
 | PNP-P017 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/PNP-P017/README.md) |
 | PNP-P018 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/PNP-P018/README.md) |
 | PNP-P019 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/PNP-P019/README.md) |
-| BC-02-004 | JOINs | Medium | Missing | `topics/03-JOINs/Medium/BC-02-004` |
-| BC-02-009 | JOINs | Medium | Missing | `topics/03-JOINs/Medium/BC-02-009` |
-| BC-07-005 | JOINs | Medium | Missing | `topics/03-JOINs/Medium/BC-07-005` |
+| BC-02-004 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/BC-02-004/README.md) |
+| BC-02-009 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/BC-02-009/README.md) |
+| BC-07-005 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/BC-07-005/README.md) |
 | PNP-A006 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/PNP-A006/README.md) |
 | PNP-A008 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/PNP-A008/README.md) |
 | PNP-A009 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/PNP-A009/README.md) |
@@ -184,7 +184,7 @@
 | BC-05-003 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-003` |
 | BC-05-006 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-006` |
 | BC-05-007 | Set-Operations | Medium | Missing | `topics/09-Set-Operations/Medium/BC-05-007` |
-| BC-05-008 | JOINs | Medium | Missing | `topics/03-JOINs/Medium/BC-05-008` |
+| BC-05-008 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/BC-05-008/README.md) |
 | BC-05-009 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-009` |
 | BC-05-010 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-010` |
 | PNP-A040 | CTEs | Medium | Missing | `topics/08-CTEs/Medium/PNP-A040` |
@@ -309,9 +309,9 @@
 | PNP-P086 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P086` |
 | BC-07-001 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-07-001` |
 | BC-07-002 | Set-Operations | Medium | Missing | `topics/09-Set-Operations/Medium/BC-07-002` |
-| BC-07-003 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-07-003` |
-| BC-07-004 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-07-004` |
-| BC-07-006 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-07-006` |
+| BC-07-003 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-07-003/README.md) |
+| BC-07-004 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-07-004/README.md) |
+| BC-07-006 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/BC-07-006/README.md) |
 | PNP-P073 | Advanced-Business-Analytics | Hard | Missing | `topics/15-Advanced-Business-Analytics/Hard/PNP-P073` |
 | PNP-P083 | Advanced-Business-Analytics | Hard | Missing | `topics/15-Advanced-Business-Analytics/Hard/PNP-P083` |
 | PNP-P099 | Advanced-Business-Analytics | Expert | Missing | `topics/15-Advanced-Business-Analytics/Expert/PNP-P099` |
@@ -345,3 +345,7 @@
 ## Batch 1
 
 Parent tree audit: 59 folders, 267 missing; no duplicate IDs, incorrect paths, unexpected folders or missing README files. 17 new source-link README folders: SQL Basics (2), Filtering (15). After this commit: 76 planned-present, 250 missing. Existing 59 README contents not individually audited yet; tree inventory verified. No new solves credited.
+
+## Batch 2
+
+Parent tree audit: 76 folders, 250 missing. Added 21 canonical JOIN folders; 25 existing JOIN folders preserved, 46/46 canonical JOIN folders arranged, one alias retained without separate folder. After this commit: 97/326 folders, 229 missing. No new solves credited.
