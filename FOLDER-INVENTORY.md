@@ -126,24 +126,24 @@
 | PNP-P055 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P055/README.md) |
 | PNP-P059 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P059/README.md) |
 | PNP-P084 | GROUP-BY-and-Aggregation | Hard | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Hard/PNP-P084/README.md) |
-| BC-01-012 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-01-012` |
-| BC-08-001 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-001` |
-| BC-08-002 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-002` |
+| BC-01-012 | String-Functions-and-Pattern-Matching | Easy | Present | [Open folder](topics/05-String-Functions-and-Pattern-Matching/Easy/BC-01-012/README.md) |
+| BC-08-001 | String-Functions-and-Pattern-Matching | Easy | Present | [Open folder](topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-001/README.md) |
+| BC-08-002 | String-Functions-and-Pattern-Matching | Easy | Present | [Open folder](topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-002/README.md) |
 | BC-08-003 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-08-003/README.md) |
 | BC-08-004 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-08-004/README.md) |
-| BC-08-005 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-005` |
+| BC-08-005 | String-Functions-and-Pattern-Matching | Easy | Present | [Open folder](topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-005/README.md) |
 | BC-08-006 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-08-006/README.md) |
 | BC-08-007 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-08-007/README.md) |
-| BC-08-009 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-009` |
-| BC-08-011 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-011` |
-| BC-08-012 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-012` |
-| BC-08-013 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-013` |
-| BC-0A-017 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-0A-017` |
-| BC-0A-018 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-0A-018` |
-| BC-0A-020 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-0A-020` |
-| PNP-P003 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/PNP-P003` |
-| PNP-P004 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/PNP-P004` |
-| PNP-P023 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/PNP-P023` |
+| BC-08-009 | String-Functions-and-Pattern-Matching | Easy | Present | [Open folder](topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-009/README.md) |
+| BC-08-011 | String-Functions-and-Pattern-Matching | Easy | Present | [Open folder](topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-011/README.md) |
+| BC-08-012 | String-Functions-and-Pattern-Matching | Easy | Present | [Open folder](topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-012/README.md) |
+| BC-08-013 | String-Functions-and-Pattern-Matching | Easy | Present | [Open folder](topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-013/README.md) |
+| BC-0A-017 | String-Functions-and-Pattern-Matching | Easy | Present | [Open folder](topics/05-String-Functions-and-Pattern-Matching/Easy/BC-0A-017/README.md) |
+| BC-0A-018 | String-Functions-and-Pattern-Matching | Easy | Present | [Open folder](topics/05-String-Functions-and-Pattern-Matching/Easy/BC-0A-018/README.md) |
+| BC-0A-020 | String-Functions-and-Pattern-Matching | Easy | Present | [Open folder](topics/05-String-Functions-and-Pattern-Matching/Easy/BC-0A-020/README.md) |
+| PNP-P003 | String-Functions-and-Pattern-Matching | Easy | Present | [Open folder](topics/05-String-Functions-and-Pattern-Matching/Easy/PNP-P003/README.md) |
+| PNP-P004 | String-Functions-and-Pattern-Matching | Easy | Present | [Open folder](topics/05-String-Functions-and-Pattern-Matching/Easy/PNP-P004/README.md) |
+| PNP-P023 | String-Functions-and-Pattern-Matching | Easy | Present | [Open folder](topics/05-String-Functions-and-Pattern-Matching/Easy/PNP-P023/README.md) |
 | BC-01-009 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/BC-01-009` |
 | BC-0A-019 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/BC-0A-019` |
 | PNP-A091 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/PNP-A091` |
@@ -361,3 +361,7 @@ Parent tree audit confirmed 126 canonical folders. Created next 25 missing Aggre
 ## Batch 3C
 
 Parent tree audit confirmed 151 canonical folders. Created all 13 remaining Aggregation folders in master-index order. Aggregation: 74/74 canonical folders, none missing; two confirmed aliases remain mapped to canonical IDs. Overall: 164/326, 162 missing. No existing question files changed or new solves credited.
+
+## Batch 4
+
+Parent tree audit confirmed 164 canonical folders. Created all 14 canonical String Functions and Pattern Matching folders. String Functions: 14/14, none missing. Overall: 178/326, 148 missing. No existing question files changed or new solves credited.
