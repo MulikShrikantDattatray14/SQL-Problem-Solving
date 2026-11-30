@@ -8,6 +8,8 @@ Difficulty provenance: PNP-A080, PNP-A081, PNP-A082, PNP-A083, PNP-A084 use indi
 
 Difficulty provenance: BC-05-012 are explicitly UNRATED in archived source records; current index ratings are retained reviewer estimates, not provider ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
 
+Difficulty provenance: BC-09-007 are explicitly UNRATED in archived source records; current index ratings are retained reviewer estimates, not provider ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
+
 ## Easy
 
 0 entries.
