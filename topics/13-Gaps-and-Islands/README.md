@@ -2,6 +2,8 @@
 
 [Master index](../../PROBLEM-INDEX.md). Source links retain original question and solution sections; avoid viewing answers before attempting. Provisional entries require full review.
 
+Confirmed duplicate source aliases are retained for traceability, not counted as distinct practice problems.
+
 ## Easy
 
 0 entries.
@@ -21,12 +23,13 @@
 
 ## Hard
 
-4 entries.
+6 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
+| BC-05-012 | [12.Sql Report Contiguous Dates](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/12.Sql%20Report%20Contiguous%20Dates.md>) | Source inspected | Historical unsolved in this archive; duplicate alias of BC-10-004; later archived learner SQL not independently tested |
+| BC-10-004 | [4.Sql Report Contiguous Dates](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/10.%20Recursive%20CTE/4.Sql%20Report%20Contiguous%20Dates.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 | PNP-A081 | [Collapse each customer's consecutive ordering days into startend r](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/13.%20Gaps%20and%20Islands/A081.%20Collapse%20each%20customer%27s%20consecutive%20ordering%20days%20into%20startend%20r.md>) | Provisional | Source indexed; pending independent verification |
 | PNP-A083 | [Customers with three or more consecutive months of orders](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/13.%20Gaps%20and%20Islands/A083.%20Customers%20with%20three%20or%20more%20consecutive%20months%20of%20orders.md>) | Provisional | Source indexed; pending independent verification |
 | PNP-A084 | [Collapse a list of consecutive IDs into compact ranges](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/13.%20Gaps%20and%20Islands/A084.%20Collapse%20a%20list%20of%20consecutive%20IDs%20into%20compact%20ranges.md>) | Provisional | Source indexed; pending independent verification |
 | PNP-P065 | [Longest run of consecutive months with an order](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/13.%20Gaps%20and%20Islands/P065.%20Longest%20run%20of%20consecutive%20months%20with%20an%20order.md>) | Provisional | Source indexed; pending independent verification |
-
