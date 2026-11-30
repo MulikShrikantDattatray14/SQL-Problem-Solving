@@ -260,15 +260,15 @@
 | PNP-A059 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/PNP-A059/README.md) |
 | PNP-A072 | Window-Functions | Hard | Present | [Open folder](topics/10-Window-Functions/Hard/PNP-A072/README.md) |
 | PNP-P078 | Window-Functions | Hard | Present | [Open folder](topics/10-Window-Functions/Hard/PNP-P078/README.md) |
-| BC-10-001 | Recursive-CTEs | Medium | Missing | `topics/11-Recursive-CTEs/Medium/BC-10-001` |
-| BC-10-002 | Recursive-CTEs | Medium | Missing | `topics/11-Recursive-CTEs/Medium/BC-10-002` |
-| PNP-A046 | Recursive-CTEs | Medium | Missing | `topics/11-Recursive-CTEs/Medium/PNP-A046` |
-| PNP-A047 | Recursive-CTEs | Medium | Missing | `topics/11-Recursive-CTEs/Medium/PNP-A047` |
-| PNP-A049 | Recursive-CTEs | Medium | Missing | `topics/11-Recursive-CTEs/Medium/PNP-A049` |
-| PNP-A050 | Recursive-CTEs | Hard | Missing | `topics/11-Recursive-CTEs/Hard/PNP-A050` |
+| BC-10-001 | Recursive-CTEs | Medium | Present | [Open folder](topics/11-Recursive-CTEs/Medium/BC-10-001/README.md) |
+| BC-10-002 | Recursive-CTEs | Medium | Present | [Open folder](topics/11-Recursive-CTEs/Medium/BC-10-002/README.md) |
+| PNP-A046 | Recursive-CTEs | Medium | Present | [Open folder](topics/11-Recursive-CTEs/Medium/PNP-A046/README.md) |
+| PNP-A047 | Recursive-CTEs | Medium | Present | [Open folder](topics/11-Recursive-CTEs/Medium/PNP-A047/README.md) |
+| PNP-A049 | Recursive-CTEs | Medium | Present | [Open folder](topics/11-Recursive-CTEs/Medium/PNP-A049/README.md) |
+| PNP-A050 | Recursive-CTEs | Hard | Present | [Open folder](topics/11-Recursive-CTEs/Hard/PNP-A050/README.md) |
 | BC-10-003 | Window-Functions | Hard | Present | [Open folder](topics/10-Window-Functions/Hard/BC-10-003/README.md) |
 | BC-10-004 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/BC-10-004` |
-| PNP-A048 | Recursive-CTEs | Hard | Missing | `topics/11-Recursive-CTEs/Hard/PNP-A048` |
+| PNP-A048 | Recursive-CTEs | Hard | Present | [Open folder](topics/11-Recursive-CTEs/Hard/PNP-A048/README.md) |
 | PNP-P005 | Date-and-Time | Easy | Missing | `topics/12-Date-and-Time/Easy/PNP-P005` |
 | PNP-A096 | Date-and-Time | Medium | Missing | `topics/12-Date-and-Time/Medium/PNP-A096` |
 | PNP-A097 | Date-and-Time | Medium | Missing | `topics/12-Date-and-Time/Medium/PNP-A097` |
@@ -393,3 +393,7 @@ Parent tree audit confirmed 226 canonical folders. Created the next 25 missing c
 ## Batch 9C
 
 Parent tree audit confirmed 251 canonical folders. Created all ten remaining canonical Window Functions question folders in master-index order. Window Functions: 60/60, none missing; one confirmed alias remains mapped to its canonical ID. Overall: 261/326, 65 missing. No existing question files changed or new solves credited.
+
+## Batch 10
+
+Parent tree audit confirmed 261 canonical folders. Created all seven canonical Recursive CTE question folders in master-index order. Recursive CTEs: 7/7, none missing. Overall: 268/326, 58 missing. No existing question files changed or new solves credited.
