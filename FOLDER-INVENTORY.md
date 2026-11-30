@@ -67,35 +67,35 @@
 | BC-03-002 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-002/README.md) |
 | BC-03-003 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-003/README.md) |
 | BC-03-006 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-006/README.md) |
-| BC-03-007 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-007` |
-| BC-03-008 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-008` |
-| BC-03-009 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-009` |
-| BC-03-011 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-011` |
-| BC-04-001 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-04-001` |
-| BC-04-002 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-04-002` |
-| BC-04-003 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-04-003` |
+| BC-03-007 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-007/README.md) |
+| BC-03-008 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-008/README.md) |
+| BC-03-009 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-009/README.md) |
+| BC-03-011 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-011/README.md) |
+| BC-04-001 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-04-001/README.md) |
+| BC-04-002 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-04-002/README.md) |
+| BC-04-003 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-04-003/README.md) |
 | BC-04-007 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-04-007/README.md) |
 | BC-04-008 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-04-008/README.md) |
 | BC-04-009 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-04-009/README.md) |
 | BC-04-010 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-04-010/README.md) |
-| BC-0A-001 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-001` |
-| BC-0A-002 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-002` |
-| BC-0A-003 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-003` |
-| BC-0A-005 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-005` |
-| BC-0A-012 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-012` |
-| BC-0A-014 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-014` |
-| BC-0A-022 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-022` |
-| BC-0A-023 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-023` |
-| BC-0A-024 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-024` |
-| BC-0A-025 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-025` |
-| PNP-A016 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-A016` |
-| PNP-A020 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-A020` |
-| PNP-P009 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P009` |
-| PNP-P010 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P010` |
-| PNP-P011 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P011` |
-| PNP-P012 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P012` |
-| PNP-P013 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P013` |
-| PNP-P014 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P014` |
+| BC-0A-001 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-001/README.md) |
+| BC-0A-002 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-002/README.md) |
+| BC-0A-003 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-003/README.md) |
+| BC-0A-005 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-005/README.md) |
+| BC-0A-012 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-012/README.md) |
+| BC-0A-014 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-014/README.md) |
+| BC-0A-022 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-022/README.md) |
+| BC-0A-023 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-023/README.md) |
+| BC-0A-024 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-024/README.md) |
+| BC-0A-025 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-025/README.md) |
+| PNP-A016 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/PNP-A016/README.md) |
+| PNP-A020 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/PNP-A020/README.md) |
+| PNP-P009 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P009/README.md) |
+| PNP-P010 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P010/README.md) |
+| PNP-P011 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P011/README.md) |
+| PNP-P012 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P012/README.md) |
+| PNP-P013 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P013/README.md) |
+| PNP-P014 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P014/README.md) |
 | PNP-P021 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P021` |
 | PNP-P022 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P022` |
 | PNP-P025 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P025` |
@@ -349,3 +349,7 @@ Parent tree audit: 59 folders, 267 missing; no duplicate IDs, incorrect paths, u
 ## Batch 2
 
 Parent tree audit: 76 folders, 250 missing. Added 21 canonical JOIN folders; 25 existing JOIN folders preserved, 46/46 canonical JOIN folders arranged, one alias retained without separate folder. After this commit: 97/326 folders, 229 missing. No new solves credited.
+
+## Batch 3A
+
+Parent tree audit confirmed 101 canonical folders, including four added by intervening commit. Created first 25 missing Aggregation folders in master-index order. Aggregation: 36/74 canonical folders, 38 missing. Overall: 126/326, 200 missing. No existing question files changed or new solves credited.
