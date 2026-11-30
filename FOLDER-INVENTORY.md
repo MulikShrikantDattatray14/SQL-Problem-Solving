@@ -269,23 +269,23 @@
 | BC-10-003 | Window-Functions | Hard | Present | [Open folder](topics/10-Window-Functions/Hard/BC-10-003/README.md) |
 | BC-10-004 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/BC-10-004` |
 | PNP-A048 | Recursive-CTEs | Hard | Present | [Open folder](topics/11-Recursive-CTEs/Hard/PNP-A048/README.md) |
-| PNP-P005 | Date-and-Time | Easy | Missing | `topics/12-Date-and-Time/Easy/PNP-P005` |
-| PNP-A096 | Date-and-Time | Medium | Missing | `topics/12-Date-and-Time/Medium/PNP-A096` |
-| PNP-A097 | Date-and-Time | Medium | Missing | `topics/12-Date-and-Time/Medium/PNP-A097` |
-| PNP-A098 | Date-and-Time | Medium | Missing | `topics/12-Date-and-Time/Medium/PNP-A098` |
-| PNP-A099 | Date-and-Time | Medium | Missing | `topics/12-Date-and-Time/Medium/PNP-A099` |
-| PNP-P020 | Date-and-Time | Easy | Missing | `topics/12-Date-and-Time/Easy/PNP-P020` |
-| PNP-P040 | Date-and-Time | Medium | Missing | `topics/12-Date-and-Time/Medium/PNP-P040` |
-| PNP-P064 | Date-and-Time | Hard | Missing | `topics/12-Date-and-Time/Hard/PNP-P064` |
-| PNP-P066 | Date-and-Time | Hard | Missing | `topics/12-Date-and-Time/Hard/PNP-P066` |
-| PNP-P069 | Date-and-Time | Hard | Missing | `topics/12-Date-and-Time/Hard/PNP-P069` |
-| PNP-P076 | Date-and-Time | Hard | Missing | `topics/12-Date-and-Time/Hard/PNP-P076` |
-| PNP-P081 | Date-and-Time | Hard | Missing | `topics/12-Date-and-Time/Hard/PNP-P081` |
-| PNP-A100 | Date-and-Time | Hard | Missing | `topics/12-Date-and-Time/Hard/PNP-A100` |
-| PNP-P061 | Date-and-Time | Hard | Missing | `topics/12-Date-and-Time/Hard/PNP-P061` |
-| PNP-P075 | Date-and-Time | Hard | Missing | `topics/12-Date-and-Time/Hard/PNP-P075` |
-| PNP-P085 | Date-and-Time | Hard | Missing | `topics/12-Date-and-Time/Hard/PNP-P085` |
-| PNP-P091 | Date-and-Time | Expert | Missing | `topics/12-Date-and-Time/Expert/PNP-P091` |
+| PNP-P005 | Date-and-Time | Easy | Present | [Open folder](topics/12-Date-and-Time/Easy/PNP-P005/README.md) |
+| PNP-A096 | Date-and-Time | Medium | Present | [Open folder](topics/12-Date-and-Time/Medium/PNP-A096/README.md) |
+| PNP-A097 | Date-and-Time | Medium | Present | [Open folder](topics/12-Date-and-Time/Medium/PNP-A097/README.md) |
+| PNP-A098 | Date-and-Time | Medium | Present | [Open folder](topics/12-Date-and-Time/Medium/PNP-A098/README.md) |
+| PNP-A099 | Date-and-Time | Medium | Present | [Open folder](topics/12-Date-and-Time/Medium/PNP-A099/README.md) |
+| PNP-P020 | Date-and-Time | Easy | Present | [Open folder](topics/12-Date-and-Time/Easy/PNP-P020/README.md) |
+| PNP-P040 | Date-and-Time | Medium | Present | [Open folder](topics/12-Date-and-Time/Medium/PNP-P040/README.md) |
+| PNP-P064 | Date-and-Time | Hard | Present | [Open folder](topics/12-Date-and-Time/Hard/PNP-P064/README.md) |
+| PNP-P066 | Date-and-Time | Hard | Present | [Open folder](topics/12-Date-and-Time/Hard/PNP-P066/README.md) |
+| PNP-P069 | Date-and-Time | Hard | Present | [Open folder](topics/12-Date-and-Time/Hard/PNP-P069/README.md) |
+| PNP-P076 | Date-and-Time | Hard | Present | [Open folder](topics/12-Date-and-Time/Hard/PNP-P076/README.md) |
+| PNP-P081 | Date-and-Time | Hard | Present | [Open folder](topics/12-Date-and-Time/Hard/PNP-P081/README.md) |
+| PNP-A100 | Date-and-Time | Hard | Present | [Open folder](topics/12-Date-and-Time/Hard/PNP-A100/README.md) |
+| PNP-P061 | Date-and-Time | Hard | Present | [Open folder](topics/12-Date-and-Time/Hard/PNP-P061/README.md) |
+| PNP-P075 | Date-and-Time | Hard | Present | [Open folder](topics/12-Date-and-Time/Hard/PNP-P075/README.md) |
+| PNP-P085 | Date-and-Time | Hard | Present | [Open folder](topics/12-Date-and-Time/Hard/PNP-P085/README.md) |
+| PNP-P091 | Date-and-Time | Expert | Present | [Open folder](topics/12-Date-and-Time/Expert/PNP-P091/README.md) |
 | PNP-A080 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/PNP-A080` |
 | PNP-A082 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/PNP-A082` |
 | PNP-A081 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/PNP-A081` |
@@ -397,3 +397,7 @@ Parent tree audit confirmed 251 canonical folders. Created all ten remaining can
 ## Batch 10
 
 Parent tree audit confirmed 261 canonical folders. Created all seven canonical Recursive CTE question folders in master-index order. Recursive CTEs: 7/7, none missing. Overall: 268/326, 58 missing. No existing question files changed or new solves credited.
+
+## Batch 11
+
+Parent tree audit confirmed 268 canonical folders. Created all 17 canonical Date and Time question folders in master-index order. Date and Time: 17/17, none missing. Overall: 285/326, 41 missing. No existing question files changed or new solves credited.
