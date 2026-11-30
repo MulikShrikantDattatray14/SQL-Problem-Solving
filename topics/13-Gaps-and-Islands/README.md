@@ -23,11 +23,12 @@ Confirmed duplicate source aliases are retained for traceability, not counted as
 
 ## Hard
 
-6 entries.
+7 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
 | BC-05-012 | [12.Sql Report Contiguous Dates](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/12.Sql%20Report%20Contiguous%20Dates.md>) | Source inspected | Historical unsolved in this archive; duplicate alias of BC-10-004; later archived learner SQL not independently tested |
+| BC-09-007 | [7.Sql Find The Start And End Number Of Continuous Ranges](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/9.%20Windowing%20Functions/7.Sql%20Find%20The%20Start%20And%20End%20Number%20Of%20Continuous%20Ranges.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 | BC-10-004 | [4.Sql Report Contiguous Dates](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/10.%20Recursive%20CTE/4.Sql%20Report%20Contiguous%20Dates.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 | PNP-A081 | [Collapse each customer's consecutive ordering days into startend r](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/13.%20Gaps%20and%20Islands/A081.%20Collapse%20each%20customer%27s%20consecutive%20ordering%20days%20into%20startend%20r.md>) | Provisional | Source indexed; pending independent verification |
 | PNP-A083 | [Customers with three or more consecutive months of orders](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/13.%20Gaps%20and%20Islands/A083.%20Customers%20with%20three%20or%20more%20consecutive%20months%20of%20orders.md>) | Provisional | Source indexed; pending independent verification |
