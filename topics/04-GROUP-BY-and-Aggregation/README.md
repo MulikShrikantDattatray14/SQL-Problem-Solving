@@ -4,7 +4,7 @@
 
 ## Easy
 
-39 entries.
+40 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
@@ -47,6 +47,7 @@
 | BC-08-004 | [4.Sql Queries Quality And Percentage](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/8.%20Advance%20string%20functions%2C%20regex%20and%20clause/4.Sql%20Queries%20Quality%20And%20Percentage.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 | BC-05-001 | [1.Sql Queries Quality And Percentage](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/1.Sql%20Queries%20Quality%20And%20Percentage.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 | BC-05-002 | [2.Sql Percentage Of Users Attended A Contest](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/2.Sql%20Percentage%20Of%20Users%20Attended%20A%20Contest.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-07-001 | [1.Sql Top Travellers](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/1.Sql%20Top%20Travellers.md>) | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 
 ## Medium
 
