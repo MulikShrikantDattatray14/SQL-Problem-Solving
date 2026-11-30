@@ -4,7 +4,7 @@
 
 ## Easy
 
-20 entries.
+19 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
@@ -12,7 +12,6 @@
 | BC-08-001 | [1.Sql Patients With A Condition](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/8.%20Advance%20string%20functions%2C%20regex%20and%20clause/1.Sql%20Patients%20With%20A%20Condition.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | BC-08-002 | [2.Sql Fix Names In A Table](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/8.%20Advance%20string%20functions%2C%20regex%20and%20clause/2.Sql%20Fix%20Names%20In%20A%20Table.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | BC-08-003 | [3.Sql Group Sold Products By The Date](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/8.%20Advance%20string%20functions%2C%20regex%20and%20clause/3.Sql%20Group%20Sold%20Products%20By%20The%20Date.md>) | Provisional | Historical coursework reported; individual evidence pending |
-| BC-08-004 | [4.Sql Queries Quality And Percentage](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/8.%20Advance%20string%20functions%2C%20regex%20and%20clause/4.Sql%20Queries%20Quality%20And%20Percentage.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | BC-08-005 | [5.Sql Find Users With Valid E-Mails](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/8.%20Advance%20string%20functions%2C%20regex%20and%20clause/5.Sql%20Find%20Users%20With%20Valid%20E-Mails.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | BC-08-006 | [6.Sql List The Products Ordered In A Period](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/8.%20Advance%20string%20functions%2C%20regex%20and%20clause/6.Sql%20List%20The%20Products%20Ordered%20In%20A%20Period.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | BC-08-007 | [7.Sql List The Products Ordered In A Period](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/8.%20Advance%20string%20functions%2C%20regex%20and%20clause/7.Sql%20List%20The%20Products%20Ordered%20In%20A%20Period.md>) | Provisional | Historical coursework reported; individual evidence pending |
@@ -43,5 +42,4 @@
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
-
 
