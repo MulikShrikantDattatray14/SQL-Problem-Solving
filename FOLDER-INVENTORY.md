@@ -200,32 +200,32 @@
 | PNP-A007 | Set-Operations | Medium | Present | [Open folder](topics/09-Set-Operations/Medium/PNP-A007/README.md) |
 | PNP-A026 | Set-Operations | Medium | Present | [Open folder](topics/09-Set-Operations/Medium/PNP-A026/README.md) |
 | PNP-P057 | Set-Operations | Medium | Present | [Open folder](topics/09-Set-Operations/Medium/PNP-P057/README.md) |
-| BC-0A-026 | Window-Functions | Easy | Missing | `topics/10-Window-Functions/Easy/BC-0A-026` |
-| BC-09-001 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-001` |
-| BC-09-002 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-002` |
-| BC-09-003 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/BC-09-003` |
-| BC-09-004 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-004` |
-| BC-09-005 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-005` |
-| BC-09-006 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-006` |
+| BC-0A-026 | Window-Functions | Easy | Present | [Open folder](topics/10-Window-Functions/Easy/BC-0A-026/README.md) |
+| BC-09-001 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/BC-09-001/README.md) |
+| BC-09-002 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/BC-09-002/README.md) |
+| BC-09-003 | Window-Functions | Hard | Present | [Open folder](topics/10-Window-Functions/Hard/BC-09-003/README.md) |
+| BC-09-004 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/BC-09-004/README.md) |
+| BC-09-005 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/BC-09-005/README.md) |
+| BC-09-006 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/BC-09-006/README.md) |
 | BC-09-007 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/BC-09-007` |
-| BC-09-008 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-008` |
-| BC-09-009 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-009` |
-| BC-09-011 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-011` |
-| BC-09-012 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-012` |
-| BC-09-013 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-013` |
-| BC-09-014 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-014` |
-| PNP-A003 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A003` |
-| PNP-A015 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A015` |
-| PNP-A051 | Window-Functions | Easy | Missing | `topics/10-Window-Functions/Easy/PNP-A051` |
-| PNP-A052 | Window-Functions | Easy | Missing | `topics/10-Window-Functions/Easy/PNP-A052` |
-| PNP-A053 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A053` |
-| PNP-A055 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A055` |
-| PNP-A056 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A056` |
-| PNP-A057 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A057` |
-| PNP-A058 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A058` |
-| PNP-A060 | Window-Functions | Easy | Missing | `topics/10-Window-Functions/Easy/PNP-A060` |
-| PNP-A061 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A061` |
-| PNP-A062 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A062` |
+| BC-09-008 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/BC-09-008/README.md) |
+| BC-09-009 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/BC-09-009/README.md) |
+| BC-09-011 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/BC-09-011/README.md) |
+| BC-09-012 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/BC-09-012/README.md) |
+| BC-09-013 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/BC-09-013/README.md) |
+| BC-09-014 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/BC-09-014/README.md) |
+| PNP-A003 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/PNP-A003/README.md) |
+| PNP-A015 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/PNP-A015/README.md) |
+| PNP-A051 | Window-Functions | Easy | Present | [Open folder](topics/10-Window-Functions/Easy/PNP-A051/README.md) |
+| PNP-A052 | Window-Functions | Easy | Present | [Open folder](topics/10-Window-Functions/Easy/PNP-A052/README.md) |
+| PNP-A053 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/PNP-A053/README.md) |
+| PNP-A055 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/PNP-A055/README.md) |
+| PNP-A056 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/PNP-A056/README.md) |
+| PNP-A057 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/PNP-A057/README.md) |
+| PNP-A058 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/PNP-A058/README.md) |
+| PNP-A060 | Window-Functions | Easy | Present | [Open folder](topics/10-Window-Functions/Easy/PNP-A060/README.md) |
+| PNP-A061 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/PNP-A061/README.md) |
+| PNP-A062 | Window-Functions | Medium | Present | [Open folder](topics/10-Window-Functions/Medium/PNP-A062/README.md) |
 | PNP-A063 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A063` |
 | PNP-A064 | Window-Functions | Easy | Missing | `topics/10-Window-Functions/Easy/PNP-A064` |
 | PNP-A065 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/PNP-A065` |
@@ -381,3 +381,7 @@ Parent tree audit confirmed 190 canonical folders. Created all seven canonical C
 ## Batch 8
 
 Parent tree audit confirmed 197 canonical folders. Created the four remaining canonical Set Operations question folders. Set Operations: 8/8, none missing. Overall: 201/326, 125 missing. No existing question files changed or new solves credited.
+
+## Batch 9A
+
+Parent tree audit confirmed 201 canonical folders. Created the first 25 missing canonical Window Functions question folders in master-index order. Window Functions: 25/60, 35 missing. Overall: 226/326, 100 missing. No existing question files changed or new solves credited.
