@@ -16,4 +16,4 @@ Review exact source, classify by primary topic and Easy/Medium/Hard, retain orig
 - [Duplicate and variant audit](DUPLICATE-AUDIT.md)
 - [Current progress and remaining source verification](PROGRESS.md)
 
-140 classifications have been inspected against archived source documents; 192 remain provisional. See PROGRESS.md for current counts. All 16 topic indexes contain Easy, Medium and Hard sections. The public repository links to existing source material rather than republishing unlicensed course content.
+All 332 exercise classifications and difficulty records reconciled against archived sources; all 16 topic indexes checked. Working canonical count 326 after six confirmed aliases. Folder arrangement: 76/326 expected folders after batch 1; see [canonical folder inventory](FOLDER-INVENTORY.md) and PROGRESS.md. Original materials and solution execution are not independently verified. The public repository links to existing source material rather than republishing unlicensed course content.

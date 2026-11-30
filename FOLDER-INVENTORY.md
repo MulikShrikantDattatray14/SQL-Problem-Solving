@@ -1,0 +1,347 @@
+# Canonical question folder inventory
+
+332 source exercise records; 326 working canonical questions after six confirmed aliases. Folder presence verified against the parent Git tree; new paths added in this commit. Existing files are preserved. Source records and historical solutions remain linked, not copied. Folder presence is not solution verification.
+
+| ID | Topic | Difficulty | Folder status | Folder or planned path |
+|---|---|---|---|---|
+| BC-01-011 | SQL-Basics-and-SELECT | Easy | Present | [Open folder](topics/01-SQL-Basics-and-SELECT/Easy/BC-01-011/README.md) |
+| PNP-P001 | SQL-Basics-and-SELECT | Easy | Present | [Open folder](topics/01-SQL-Basics-and-SELECT/Easy/PNP-P001/README.md) |
+| BC-01-001 | Filtering-Sorting-and-Conditional-Logic | Easy | Present | [Open folder](topics/02-Filtering-Sorting-and-Conditional-Logic/Easy/BC-01-001/README.md) |
+| BC-01-002 | Filtering-Sorting-and-Conditional-Logic | Easy | Present | [Open folder](topics/02-Filtering-Sorting-and-Conditional-Logic/Easy/BC-01-002/README.md) |
+| BC-01-005 | Filtering-Sorting-and-Conditional-Logic | Easy | Present | [Open folder](topics/02-Filtering-Sorting-and-Conditional-Logic/Easy/BC-01-005/README.md) |
+| BC-01-006 | Filtering-Sorting-and-Conditional-Logic | Easy | Present | [Open folder](topics/02-Filtering-Sorting-and-Conditional-Logic/Easy/BC-01-006/README.md) |
+| BC-01-007 | Filtering-Sorting-and-Conditional-Logic | Easy | Present | [Open folder](topics/02-Filtering-Sorting-and-Conditional-Logic/Easy/BC-01-007/README.md) |
+| BC-01-008 | Filtering-Sorting-and-Conditional-Logic | Easy | Present | [Open folder](topics/02-Filtering-Sorting-and-Conditional-Logic/Easy/BC-01-008/README.md) |
+| BC-01-010 | Filtering-Sorting-and-Conditional-Logic | Easy | Present | [Open folder](topics/02-Filtering-Sorting-and-Conditional-Logic/Easy/BC-01-010/README.md) |
+| BC-0A-004 | Filtering-Sorting-and-Conditional-Logic | Easy | Present | [Open folder](topics/02-Filtering-Sorting-and-Conditional-Logic/Easy/BC-0A-004/README.md) |
+| BC-0A-006 | Filtering-Sorting-and-Conditional-Logic | Easy | Present | [Open folder](topics/02-Filtering-Sorting-and-Conditional-Logic/Easy/BC-0A-006/README.md) |
+| BC-0A-007 | Filtering-Sorting-and-Conditional-Logic | Easy | Present | [Open folder](topics/02-Filtering-Sorting-and-Conditional-Logic/Easy/BC-0A-007/README.md) |
+| BC-0A-008 | Filtering-Sorting-and-Conditional-Logic | Easy | Present | [Open folder](topics/02-Filtering-Sorting-and-Conditional-Logic/Easy/BC-0A-008/README.md) |
+| BC-0A-009 | Filtering-Sorting-and-Conditional-Logic | Easy | Present | [Open folder](topics/02-Filtering-Sorting-and-Conditional-Logic/Easy/BC-0A-009/README.md) |
+| BC-0A-013 | Filtering-Sorting-and-Conditional-Logic | Easy | Present | [Open folder](topics/02-Filtering-Sorting-and-Conditional-Logic/Easy/BC-0A-013/README.md) |
+| PNP-P002 | Filtering-Sorting-and-Conditional-Logic | Easy | Present | [Open folder](topics/02-Filtering-Sorting-and-Conditional-Logic/Easy/PNP-P002/README.md) |
+| PNP-P008 | Filtering-Sorting-and-Conditional-Logic | Easy | Present | [Open folder](topics/02-Filtering-Sorting-and-Conditional-Logic/Easy/PNP-P008/README.md) |
+| BC-01-013 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-01-013` |
+| BC-02-001 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-02-001` |
+| BC-02-002 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-02-002` |
+| BC-02-003 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-02-003` |
+| BC-02-006 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-02-006` |
+| BC-02-007 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-02-007` |
+| BC-02-008 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-02-008` |
+| BC-02-011 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-02-011` |
+| BC-02-012 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-02-012` |
+| BC-0A-010 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-0A-010` |
+| BC-0A-011 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-0A-011` |
+| BC-0A-015 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-0A-015` |
+| BC-0A-016 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-0A-016` |
+| BC-0A-021 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-0A-021` |
+| PNP-A001 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/PNP-A001/README.md) |
+| PNP-A004 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/PNP-A004/README.md) |
+| PNP-A005 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/PNP-A005/README.md) |
+| PNP-A010 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/PNP-A010/README.md) |
+| PNP-A012 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/PNP-A012/README.md) |
+| PNP-A014 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/PNP-A014/README.md) |
+| PNP-P015 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/PNP-P015/README.md) |
+| PNP-P016 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/PNP-P016/README.md) |
+| PNP-P017 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/PNP-P017/README.md) |
+| PNP-P018 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/PNP-P018/README.md) |
+| PNP-P019 | JOINs | Easy | Present | [Open folder](topics/03-JOINs/Easy/PNP-P019/README.md) |
+| BC-02-004 | JOINs | Medium | Missing | `topics/03-JOINs/Medium/BC-02-004` |
+| BC-02-009 | JOINs | Medium | Missing | `topics/03-JOINs/Medium/BC-02-009` |
+| BC-07-005 | JOINs | Medium | Missing | `topics/03-JOINs/Medium/BC-07-005` |
+| PNP-A006 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/PNP-A006/README.md) |
+| PNP-A008 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/PNP-A008/README.md) |
+| PNP-A009 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/PNP-A009/README.md) |
+| PNP-A011 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/PNP-A011/README.md) |
+| PNP-A013 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/PNP-A013/README.md) |
+| PNP-P026 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/PNP-P026/README.md) |
+| PNP-P027 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/PNP-P027/README.md) |
+| PNP-P029 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/PNP-P029/README.md) |
+| PNP-P038 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/PNP-P038/README.md) |
+| PNP-P039 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/PNP-P039/README.md) |
+| PNP-P046 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/PNP-P046/README.md) |
+| PNP-P053 | JOINs | Medium | Present | [Open folder](topics/03-JOINs/Medium/PNP-P053/README.md) |
+| PNP-P070 | JOINs | Hard | Present | [Open folder](topics/03-JOINs/Hard/PNP-P070/README.md) |
+| PNP-P077 | JOINs | Hard | Present | [Open folder](topics/03-JOINs/Hard/PNP-P077/README.md) |
+| BC-03-001 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-001` |
+| BC-03-002 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-002` |
+| BC-03-003 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-003` |
+| BC-03-006 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-006` |
+| BC-03-007 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-007` |
+| BC-03-008 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-008` |
+| BC-03-009 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-009` |
+| BC-03-011 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-03-011` |
+| BC-04-001 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-04-001` |
+| BC-04-002 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-04-002` |
+| BC-04-003 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-04-003` |
+| BC-04-007 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-04-007/README.md) |
+| BC-04-008 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-04-008/README.md) |
+| BC-04-009 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-04-009/README.md) |
+| BC-04-010 | GROUP-BY-and-Aggregation | Easy | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Easy/BC-04-010/README.md) |
+| BC-0A-001 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-001` |
+| BC-0A-002 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-002` |
+| BC-0A-003 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-003` |
+| BC-0A-005 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-005` |
+| BC-0A-012 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-012` |
+| BC-0A-014 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-014` |
+| BC-0A-022 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-022` |
+| BC-0A-023 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-023` |
+| BC-0A-024 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-024` |
+| BC-0A-025 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-0A-025` |
+| PNP-A016 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-A016` |
+| PNP-A020 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-A020` |
+| PNP-P009 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P009` |
+| PNP-P010 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P010` |
+| PNP-P011 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P011` |
+| PNP-P012 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P012` |
+| PNP-P013 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P013` |
+| PNP-P014 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P014` |
+| PNP-P021 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P021` |
+| PNP-P022 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P022` |
+| PNP-P025 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/PNP-P025` |
+| BC-03-004 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/BC-03-004` |
+| BC-03-005 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/BC-03-005` |
+| BC-03-010 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/BC-03-010` |
+| BC-04-004 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-04-004/README.md) |
+| BC-04-005 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-04-005/README.md) |
+| BC-04-006 | GROUP-BY-and-Aggregation | Medium | Present | [Open folder](topics/04-GROUP-BY-and-Aggregation/Medium/BC-04-006/README.md) |
+| PNP-A017 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A017` |
+| PNP-A018 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A018` |
+| PNP-A019 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A019` |
+| PNP-A021 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A021` |
+| PNP-A022 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A022` |
+| PNP-A023 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A023` |
+| PNP-A024 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A024` |
+| PNP-A025 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A025` |
+| PNP-A027 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A027` |
+| PNP-A039 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-A039` |
+| PNP-P035 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P035` |
+| PNP-P036 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P036` |
+| PNP-P047 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P047` |
+| PNP-P048 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P048` |
+| PNP-P050 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P050` |
+| PNP-P051 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P051` |
+| PNP-P052 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P052` |
+| PNP-P054 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P054` |
+| PNP-P055 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P055` |
+| PNP-P059 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/PNP-P059` |
+| PNP-P084 | GROUP-BY-and-Aggregation | Hard | Missing | `topics/04-GROUP-BY-and-Aggregation/Hard/PNP-P084` |
+| BC-01-012 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-01-012` |
+| BC-08-001 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-001` |
+| BC-08-002 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-002` |
+| BC-08-003 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-08-003` |
+| BC-08-004 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-08-004` |
+| BC-08-005 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-005` |
+| BC-08-006 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-08-006` |
+| BC-08-007 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-08-007` |
+| BC-08-009 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-009` |
+| BC-08-011 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-011` |
+| BC-08-012 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-012` |
+| BC-08-013 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-08-013` |
+| BC-0A-017 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-0A-017` |
+| BC-0A-018 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-0A-018` |
+| BC-0A-020 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/BC-0A-020` |
+| PNP-P003 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/PNP-P003` |
+| PNP-P004 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/PNP-P004` |
+| PNP-P023 | String-Functions-and-Pattern-Matching | Easy | Missing | `topics/05-String-Functions-and-Pattern-Matching/Easy/PNP-P023` |
+| BC-01-009 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/BC-01-009` |
+| BC-0A-019 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/BC-0A-019` |
+| PNP-A091 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/PNP-A091` |
+| PNP-A092 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/PNP-A092` |
+| PNP-A093 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/PNP-A093` |
+| PNP-A094 | NULL-Handling | Medium | Missing | `topics/06-NULL-Handling/Medium/PNP-A094` |
+| PNP-A095 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/PNP-A095` |
+| PNP-P006 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/PNP-P006` |
+| PNP-P007 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/PNP-P007` |
+| PNP-P024 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/PNP-P024` |
+| BC-06-001 | Subqueries | Easy | Present | [Open folder](topics/07-Subqueries/Easy/BC-06-001/README.md) |
+| BC-06-002 | Subqueries | Easy | Present | [Open folder](topics/07-Subqueries/Easy/BC-06-002/README.md) |
+| PNP-A036 | Subqueries | Easy | Present | [Open folder](topics/07-Subqueries/Easy/PNP-A036/README.md) |
+| BC-01-003 | Subqueries | Medium | Missing | `topics/07-Subqueries/Medium/BC-01-003` |
+| BC-02-010 | Subqueries | Medium | Missing | `topics/07-Subqueries/Medium/BC-02-010` |
+| BC-06-003 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/BC-06-003/README.md) |
+| BC-06-006 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/BC-06-006/README.md) |
+| PNP-A002 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/PNP-A002/README.md) |
+| PNP-A028 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/PNP-A028/README.md) |
+| PNP-A029 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/PNP-A029/README.md) |
+| PNP-A030 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/PNP-A030/README.md) |
+| PNP-A033 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/PNP-A033/README.md) |
+| PNP-A034 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/PNP-A034/README.md) |
+| PNP-A035 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/PNP-A035/README.md) |
+| PNP-A037 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/PNP-A037/README.md) |
+| PNP-P028 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/PNP-P028/README.md) |
+| PNP-P031 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/PNP-P031/README.md) |
+| PNP-P032 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/PNP-P032/README.md) |
+| PNP-P033 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/PNP-P033/README.md) |
+| PNP-P056 | Subqueries | Medium | Present | [Open folder](topics/07-Subqueries/Medium/PNP-P056/README.md) |
+| PNP-A031 | Subqueries | Hard | Present | [Open folder](topics/07-Subqueries/Hard/PNP-A031/README.md) |
+| PNP-A032 | Subqueries | Hard | Present | [Open folder](topics/07-Subqueries/Hard/PNP-A032/README.md) |
+| PNP-A038 | Subqueries | Hard | Present | [Open folder](topics/07-Subqueries/Hard/PNP-A038/README.md) |
+| PNP-A078 | Subqueries | Hard | Present | [Open folder](topics/07-Subqueries/Hard/PNP-A078/README.md) |
+| PNP-P080 | Subqueries | Hard | Present | [Open folder](topics/07-Subqueries/Hard/PNP-P080/README.md) |
+| BC-05-001 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-05-001` |
+| BC-05-002 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-05-002` |
+| BC-05-003 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-003` |
+| BC-05-006 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-006` |
+| BC-05-007 | Set-Operations | Medium | Missing | `topics/09-Set-Operations/Medium/BC-05-007` |
+| BC-05-008 | JOINs | Medium | Missing | `topics/03-JOINs/Medium/BC-05-008` |
+| BC-05-009 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-009` |
+| BC-05-010 | GROUP-BY-and-Aggregation | Medium | Missing | `topics/04-GROUP-BY-and-Aggregation/Medium/BC-05-010` |
+| PNP-A040 | CTEs | Medium | Missing | `topics/08-CTEs/Medium/PNP-A040` |
+| PNP-A041 | CTEs | Medium | Missing | `topics/08-CTEs/Medium/PNP-A041` |
+| PNP-A043 | CTEs | Medium | Missing | `topics/08-CTEs/Medium/PNP-A043` |
+| PNP-A044 | CTEs | Medium | Missing | `topics/08-CTEs/Medium/PNP-A044` |
+| PNP-A045 | CTEs | Medium | Missing | `topics/08-CTEs/Medium/PNP-A045` |
+| PNP-P030 | CTEs | Medium | Missing | `topics/08-CTEs/Medium/PNP-P030` |
+| PNP-A042 | CTEs | Hard | Missing | `topics/08-CTEs/Hard/PNP-A042` |
+| BC-01-004 | Set-Operations | Easy | Missing | `topics/09-Set-Operations/Easy/BC-01-004` |
+| BC-06-004 | Set-Operations | Medium | Present | [Open folder](topics/09-Set-Operations/Medium/BC-06-004/README.md) |
+| BC-06-005 | Set-Operations | Medium | Present | [Open folder](topics/09-Set-Operations/Medium/BC-06-005/README.md) |
+| PNP-A007 | Set-Operations | Medium | Present | [Open folder](topics/09-Set-Operations/Medium/PNP-A007/README.md) |
+| PNP-A026 | Set-Operations | Medium | Missing | `topics/09-Set-Operations/Medium/PNP-A026` |
+| PNP-P057 | Set-Operations | Medium | Present | [Open folder](topics/09-Set-Operations/Medium/PNP-P057/README.md) |
+| BC-0A-026 | Window-Functions | Easy | Missing | `topics/10-Window-Functions/Easy/BC-0A-026` |
+| BC-09-001 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-001` |
+| BC-09-002 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-002` |
+| BC-09-003 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/BC-09-003` |
+| BC-09-004 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-004` |
+| BC-09-005 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-005` |
+| BC-09-006 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-006` |
+| BC-09-007 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/BC-09-007` |
+| BC-09-008 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-008` |
+| BC-09-009 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-009` |
+| BC-09-011 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-011` |
+| BC-09-012 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-012` |
+| BC-09-013 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-013` |
+| BC-09-014 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/BC-09-014` |
+| PNP-A003 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A003` |
+| PNP-A015 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A015` |
+| PNP-A051 | Window-Functions | Easy | Missing | `topics/10-Window-Functions/Easy/PNP-A051` |
+| PNP-A052 | Window-Functions | Easy | Missing | `topics/10-Window-Functions/Easy/PNP-A052` |
+| PNP-A053 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A053` |
+| PNP-A055 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A055` |
+| PNP-A056 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A056` |
+| PNP-A057 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A057` |
+| PNP-A058 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A058` |
+| PNP-A060 | Window-Functions | Easy | Missing | `topics/10-Window-Functions/Easy/PNP-A060` |
+| PNP-A061 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A061` |
+| PNP-A062 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A062` |
+| PNP-A063 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A063` |
+| PNP-A064 | Window-Functions | Easy | Missing | `topics/10-Window-Functions/Easy/PNP-A064` |
+| PNP-A065 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/PNP-A065` |
+| PNP-A066 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A066` |
+| PNP-A067 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A067` |
+| PNP-A068 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A068` |
+| PNP-A069 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A069` |
+| PNP-A070 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A070` |
+| PNP-A071 | Window-Functions | Easy | Missing | `topics/10-Window-Functions/Easy/PNP-A071` |
+| PNP-A073 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A073` |
+| PNP-A074 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A074` |
+| PNP-A075 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A075` |
+| PNP-A076 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A076` |
+| PNP-A077 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A077` |
+| PNP-A079 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A079` |
+| PNP-P034 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-P034` |
+| PNP-P041 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-P041` |
+| PNP-P042 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-P042` |
+| PNP-P043 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-P043` |
+| PNP-P044 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-P044` |
+| PNP-P045 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-P045` |
+| PNP-P049 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-P049` |
+| PNP-P058 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-P058` |
+| PNP-P060 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-P060` |
+| PNP-P068 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/PNP-P068` |
+| PNP-P074 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/PNP-P074` |
+| PNP-P079 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/PNP-P079` |
+| PNP-P082 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/PNP-P082` |
+| PNP-P097 | Window-Functions | Expert | Missing | `topics/10-Window-Functions/Expert/PNP-P097` |
+| BC-09-010 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/BC-09-010` |
+| PNP-A054 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A054` |
+| PNP-A059 | Window-Functions | Medium | Missing | `topics/10-Window-Functions/Medium/PNP-A059` |
+| PNP-A072 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/PNP-A072` |
+| PNP-P078 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/PNP-P078` |
+| BC-10-001 | Recursive-CTEs | Medium | Missing | `topics/11-Recursive-CTEs/Medium/BC-10-001` |
+| BC-10-002 | Recursive-CTEs | Medium | Missing | `topics/11-Recursive-CTEs/Medium/BC-10-002` |
+| PNP-A046 | Recursive-CTEs | Medium | Missing | `topics/11-Recursive-CTEs/Medium/PNP-A046` |
+| PNP-A047 | Recursive-CTEs | Medium | Missing | `topics/11-Recursive-CTEs/Medium/PNP-A047` |
+| PNP-A049 | Recursive-CTEs | Medium | Missing | `topics/11-Recursive-CTEs/Medium/PNP-A049` |
+| PNP-A050 | Recursive-CTEs | Hard | Missing | `topics/11-Recursive-CTEs/Hard/PNP-A050` |
+| BC-10-003 | Window-Functions | Hard | Missing | `topics/10-Window-Functions/Hard/BC-10-003` |
+| BC-10-004 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/BC-10-004` |
+| PNP-A048 | Recursive-CTEs | Hard | Missing | `topics/11-Recursive-CTEs/Hard/PNP-A048` |
+| PNP-P005 | Date-and-Time | Easy | Missing | `topics/12-Date-and-Time/Easy/PNP-P005` |
+| PNP-A096 | Date-and-Time | Medium | Missing | `topics/12-Date-and-Time/Medium/PNP-A096` |
+| PNP-A097 | Date-and-Time | Medium | Missing | `topics/12-Date-and-Time/Medium/PNP-A097` |
+| PNP-A098 | Date-and-Time | Medium | Missing | `topics/12-Date-and-Time/Medium/PNP-A098` |
+| PNP-A099 | Date-and-Time | Medium | Missing | `topics/12-Date-and-Time/Medium/PNP-A099` |
+| PNP-P020 | Date-and-Time | Easy | Missing | `topics/12-Date-and-Time/Easy/PNP-P020` |
+| PNP-P040 | Date-and-Time | Medium | Missing | `topics/12-Date-and-Time/Medium/PNP-P040` |
+| PNP-P064 | Date-and-Time | Hard | Missing | `topics/12-Date-and-Time/Hard/PNP-P064` |
+| PNP-P066 | Date-and-Time | Hard | Missing | `topics/12-Date-and-Time/Hard/PNP-P066` |
+| PNP-P069 | Date-and-Time | Hard | Missing | `topics/12-Date-and-Time/Hard/PNP-P069` |
+| PNP-P076 | Date-and-Time | Hard | Missing | `topics/12-Date-and-Time/Hard/PNP-P076` |
+| PNP-P081 | Date-and-Time | Hard | Missing | `topics/12-Date-and-Time/Hard/PNP-P081` |
+| PNP-A100 | Date-and-Time | Hard | Missing | `topics/12-Date-and-Time/Hard/PNP-A100` |
+| PNP-P061 | Date-and-Time | Hard | Missing | `topics/12-Date-and-Time/Hard/PNP-P061` |
+| PNP-P075 | Date-and-Time | Hard | Missing | `topics/12-Date-and-Time/Hard/PNP-P075` |
+| PNP-P085 | Date-and-Time | Hard | Missing | `topics/12-Date-and-Time/Hard/PNP-P085` |
+| PNP-P091 | Date-and-Time | Expert | Missing | `topics/12-Date-and-Time/Expert/PNP-P091` |
+| PNP-A080 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/PNP-A080` |
+| PNP-A082 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/PNP-A082` |
+| PNP-A081 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/PNP-A081` |
+| PNP-A083 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/PNP-A083` |
+| PNP-A084 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/PNP-A084` |
+| PNP-P065 | Gaps-and-Islands | Hard | Missing | `topics/13-Gaps-and-Islands/Hard/PNP-P065` |
+| PNP-A085 | Data-Quality-and-Deduplication | Easy | Missing | `topics/14-Data-Quality-and-Deduplication/Easy/PNP-A085` |
+| PNP-A086 | Data-Quality-and-Deduplication | Medium | Missing | `topics/14-Data-Quality-and-Deduplication/Medium/PNP-A086` |
+| PNP-A088 | Data-Quality-and-Deduplication | Hard | Missing | `topics/14-Data-Quality-and-Deduplication/Hard/PNP-A088` |
+| PNP-A089 | Data-Quality-and-Deduplication | Medium | Missing | `topics/14-Data-Quality-and-Deduplication/Medium/PNP-A089` |
+| PNP-A090 | Data-Quality-and-Deduplication | Medium | Missing | `topics/14-Data-Quality-and-Deduplication/Medium/PNP-A090` |
+| PNP-P037 | Data-Quality-and-Deduplication | Medium | Missing | `topics/14-Data-Quality-and-Deduplication/Medium/PNP-P037` |
+| PNP-P071 | Data-Quality-and-Deduplication | Hard | Missing | `topics/14-Data-Quality-and-Deduplication/Hard/PNP-P071` |
+| PNP-P072 | Data-Quality-and-Deduplication | Hard | Missing | `topics/14-Data-Quality-and-Deduplication/Hard/PNP-P072` |
+| PNP-P087 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P087` |
+| PNP-P088 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P088` |
+| PNP-P090 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P090` |
+| PNP-P092 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P092` |
+| PNP-P093 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P093` |
+| PNP-P095 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P095` |
+| PNP-P086 | Data-Quality-and-Deduplication | Expert | Missing | `topics/14-Data-Quality-and-Deduplication/Expert/PNP-P086` |
+| BC-07-001 | GROUP-BY-and-Aggregation | Easy | Missing | `topics/04-GROUP-BY-and-Aggregation/Easy/BC-07-001` |
+| BC-07-002 | Set-Operations | Medium | Missing | `topics/09-Set-Operations/Medium/BC-07-002` |
+| BC-07-003 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-07-003` |
+| BC-07-004 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-07-004` |
+| BC-07-006 | JOINs | Easy | Missing | `topics/03-JOINs/Easy/BC-07-006` |
+| PNP-P073 | Advanced-Business-Analytics | Hard | Missing | `topics/15-Advanced-Business-Analytics/Hard/PNP-P073` |
+| PNP-P083 | Advanced-Business-Analytics | Hard | Missing | `topics/15-Advanced-Business-Analytics/Hard/PNP-P083` |
+| PNP-P099 | Advanced-Business-Analytics | Expert | Missing | `topics/15-Advanced-Business-Analytics/Expert/PNP-P099` |
+| PNP-P100 | Advanced-Business-Analytics | Expert | Missing | `topics/15-Advanced-Business-Analytics/Expert/PNP-P100` |
+| PNP-X001 | Advanced-Business-Analytics | Medium | Missing | `topics/15-Advanced-Business-Analytics/Medium/PNP-X001` |
+| PNP-X002 | Advanced-Business-Analytics | Medium | Missing | `topics/15-Advanced-Business-Analytics/Medium/PNP-X002` |
+| PNP-X003 | Advanced-Business-Analytics | Hard | Missing | `topics/15-Advanced-Business-Analytics/Hard/PNP-X003` |
+| PNP-X004 | Advanced-Business-Analytics | Hard | Missing | `topics/15-Advanced-Business-Analytics/Hard/PNP-X004` |
+| PNP-X005 | Advanced-Business-Analytics | Medium | Missing | `topics/15-Advanced-Business-Analytics/Medium/PNP-X005` |
+| PNP-P062 | Advanced-Business-Analytics | Hard | Missing | `topics/15-Advanced-Business-Analytics/Hard/PNP-P062` |
+| PNP-P063 | Advanced-Business-Analytics | Hard | Missing | `topics/15-Advanced-Business-Analytics/Hard/PNP-P063` |
+| PNP-P067 | Advanced-Business-Analytics | Hard | Missing | `topics/15-Advanced-Business-Analytics/Hard/PNP-P067` |
+| PNP-P094 | Advanced-Business-Analytics | Expert | Missing | `topics/15-Advanced-Business-Analytics/Expert/PNP-P094` |
+| PNP-P098 | Advanced-Business-Analytics | Expert | Missing | `topics/15-Advanced-Business-Analytics/Expert/PNP-P098` |
+| BC-02-005 | Query-Optimisation-and-Data-Modification | Easy | Missing | `topics/16-Query-Optimisation-and-Data-Modification/Easy/BC-02-005` |
+| PNP-A087 | Query-Optimisation-and-Data-Modification | Hard | Missing | `topics/16-Query-Optimisation-and-Data-Modification/Hard/PNP-A087` |
+| PNP-P096 | Query-Optimisation-and-Data-Modification | Expert | Missing | `topics/16-Query-Optimisation-and-Data-Modification/Expert/PNP-P096` |
+| PNP-P089 | Query-Optimisation-and-Data-Modification | Expert | Missing | `topics/16-Query-Optimisation-and-Data-Modification/Expert/PNP-P089` |
+
+## Confirmed aliases (no separate folder)
+
+| Alias | Canonical ID |
+|---|---|
+| BC-05-004 | BC-02-006 |
+| BC-05-005 | BC-04-004 |
+| BC-05-011 | BC-10-003 |
+| BC-05-012 | BC-10-004 |
+| BC-08-008 | BC-08-003 |
+| BC-08-010 | BC-01-007 |
+
+## Batch 1
+
+Parent tree audit: 59 folders, 267 missing; no duplicate IDs, incorrect paths, unexpected folders or missing README files. 17 new source-link README folders: SQL Basics (2), Filtering (15). After this commit: 76 planned-present, 250 missing. Existing 59 README contents not individually audited yet; tree inventory verified. No new solves credited.
