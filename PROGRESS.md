@@ -2,7 +2,7 @@
 
 - Source inventory: 333 entries (205 PNP, 101 regular Bosscoder exercises, 26 archive exercises, one conceptual resource).
 - Candidate exercise entries: 332; at most 330 unique after confirmed duplicate aliases BC-05-004 -> BC-02-006 and BC-05-005 -> BC-04-004. Final duplicate audit pending.
-- Source-inspected classifications: 147/332 (92 PNP, 55 Bosscoder/archive); 185 provisional.
+- Source-inspected classifications: 152/332 (92 PNP, 60 Bosscoder/archive); 180 provisional.
 - Original PNP JOIN, Sorting/Grouping, Aggregation and Subquery categories (25, 13, 20 and 21 records) and Bosscoder corresponding categories (12, 11, 10 and 6 records) reviewed. Some source-category records reclassified under different primary topics.
 - Individual problem folders: 59 recorded created (25 PNP JOIN, 7 Bosscoder aggregation, 21 PNP subquery-category records, 6 Bosscoder subquery-category records); full folder read-back and canonical index links pending.
 - All 16 topic indexes exist. Subqueries and Set Operations updated; final cross-index synchronization audit pending.
