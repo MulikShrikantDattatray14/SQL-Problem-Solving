@@ -6,6 +6,8 @@ Confirmed duplicate source aliases are retained for traceability, not counted as
 
 Difficulty provenance: PNP-A080, PNP-A081, PNP-A082, PNP-A083, PNP-A084 use individually checked archived practice estimates, not original-course difficulty ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
 
+Difficulty provenance: BC-05-012 are explicitly UNRATED in archived source records; current index ratings are retained reviewer estimates, not provider ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
+
 ## Easy
 
 0 entries.

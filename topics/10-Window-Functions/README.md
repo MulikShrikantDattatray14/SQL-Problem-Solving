@@ -10,6 +10,8 @@ Difficulty provenance: PNP-A051, PNP-A052, PNP-A053, PNP-A054, PNP-A055, PNP-A05
 
 Difficulty provenance: PNP-A076, PNP-A077, PNP-A079 use individually checked archived practice estimates, not original-course difficulty ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
 
+Difficulty provenance: BC-05-011 are explicitly UNRATED in archived source records; current index ratings are retained reviewer estimates, not provider ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
+
 ## Easy
 
 6 entries.
