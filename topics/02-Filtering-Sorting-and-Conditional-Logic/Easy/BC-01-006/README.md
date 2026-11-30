@@ -14,3 +14,7 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-11-30
+
+Archive blob 2e0a2f4b22a05ab2e74ee5418dac8ed656a21b96. Recorded solved 2026-10-26; SQLite and SQL Server submissions present. Archive explicitly says no official solution supplied. Static review: conjunction matches both flags, primary key avoids duplicate IDs, no ordering required. No independent execution or new learner solve credited.
