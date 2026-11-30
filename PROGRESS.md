@@ -60,3 +60,5 @@
 - Bosscoder archive JOIN batch: BC-0A-010, 011, 015, 016, 021 inspected; all source-rated Easy, recorded solved 2026-10-13, archived SQLite and SQL Server learner queries and sections labeled Official solution; original provider provenance not independently established. All five report illustrative SQLite execution, not independently rerun. Checks: 010 inner join excludes empty genres and grouping by ID/name; 011 assigned rep guarantee and name concatenation; 015/016 inner joins assume matching foreign keys to preserve all orders/products; 021 anti-join learner tests TrackId while reference tests PlaylistId (equivalent only if TrackId non-null for matches). Retain existing JOIN taxonomy; 010 also aggregation. Images not separately inspected. No new learner solves or folders.
 
 [Master index](PROBLEM-INDEX.md) · [Duplicate audit](DUPLICATE-AUDIT.md)
+
+- Historical evidence audit (2026-11-30): BC-01-005 and BC-01-006 canonical READMEs updated and verified. Both archived dialect submissions and recorded badges inspected; 005 archived handout reference matches, 006 no official answer supplied. Static review only; no new learner solves.
