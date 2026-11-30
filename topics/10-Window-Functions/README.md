@@ -10,7 +10,7 @@ Confirmed duplicate source aliases are retained for traceability, not counted as
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
-| BC-0A-026 | [26.2024 revenue, month by month, running](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/A.%20PNP%20easy/26.2024%20revenue%2C%20month%20by%20month%2C%20running.md>) | Provisional | Historical coursework reported; individual evidence pending |
+| BC-0A-026 | [26.2024 revenue, month by month, running](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/A.%20PNP%20easy/26.2024%20revenue%2C%20month%20by%20month%2C%20running.md>) | Source inspected | Source not-solved badge; learner and reference SQL pending |
 
 ## Medium
 
