@@ -21,6 +21,8 @@ Title-level candidates only unless marked source reviewed. Do not merge until re
 | PNP-A038 | BC-03-005 | Retain variants: Audio-only purchases across orders and items versus all products in direct customer-product table. |
 | PNP-A031 | PNP-P031 | Retain variants: commerce version requires customer name, average benchmark, percentage above average and sorting. |
 
+| PNP-A031 | PNP-A040 | Retain method-specific variants: A040 explicitly requires a CTE defined once; its archive uses an illustrative lifetime-spend example. |
+
 Excluded resource: BC-00-001 (SQL Logical Query Processing Order), not an exercise. The 26 PNP Easy archive entries remain candidates pending overlap review.
 
 | PNP-A012 | BC-07-005 | Reviewed: retain variants, different direct-report threshold, schema and output. |
