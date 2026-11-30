@@ -4,6 +4,8 @@
 
 Difficulty provenance: PNP-A007 use individually checked archived practice estimates, not original-course difficulty ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
 
+Difficulty provenance: PNP-A026 use individually checked archived practice estimates, not original-course difficulty ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
+
 ## Easy
 
 1 entries.

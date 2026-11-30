@@ -142,3 +142,37 @@ All 25 archived records explicitly state that the source does not assign a diffi
 | PNP-A025 | Medium | Medium | Archived practice estimate; source unrated |
 
 8 Easy, 17 Medium, 0 Hard, 0 Expert. No rating corrections. 125/332 difficulty records reconciled; 207 remain.
+
+## Advanced SQL — batch 2 (A026–A050)
+
+All 25 archived records explicitly state that the original source assigns no difficulty level. Preserve archived estimated practice ratings. Original PDF not independently reopened.
+
+| ID | Previous index | Reconciled | Provenance |
+|---|---|---|---|
+| PNP-A026 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-A027 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-A028 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-A029 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-A030 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-A031 | Hard | Hard | Archived practice estimate; source unrated |
+| PNP-A032 | Hard | Hard | Archived practice estimate; source unrated |
+| PNP-A033 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-A034 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-A035 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-A036 | Easy | Easy | Archived practice estimate; source unrated |
+| PNP-A037 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-A038 | Hard | Hard | Archived practice estimate; source unrated |
+| PNP-A039 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-A040 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-A041 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-A042 | Hard | Hard | Archived practice estimate; source unrated |
+| PNP-A043 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-A044 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-A045 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-A046 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-A047 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-A048 | Hard | Hard | Archived practice estimate; source unrated |
+| PNP-A049 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-A050 | Medium | Hard | Archived practice estimate; source unrated |
+
+1 Easy, 18 Medium, 6 Hard, 0 Expert. A050 corrected Medium to Hard; 24 unchanged. 150/332 difficulty records reconciled; 182 remain.

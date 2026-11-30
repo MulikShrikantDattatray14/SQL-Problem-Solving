@@ -4,6 +4,8 @@
 
 Difficulty provenance: PNP-A016, PNP-A017, PNP-A018, PNP-A019, PNP-A020, PNP-A021, PNP-A022, PNP-A023, PNP-A024, PNP-A025 use individually checked archived practice estimates, not original-course difficulty ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
 
+Difficulty provenance: PNP-A027, PNP-A039 use individually checked archived practice estimates, not original-course difficulty ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
+
 ## Easy
 
 44 entries.
