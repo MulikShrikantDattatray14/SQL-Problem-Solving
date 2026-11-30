@@ -10,6 +10,8 @@ Difficulty provenance: PNP-A078 use individually checked archived practice estim
 
 Difficulty provenance: BC-01-003 are explicitly UNRATED in archived source records; current index ratings are retained reviewer estimates, not provider ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
 
+Difficulty provenance: BC-02-010 are explicitly UNRATED in archived source records; current index ratings are retained reviewer estimates, not provider ratings. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
+
 ## Easy
 
 3 entries.
