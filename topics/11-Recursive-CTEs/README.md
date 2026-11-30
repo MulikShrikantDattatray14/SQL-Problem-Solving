@@ -25,11 +25,8 @@
 
 ## Hard
 
-3 entries.
+1 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
-| BC-10-003 | [3.Sql Find The Quiet Students In All Exams](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/10.%20Recursive%20CTE/3.Sql%20Find%20The%20Quiet%20Students%20In%20All%20Exams.md>) | Provisional | Historical coursework reported; individual evidence pending |
-| BC-10-004 | [4.Sql Report Contiguous Dates](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/10.%20Recursive%20CTE/4.Sql%20Report%20Contiguous%20Dates.md>) | Provisional | Historical coursework reported; individual evidence pending |
 | PNP-A048 | [Print the full reporting path of every employee up to the top](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/10.%20Recursive%20CTE/A048.%20Print%20the%20full%20reporting%20path%20of%20every%20employee%20up%20to%20the%20top.md>) | Provisional | Source indexed; pending independent verification |
-
