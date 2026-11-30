@@ -27,6 +27,36 @@ Excluded resource: BC-00-001 (SQL Logical Query Processing Order), not an exerci
 
 | PNP-A012 | BC-07-005 | Reviewed: retain variants, different direct-report threshold, schema and output. |
 
-Known maximum unique candidate count: 326 after six confirmed duplicates; final count pending.
+Working canonical practice count: 326 after six confirmed duplicate aliases; see full-inventory screening below.
 
 | BC-08-012 | BC-08-013 | Reviewed: retain variants; OR versus AND for non-vowel endpoints, different sample and output. |
+
+## Full-inventory screening and targeted source comparison
+
+All 332 index titles screened for likely overlap; prior six source-reviewed aliases retained. Additional archived prompts reopened for the following comparisons. No additional merge supported by these comparisons.
+
+| Candidates | Decision and distinguishing requirement |
+|---|---|
+| PNP-A002 / BC-09-004 | Retain: A002 forbids LIMIT and windows; BC explicitly requires NULL if second distinct salary absent and named output. |
+| PNP-A078 / BC-09-003 | Retain: A078 forbids windows; BC requires all qualifying salary ties, named department/employee and ordering. |
+| PNP-A084 / BC-09-007 | Retain schema/output variant: seat_bookings.id and range_start/range_end versus Logs.log_id and start_id/end_id, ordered output. Same illustrative numeric ranges; can reuse technique. |
+| PNP-A029 / A079 / P058 | Retain: ties allowed versus full row with no CTE versus exactly one row, higher ID tie-break and unknown-customer label. |
+| PNP-A017 / P026 / BC-0A-012 | Retain: order-line price versus commerce list price with missing-reference buckets versus Northwind discount-adjusted line revenue. |
+| PNP-A051 / P042 | Retain: salary ranking demonstration versus aggregated customer order counts. |
+| PNP-A059 / P045 / P066 | Retain: per-order gaps versus per-customer average/max for three or more orders versus first-purchase cohort later-day repeat percentiles. |
+| PNP-A058 / P044 | Retain: percentage growth exercise versus absolute and percentage change with explicit missing previous calendar month behavior. |
+| PNP-A047 / BC-10-001 | Retain: manager 5 at any depth with levels versus head 1 at maximum three links and ordered IDs. |
+| PNP-A087 / A088 / BC-02-005 | Retain: payment deletion versus MySQL target-table restriction debugging versus Person email deletion. |
+
+## Canonical practice manifest
+
+332 archived exercise records; six confirmed aliases; **326 canonical practice candidates** under the conservative exact-requirement policy. This is the working practice count, not a proof of semantic uniqueness of all 54,946 possible pairs. Full inventory title screening and targeted source comparisons completed; original PDFs/images and exhaustive semantic comparison not performed. Keep all 332 source records and do not duplicate practice for confirmed aliases. Other similar techniques may be practiced together without deleting requirements. Conceptual BC-00-001 excluded.
+
+| Alias | Canonical |
+|---|---|
+| BC-05-004 | BC-02-006 |
+| BC-05-005 | BC-04-004 |
+| BC-05-011 | BC-10-003 |
+| BC-05-012 | BC-10-004 |
+| BC-08-008 | BC-08-003 |
+| BC-08-010 | BC-01-007 |
