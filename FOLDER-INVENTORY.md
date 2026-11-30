@@ -144,16 +144,16 @@
 | PNP-P003 | String-Functions-and-Pattern-Matching | Easy | Present | [Open folder](topics/05-String-Functions-and-Pattern-Matching/Easy/PNP-P003/README.md) |
 | PNP-P004 | String-Functions-and-Pattern-Matching | Easy | Present | [Open folder](topics/05-String-Functions-and-Pattern-Matching/Easy/PNP-P004/README.md) |
 | PNP-P023 | String-Functions-and-Pattern-Matching | Easy | Present | [Open folder](topics/05-String-Functions-and-Pattern-Matching/Easy/PNP-P023/README.md) |
-| BC-01-009 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/BC-01-009` |
-| BC-0A-019 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/BC-0A-019` |
-| PNP-A091 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/PNP-A091` |
-| PNP-A092 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/PNP-A092` |
-| PNP-A093 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/PNP-A093` |
-| PNP-A094 | NULL-Handling | Medium | Missing | `topics/06-NULL-Handling/Medium/PNP-A094` |
-| PNP-A095 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/PNP-A095` |
-| PNP-P006 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/PNP-P006` |
-| PNP-P007 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/PNP-P007` |
-| PNP-P024 | NULL-Handling | Easy | Missing | `topics/06-NULL-Handling/Easy/PNP-P024` |
+| BC-01-009 | NULL-Handling | Easy | Present | [Open folder](topics/06-NULL-Handling/Easy/BC-01-009/README.md) |
+| BC-0A-019 | NULL-Handling | Easy | Present | [Open folder](topics/06-NULL-Handling/Easy/BC-0A-019/README.md) |
+| PNP-A091 | NULL-Handling | Easy | Present | [Open folder](topics/06-NULL-Handling/Easy/PNP-A091/README.md) |
+| PNP-A092 | NULL-Handling | Easy | Present | [Open folder](topics/06-NULL-Handling/Easy/PNP-A092/README.md) |
+| PNP-A093 | NULL-Handling | Easy | Present | [Open folder](topics/06-NULL-Handling/Easy/PNP-A093/README.md) |
+| PNP-A094 | NULL-Handling | Medium | Present | [Open folder](topics/06-NULL-Handling/Medium/PNP-A094/README.md) |
+| PNP-A095 | NULL-Handling | Easy | Present | [Open folder](topics/06-NULL-Handling/Easy/PNP-A095/README.md) |
+| PNP-P006 | NULL-Handling | Easy | Present | [Open folder](topics/06-NULL-Handling/Easy/PNP-P006/README.md) |
+| PNP-P007 | NULL-Handling | Easy | Present | [Open folder](topics/06-NULL-Handling/Easy/PNP-P007/README.md) |
+| PNP-P024 | NULL-Handling | Easy | Present | [Open folder](topics/06-NULL-Handling/Easy/PNP-P024/README.md) |
 | BC-06-001 | Subqueries | Easy | Present | [Open folder](topics/07-Subqueries/Easy/BC-06-001/README.md) |
 | BC-06-002 | Subqueries | Easy | Present | [Open folder](topics/07-Subqueries/Easy/BC-06-002/README.md) |
 | PNP-A036 | Subqueries | Easy | Present | [Open folder](topics/07-Subqueries/Easy/PNP-A036/README.md) |
@@ -365,3 +365,7 @@ Parent tree audit confirmed 151 canonical folders. Created all 13 remaining Aggr
 ## Batch 4
 
 Parent tree audit confirmed 164 canonical folders. Created all 14 canonical String Functions and Pattern Matching folders. String Functions: 14/14, none missing. Overall: 178/326, 148 missing. No existing question files changed or new solves credited.
+
+## Batch 5
+
+Parent tree audit confirmed 178 canonical folders. Created all 10 canonical NULL Handling folders. NULL Handling: 10/10, none missing. Overall: 188/326, 138 missing. No existing question files changed or new solves credited.
