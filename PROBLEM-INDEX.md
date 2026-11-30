@@ -1,6 +1,6 @@
 # Topic and difficulty index
 
-332 candidate exercise entries; maximum 328 unique after four confirmed aliases; final duplicate audit pending. 167 source-inspected entries; 165 provisional. Source-reported difficulty retained when available; advanced PNP estimated labels and Bosscoder reviewer estimates are not official. BC-05-004 aliases BC-02-006; BC-05-005 aliases BC-04-004; BC-05-011 aliases BC-10-003; BC-05-012 aliases BC-10-004. No new learner completion credited.
+332 candidate exercise entries; maximum 328 unique after four confirmed aliases; final duplicate audit pending. 172 source-inspected entries; 160 provisional. Source-reported difficulty retained when available; advanced PNP estimated labels and Bosscoder reviewer estimates are not official. BC-05-004 aliases BC-02-006; BC-05-005 aliases BC-04-004; BC-05-011 aliases BC-10-003; BC-05-012 aliases BC-10-004. No new learner completion credited.
 
 ## 1. [SQL Basics and SELECT](topics/01-SQL-Basics-and-SELECT/README.md)
 
@@ -16,13 +16,13 @@
 
 ## 3. [JOINs](topics/03-JOINs/README.md)
 
-- [Easy](topics/03-JOINs/README.md#easy) — 26 entries (21 source-reviewed)
+- [Easy](topics/03-JOINs/README.md#easy) — 29 entries (24 source-reviewed)
 - [Medium](topics/03-JOINs/README.md#medium) — 16 entries (16 source-reviewed)
 - [Hard](topics/03-JOINs/README.md#hard) — 2 entries (2 source-reviewed)
 
 ## 4. [GROUP BY and Aggregation](topics/04-GROUP-BY-and-Aggregation/README.md)
 
-- [Easy](topics/04-GROUP-BY-and-Aggregation/README.md#easy) — 39 entries (29 source-reviewed)
+- [Easy](topics/04-GROUP-BY-and-Aggregation/README.md#easy) — 40 entries (30 source-reviewed)
 - [Medium](topics/04-GROUP-BY-and-Aggregation/README.md#medium) — 31 entries (31 source-reviewed)
 - [Hard](topics/04-GROUP-BY-and-Aggregation/README.md#hard) — 1 entries (1 source-reviewed)
 
@@ -53,7 +53,7 @@
 ## 9. [Set Operations](topics/09-Set-Operations/README.md)
 
 - [Easy](topics/09-Set-Operations/README.md#easy) — 1 entries (1 source-reviewed)
-- [Medium](topics/09-Set-Operations/README.md#medium) — 6 entries (6 source-reviewed)
+- [Medium](topics/09-Set-Operations/README.md#medium) — 7 entries (7 source-reviewed)
 - [Hard](topics/09-Set-Operations/README.md#hard) — 0 entries (0 source-reviewed)
 
 ## 10. [Window Functions](topics/10-Window-Functions/README.md)
@@ -89,7 +89,7 @@
 ## 15. [Advanced Business Analytics](topics/15-Advanced-Business-Analytics/README.md)
 
 - [Easy](topics/15-Advanced-Business-Analytics/README.md#easy) — 0 entries (0 source-reviewed)
-- [Medium](topics/15-Advanced-Business-Analytics/README.md#medium) — 14 entries (0 source-reviewed)
+- [Medium](topics/15-Advanced-Business-Analytics/README.md#medium) — 9 entries (0 source-reviewed)
 - [Hard](topics/15-Advanced-Business-Analytics/README.md#hard) — 5 entries (0 source-reviewed)
 
 ## 16. [Query Optimisation and Data Modification](topics/16-Query-Optimisation-and-Data-Modification/README.md)
@@ -411,11 +411,11 @@
 | PNP-P093 | [Possible duplicate order submissions](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/14.%20Data%20Quality%20and%20Deduplication/P093.%20Possible%20duplicate%20order%20submissions.md>) | Data-Quality-and-Deduplication | Medium | Provisional | Source indexed; pending independent verification |
 | PNP-P095 | [Debug a revenue-by-category query that gives wrong numbers](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/14.%20Data%20Quality%20and%20Deduplication/P095.%20Debug%20a%20revenue-by-category%20query%20that%20gives%20wrong%20numbers.md>) | Data-Quality-and-Deduplication | Medium | Provisional | Source indexed; pending independent verification |
 | PNP-P086 | [Reconcile order headers with order lines](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/14.%20Data%20Quality%20and%20Deduplication/P086.%20Reconcile%20order%20headers%20with%20order%20lines.md>) | Data-Quality-and-Deduplication | Hard | Provisional | Source indexed; pending independent verification |
-| BC-07-001 | [1.Sql Top Travellers](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/1.Sql%20Top%20Travellers.md>) | Advanced-Business-Analytics | Medium | Provisional | Historical coursework reported; individual evidence pending |
-| BC-07-002 | [2.Sql Grand Slam Titles](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/2.Sql%20Grand%20Slam%20Titles.md>) | Advanced-Business-Analytics | Medium | Provisional | Historical coursework reported; individual evidence pending |
-| BC-07-003 | [3.Sql Customer Who Visited But Did Not Make Any Transactions](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/3.Sql%20Customer%20Who%20Visited%20But%20Did%20Not%20Make%20Any%20Transactions.md>) | Advanced-Business-Analytics | Medium | Provisional | Historical coursework reported; individual evidence pending |
-| BC-07-004 | [4.Sql Average Time Of Process Per Machine](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/4.Sql%20Average%20Time%20Of%20Process%20Per%20Machine.md>) | Advanced-Business-Analytics | Medium | Provisional | Historical coursework reported; individual evidence pending |
-| BC-07-006 | [6.Sql Average Selling Price](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/6.Sql%20Average%20Selling%20Price.md>) | Advanced-Business-Analytics | Medium | Provisional | Historical coursework reported; individual evidence pending |
+| BC-07-001 | [1.Sql Top Travellers](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/1.Sql%20Top%20Travellers.md>) | GROUP-BY-and-Aggregation | Easy | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-07-002 | [2.Sql Grand Slam Titles](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/2.Sql%20Grand%20Slam%20Titles.md>) | Set-Operations | Medium | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-07-003 | [3.Sql Customer Who Visited But Did Not Make Any Transactions](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/3.Sql%20Customer%20Who%20Visited%20But%20Did%20Not%20Make%20Any%20Transactions.md>) | JOINs | Easy | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-07-004 | [4.Sql Average Time Of Process Per Machine](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/4.Sql%20Average%20Time%20Of%20Process%20Per%20Machine.md>) | JOINs | Easy | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-07-006 | [6.Sql Average Selling Price](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/7.%20Extra%20Problems/6.Sql%20Average%20Selling%20Price.md>) | JOINs | Easy | Source inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 | PNP-P073 | [Category share of list-price value latest vs previous year](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/15.%20Analytics%20and%20Performance/P073.%20Category%20share%20of%20list-price%20value%20latest%20vs%20previous%20year.md>) | Advanced-Business-Analytics | Medium | Provisional | Source indexed; pending independent verification |
 | PNP-P083 | [Underperforming sub-categories in the last six months](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/15.%20Analytics%20and%20Performance/P083.%20Underperforming%20sub-categories%20in%20the%20last%20six%20months.md>) | Advanced-Business-Analytics | Medium | Provisional | Source indexed; pending independent verification |
 | PNP-P099 | [Flag unusual weeks in order volume](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/15.%20Analytics%20and%20Performance/P099.%20Flag%20unusual%20weeks%20in%20order%20volume.md>) | Advanced-Business-Analytics | Medium | Provisional | Source indexed; pending independent verification |
