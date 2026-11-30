@@ -62,3 +62,5 @@
 [Master index](PROBLEM-INDEX.md) · [Duplicate audit](DUPLICATE-AUDIT.md)
 
 - Historical evidence audit (2026-11-30): BC-01-005 and BC-01-006 canonical READMEs updated and verified. Both archived dialect submissions and recorded badges inspected; 005 archived handout reference matches, 006 no official answer supplied. Static review only; no new learner solves.
+
+- Historical evidence audit (2026-12-01): BC-01-007, BC-01-008, BC-01-010 canonical folders audited against exact archived source blobs; both dialect submissions present, no official answers supplied. Master and filtering indexes synchronized for these three and previously audited BC-01-001/002. Static review only; no new learner solves. Existing alias BC-08-010 retained.
