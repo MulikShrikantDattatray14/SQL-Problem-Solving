@@ -1,6 +1,6 @@
 # Topic and difficulty index
 
-332 candidate exercise entries; maximum 326 unique after six confirmed aliases; final duplicate audit pending. 184 source-inspected entries; 148 provisional. Source-reported difficulty retained when available; advanced PNP estimated labels and Bosscoder reviewer estimates are not official. BC-05-004 aliases BC-02-006; BC-05-005 aliases BC-04-004; BC-05-011 aliases BC-10-003; BC-05-012 aliases BC-10-004; BC-08-008 aliases BC-08-003; BC-08-010 aliases BC-01-007. No new learner completion credited.
+332 candidate exercise entries; maximum 326 unique after six confirmed aliases; final duplicate audit pending. 315 source-inspected entries; 17 provisional. Source-reported difficulty retained when available; advanced PNP estimated labels and Bosscoder reviewer estimates are not official. BC-05-004 aliases BC-02-006; BC-05-005 aliases BC-04-004; BC-05-011 aliases BC-10-003; BC-05-012 aliases BC-10-004; BC-08-008 aliases BC-08-003; BC-08-010 aliases BC-01-007. No new learner completion credited.
 
 ## 1. [SQL Basics and SELECT](topics/01-SQL-Basics-and-SELECT/README.md)
 
@@ -10,13 +10,13 @@
 
 ## 2. [Filtering Sorting and Conditional Logic](topics/02-Filtering-Sorting-and-Conditional-Logic/README.md)
 
-- [Easy](topics/02-Filtering-Sorting-and-Conditional-Logic/README.md#easy) — 16 entries (10 source-reviewed)
+- [Easy](topics/02-Filtering-Sorting-and-Conditional-Logic/README.md#easy) — 16 entries (16 source-reviewed)
 - [Medium](topics/02-Filtering-Sorting-and-Conditional-Logic/README.md#medium) — 0 entries (0 source-reviewed)
 - [Hard](topics/02-Filtering-Sorting-and-Conditional-Logic/README.md#hard) — 0 entries (0 source-reviewed)
 
 ## 3. [JOINs](topics/03-JOINs/README.md)
 
-- [Easy](topics/03-JOINs/README.md#easy) — 29 entries (24 source-reviewed)
+- [Easy](topics/03-JOINs/README.md#easy) — 29 entries (29 source-reviewed)
 - [Medium](topics/03-JOINs/README.md#medium) — 16 entries (16 source-reviewed)
 - [Hard](topics/03-JOINs/README.md#hard) — 2 entries (2 source-reviewed)
 
@@ -28,13 +28,13 @@
 
 ## 5. [String Functions and Pattern Matching](topics/05-String-Functions-and-Pattern-Matching/README.md)
 
-- [Easy](topics/05-String-Functions-and-Pattern-Matching/README.md#easy) — 14 entries (9 source-reviewed)
+- [Easy](topics/05-String-Functions-and-Pattern-Matching/README.md#easy) — 14 entries (11 source-reviewed)
 - [Medium](topics/05-String-Functions-and-Pattern-Matching/README.md#medium) — 0 entries (0 source-reviewed)
 - [Hard](topics/05-String-Functions-and-Pattern-Matching/README.md#hard) — 0 entries (0 source-reviewed)
 
 ## 6. [NULL Handling](topics/06-NULL-Handling/README.md)
 
-- [Easy](topics/06-NULL-Handling/README.md#easy) — 10 entries (2 source-reviewed)
+- [Easy](topics/06-NULL-Handling/README.md#easy) — 10 entries (9 source-reviewed)
 - [Medium](topics/06-NULL-Handling/README.md#medium) — 0 entries (0 source-reviewed)
 - [Hard](topics/06-NULL-Handling/README.md#hard) — 0 entries (0 source-reviewed)
 
@@ -59,44 +59,44 @@
 ## 10. [Window Functions](topics/10-Window-Functions/README.md)
 
 - [Easy](topics/10-Window-Functions/README.md#easy) — 1 entries (0 source-reviewed)
-- [Medium](topics/10-Window-Functions/README.md#medium) — 52 entries (5 source-reviewed)
-- [Hard](topics/10-Window-Functions/README.md#hard) — 8 entries (3 source-reviewed)
+- [Medium](topics/10-Window-Functions/README.md#medium) — 52 entries (52 source-reviewed)
+- [Hard](topics/10-Window-Functions/README.md#hard) — 8 entries (8 source-reviewed)
 
 ## 11. [Recursive CTEs](topics/11-Recursive-CTEs/README.md)
 
 - [Easy](topics/11-Recursive-CTEs/README.md#easy) — 0 entries (0 source-reviewed)
-- [Medium](topics/11-Recursive-CTEs/README.md#medium) — 6 entries (0 source-reviewed)
-- [Hard](topics/11-Recursive-CTEs/README.md#hard) — 1 entries (0 source-reviewed)
+- [Medium](topics/11-Recursive-CTEs/README.md#medium) — 6 entries (4 source-reviewed)
+- [Hard](topics/11-Recursive-CTEs/README.md#hard) — 1 entries (1 source-reviewed)
 
 ## 12. [Date and Time](topics/12-Date-and-Time/README.md)
 
 - [Easy](topics/12-Date-and-Time/README.md#easy) — 1 entries (1 source-reviewed)
-- [Medium](topics/12-Date-and-Time/README.md#medium) — 11 entries (0 source-reviewed)
-- [Hard](topics/12-Date-and-Time/README.md#hard) — 5 entries (0 source-reviewed)
+- [Medium](topics/12-Date-and-Time/README.md#medium) — 11 entries (11 source-reviewed)
+- [Hard](topics/12-Date-and-Time/README.md#hard) — 5 entries (5 source-reviewed)
 
 ## 13. [Gaps and Islands](topics/13-Gaps-and-Islands/README.md)
 
 - [Easy](topics/13-Gaps-and-Islands/README.md#easy) — 0 entries (0 source-reviewed)
-- [Medium](topics/13-Gaps-and-Islands/README.md#medium) — 2 entries (0 source-reviewed)
-- [Hard](topics/13-Gaps-and-Islands/README.md#hard) — 7 entries (3 source-reviewed)
+- [Medium](topics/13-Gaps-and-Islands/README.md#medium) — 2 entries (2 source-reviewed)
+- [Hard](topics/13-Gaps-and-Islands/README.md#hard) — 7 entries (7 source-reviewed)
 
 ## 14. [Data Quality and Deduplication](topics/14-Data-Quality-and-Deduplication/README.md)
 
 - [Easy](topics/14-Data-Quality-and-Deduplication/README.md#easy) — 0 entries (0 source-reviewed)
-- [Medium](topics/14-Data-Quality-and-Deduplication/README.md#medium) — 14 entries (0 source-reviewed)
-- [Hard](topics/14-Data-Quality-and-Deduplication/README.md#hard) — 1 entries (0 source-reviewed)
+- [Medium](topics/14-Data-Quality-and-Deduplication/README.md#medium) — 14 entries (14 source-reviewed)
+- [Hard](topics/14-Data-Quality-and-Deduplication/README.md#hard) — 1 entries (1 source-reviewed)
 
 ## 15. [Advanced Business Analytics](topics/15-Advanced-Business-Analytics/README.md)
 
 - [Easy](topics/15-Advanced-Business-Analytics/README.md#easy) — 0 entries (0 source-reviewed)
-- [Medium](topics/15-Advanced-Business-Analytics/README.md#medium) — 9 entries (0 source-reviewed)
-- [Hard](topics/15-Advanced-Business-Analytics/README.md#hard) — 5 entries (0 source-reviewed)
+- [Medium](topics/15-Advanced-Business-Analytics/README.md#medium) — 9 entries (9 source-reviewed)
+- [Hard](topics/15-Advanced-Business-Analytics/README.md#hard) — 5 entries (5 source-reviewed)
 
 ## 16. [Query Optimisation and Data Modification](topics/16-Query-Optimisation-and-Data-Modification/README.md)
 
 - [Easy](topics/16-Query-Optimisation-and-Data-Modification/README.md#easy) — 1 entries (1 source-reviewed)
-- [Medium](topics/16-Query-Optimisation-and-Data-Modification/README.md#medium) — 2 entries (0 source-reviewed)
-- [Hard](topics/16-Query-Optimisation-and-Data-Modification/README.md#hard) — 1 entries (0 source-reviewed)
+- [Medium](topics/16-Query-Optimisation-and-Data-Modification/README.md#medium) — 2 entries (2 source-reviewed)
+- [Hard](topics/16-Query-Optimisation-and-Data-Modification/README.md#hard) — 1 entries (1 source-reviewed)
 
 ## Full index
 
@@ -129,11 +129,11 @@
 | BC-02-011 | [11.Sql Rising Temperature](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/2.%20Joins/11.Sql%20Rising%20Temperature.md>) | JOINs | Easy | Source inspected | Historical coursework reported; individual evidence pending |
 | BC-02-012 | [12.Sql Seller With No Sales](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/2.%20Joins/12.Sql%20Seller%20With%20No%20Sales.md>) | JOINs | Easy | Source inspected | Historical coursework reported; individual evidence pending |
 | BC-05-004 | [4.Sql Students And Examinations](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/5.%20CTEs/4.Sql%20Students%20And%20Examinations.md>) | JOINs | Easy | Source inspected | Historical coursework reported; individual evidence pending |
-| BC-0A-010 | [10.List tracks with their genre name](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/A.%20PNP%20easy/10.List%20tracks%20with%20their%20genre%20name.md>) | JOINs | Easy | Provisional | Historical coursework reported; individual evidence pending |
-| BC-0A-011 | [11.Show each customer's assigned support rep](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/A.%20PNP%20easy/11.Show%20each%20customer%27s%20assigned%20support%20rep.md>) | JOINs | Easy | Provisional | Historical coursework reported; individual evidence pending |
-| BC-0A-015 | [15.Order roster with customer and employee names](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/A.%20PNP%20easy/15.Order%20roster%20with%20customer%20and%20employee%20names.md>) | JOINs | Easy | Provisional | Historical coursework reported; individual evidence pending |
-| BC-0A-016 | [16.Product catalog with category and supplier](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/A.%20PNP%20easy/16.Product%20catalog%20with%20category%20and%20supplier.md>) | JOINs | Easy | Provisional | Historical coursework reported; individual evidence pending |
-| BC-0A-021 | [21.Playlists that are still empty](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/A.%20PNP%20easy/21.Playlists%20that%20are%20still%20empty.md>) | JOINs | Easy | Provisional | Historical coursework reported; individual evidence pending |
+| BC-0A-010 | [10.List tracks with their genre name](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/A.%20PNP%20easy/10.List%20tracks%20with%20their%20genre%20name.md>) | JOINs | Easy | Source inspected | Historical solved badge 2026-10-13; archived SQLite/SQL Server learner SQL and labeled reference SQL present; no new execution |
+| BC-0A-011 | [11.Show each customer's assigned support rep](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/A.%20PNP%20easy/11.Show%20each%20customer%27s%20assigned%20support%20rep.md>) | JOINs | Easy | Source inspected | Historical solved badge 2026-10-13; archived SQLite/SQL Server learner SQL and labeled reference SQL present; no new execution |
+| BC-0A-015 | [15.Order roster with customer and employee names](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/A.%20PNP%20easy/15.Order%20roster%20with%20customer%20and%20employee%20names.md>) | JOINs | Easy | Source inspected | Historical solved badge 2026-10-13; archived SQLite/SQL Server learner SQL and labeled reference SQL present; no new execution |
+| BC-0A-016 | [16.Product catalog with category and supplier](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/A.%20PNP%20easy/16.Product%20catalog%20with%20category%20and%20supplier.md>) | JOINs | Easy | Source inspected | Historical solved badge 2026-10-13; archived SQLite/SQL Server learner SQL and labeled reference SQL present; no new execution |
+| BC-0A-021 | [21.Playlists that are still empty](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/A.%20PNP%20easy/21.Playlists%20that%20are%20still%20empty.md>) | JOINs | Easy | Source inspected | Historical solved badge 2026-10-13; archived SQLite/SQL Server learner SQL and labeled reference SQL present; no new execution |
 | PNP-A001 | [Count employees per department, keeping departments that have none](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/2.%20Joins/A001.%20Count%20employees%20per%20department%2C%20keeping%20departments%20that%20have%20none.md>) | JOINs | Easy | Source inspected | Previously solved baseline |
 | PNP-A004 | [List customers who have never placed an order](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/2.%20Joins/A004.%20List%20customers%20who%20have%20never%20placed%20an%20order.md>) | JOINs | Easy | Source inspected | Previously solved baseline |
 | PNP-A005 | [Find delivered orders that have no payment row](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/2.%20Joins/A005.%20Find%20delivered%20orders%20that%20have%20no%20payment%20row.md>) | JOINs | Easy | Source inspected | Previously solved baseline |
