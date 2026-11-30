@@ -248,3 +248,21 @@ All 25 archived records explicitly state that the original source assigns no dif
 ### Advanced SQL cumulative verification
 
 All 100 IDs A001–A100 appear exactly once in the audit and match the master index. Distribution: {"Easy":19,"Medium":64,"Hard":17}. Total corrections: 15. All ratings are archived estimates.
+
+## PNP Extra Practice — X001–X005
+
+All five archived question records explicitly state that the bundle assigns no difficulty. Preserve archived practice estimates. Original bundle README not independently reopened. No answer key supplied according to the archived records.
+
+| ID | Previous index | Reconciled | Provenance |
+|---|---|---|---|
+| PNP-X001 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-X002 | Medium | Medium | Archived practice estimate; source unrated |
+| PNP-X003 | Medium | Hard | Archived practice estimate; source unrated |
+| PNP-X004 | Medium | Hard | Archived practice estimate; source unrated |
+| PNP-X005 | Medium | Medium | Archived practice estimate; source unrated |
+
+3 Medium, 2 Hard. X003 and X004 corrected Medium to Hard; three unchanged.
+
+## PNP cumulative verification
+
+All 205 expected IDs appear exactly once in both audit and master index, and ratings agree. Distribution: {"Easy":44,"Medium":102,"Hard":44,"Expert":15}. Total corrections: 46; 205/332 difficulty records reconciled, 127 remaining. Practical ratings are archived source-assigned labels; Advanced and Extra are archived estimates. Original materials not independently verified.

@@ -2,6 +2,8 @@
 
 [Master index](../../PROBLEM-INDEX.md). Provisional entries require source review. BC-05-004 is an alias of BC-02-006; do not count twice.
 
+Difficulty provenance: PNP-X001–X005 use individually checked archived practice estimates; the source does not assign difficulty. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
+
 ## Easy
 
 0 entries.
@@ -12,22 +14,22 @@
 
 ## Medium
 
-5 entries.
+3 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
 | PNP-X001 | [Product ratings practice 1](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/7.%20Extra%20Problems/X001.%20Product%20ratings%20practice%201.md>) | Source inspected | Source not-solved badge; learner SQL pending; no official answer key supplied |
 | PNP-X002 | [Product ratings practice 2](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/7.%20Extra%20Problems/X002.%20Product%20ratings%20practice%202.md>) | Source inspected | Source not-solved badge; learner SQL pending; no official answer key supplied |
-| PNP-X003 | [Product ratings practice 3](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/7.%20Extra%20Problems/X003.%20Product%20ratings%20practice%203.md>) | Source inspected | Source not-solved badge; learner SQL pending; no official answer key supplied |
-| PNP-X004 | [Product ratings practice 4](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/7.%20Extra%20Problems/X004.%20Product%20ratings%20practice%204.md>) | Source inspected | Source not-solved badge; learner SQL pending; no official answer key supplied |
 | PNP-X005 | [Product ratings practice 5](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/7.%20Extra%20Problems/X005.%20Product%20ratings%20practice%205.md>) | Source inspected | Source not-solved badge; learner SQL pending; no official answer key supplied |
 
 ## Hard
 
-5 entries.
+7 entries.
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
+| PNP-X003 | [Product ratings practice 3](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/7.%20Extra%20Problems/X003.%20Product%20ratings%20practice%203.md>) | Source inspected | Source not-solved badge; learner SQL pending; no official answer key supplied |
+| PNP-X004 | [Product ratings practice 4](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/7.%20Extra%20Problems/X004.%20Product%20ratings%20practice%204.md>) | Source inspected | Source not-solved badge; learner SQL pending; no official answer key supplied |
 | PNP-P073 | [Category share of list-price value latest vs previous year](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/15.%20Analytics%20and%20Performance/P073.%20Category%20share%20of%20list-price%20value%20latest%20vs%20previous%20year.md>) | Source inspected | Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred |
 | PNP-P083 | [Underperforming sub-categories in the last six months](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/15.%20Analytics%20and%20Performance/P083.%20Underperforming%20sub-categories%20in%20the%20last%20six%20months.md>) | Source inspected | Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred |
 | PNP-P062 | [Which products make up 80% of list-price value (Pareto)](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/2.PNP-%20foundations%20and%20practice/15.%20Analytics%20and%20Performance/P062.%20Which%20products%20make%20up%2080%25%20of%20list-price%20value%20%28Pareto%29.md>) | Source inspected | Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred |
