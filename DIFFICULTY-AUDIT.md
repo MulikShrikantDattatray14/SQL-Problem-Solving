@@ -494,3 +494,57 @@ All 13 archived records carry explicit EASY badges. Preserve these badges withou
 | BC-0A-013 | Easy | Easy | Archived EASY badge; provider provenance unverified |
 
 13 Easy, no rating changes. 319/332 difficulty records reconciled; 13 remain.
+
+## Additional archive — batch 2 (BC-0A-014–BC-0A-026)
+
+All 13 archived records carry explicit EASY badges; provider provenance and original question images not independently verified.
+
+| ID | Previous index | Reconciled | Provenance |
+|---|---|---|---|
+| BC-0A-014 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-015 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-016 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-017 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-018 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-019 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-020 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-021 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-022 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-023 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-024 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-025 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+| BC-0A-026 | Easy | Easy | Archived EASY badge; provider provenance unverified |
+
+13 Easy, no rating changes.
+
+## Final difficulty reconciliation — all 332 records
+
+All 332 expected IDs appear exactly once in master and per-record audit, with matching ratings (alias summary rows excluded). Distribution: {"Easy":128,"Medium":138,"Hard":51,"Expert":15}. Corrections: 46; remaining: 0. All 16 topic indexes at parent 136f54a4385492269e314f50e5b96a2707c513e8 checked for exact row membership, uniqueness, difficulty placement and master summary counts; no mismatches. This commit adds provenance notes only to five topic indexes, without changing rows or ratings. All six confirmed alias pairs match. Working canonical count 326; distribution {"Easy":125,"Medium":137,"Hard":49,"Expert":15} after excluding those six aliases. Not an exhaustive duplicate-proof guarantee. Original PDFs, images, provider materials and SQL execution have not been independently verified. Other arrangement phases remain.
+
+| Topic | Records |
+|---|---:|
+| SQL-Basics-and-SELECT | 2 |
+| Filtering-Sorting-and-Conditional-Logic | 16 |
+| JOINs | 47 |
+| GROUP-BY-and-Aggregation | 76 |
+| String-Functions-and-Pattern-Matching | 14 |
+| NULL-Handling | 10 |
+| Subqueries | 25 |
+| CTEs | 7 |
+| Set-Operations | 8 |
+| Window-Functions | 61 |
+| Recursive-CTEs | 7 |
+| Date-and-Time | 17 |
+| Gaps-and-Islands | 9 |
+| Data-Quality-and-Deduplication | 15 |
+| Advanced-Business-Analytics | 14 |
+| Query-Optimisation-and-Data-Modification | 4 |
+
+| Alias | Canonical ID | Rating |
+|---|---|---|
+| BC-05-004 | BC-02-006 | Easy |
+| BC-05-005 | BC-04-004 | Medium |
+| BC-05-011 | BC-10-003 | Hard |
+| BC-05-012 | BC-10-004 | Hard |
+| BC-08-008 | BC-08-003 | Easy |
+| BC-08-010 | BC-01-007 | Easy |

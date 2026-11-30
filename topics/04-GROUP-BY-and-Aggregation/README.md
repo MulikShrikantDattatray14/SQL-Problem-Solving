@@ -18,6 +18,8 @@ Difficulty provenance: BC-08-003, BC-08-004, BC-08-006, BC-08-007, BC-08-008 are
 
 Difficulty provenance: BC-0A-001, BC-0A-002, BC-0A-003, BC-0A-005, BC-0A-012 carry archived EASY badges; original provider provenance not independently verified. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
 
+Difficulty provenance: BC-0A-014, BC-0A-022, BC-0A-023, BC-0A-024, BC-0A-025 carry archived EASY badges; original provider provenance not independently verified. See [difficulty audit](../../DIFFICULTY-AUDIT.md).
+
 ## Easy
 
 44 entries.
