@@ -3,7 +3,7 @@
 - Primary topic: Window-Functions
 - Difficulty: Medium (Archive UNRATED; retained reviewer estimate)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Historical solved badge; archived learner SQL reported; correctness not independently tested
+- Historical status: Archived solved badge and both dialect submissions inspected; correctness not independently executed.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Recorded solved date: 2026-10-24.
+- Both dialects preserve two DENSE_RANK approaches: MAX over rank 2 and DISTINCT scalar subquery. Both return one NULL row when a second distinct salary is absent. NULL salary treatment is not explicitly specified; archived examples use non-NULL salaries. Retain separately from PNP-A002, which forbids LIMIT and window functions.
+- Official solution pending in archive. Archive UNRATED; Medium reviewer estimate retained. Static review only; no new learner solve or independent execution credited.
