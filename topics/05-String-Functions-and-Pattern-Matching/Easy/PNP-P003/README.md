@@ -3,7 +3,7 @@
 - Primary topic: String-Functions-and-Pattern-Matching
 - Difficulty: Easy (Archived source-assigned label)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Verified reattempt
+- Historical status: Verified reattempt (existing master-index status); archived solved badge and both dialect submissions inspected.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Recorded solved date: 2026-10-27.
+- Archived solved badge and both dialect submissions inspected; preserve existing verified reattempt status from master index without new learner credit. Filtering normalizes case and surrounding ordinary spaces, includes three alternate metro spellings, and displays trimmed original city case. Archived PostgreSQL reference filters equivalently but orders by TRIM(City), whereas learner orders by LOWER(TRIM(City)); ordering may differ under case-sensitive collations. SQL Server TRIM requires supporting version. Original PDF and answer-key file not independently reopened in this audit; reference is reproduced in archived source.
+- Static review only; no new learner solve credited.
