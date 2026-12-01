@@ -1,9 +1,9 @@
-# PNP-A089 — How many duplicate groups exist, and how many extra rows do they a
+# PNP-A089 — How many duplicate groups exist, and how many extra rows do they add?
 
 - Primary topic: Data-Quality-and-Deduplication
 - Difficulty: Medium (Archived practice estimate; source unrated)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original MySQL answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original MySQL answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, schema and illustrative sample inspected. Preserve one summary row with duplicate_groups and extra_rows for illustrated composite (order_id, paid_at) payment keys. Sample has two groups of sizes three and two, with three surplus rows after retaining one per group. No-duplicate case and NULL key treatment unspecified. Retain separately from A085 (individual duplicated keys rather than summary counts). Medium is a practice estimate; shared advanced schema has no matching dataset.
+- Full source heading restored; original source link preserved. Original course materials and answer not separately reopened. No answer generated or revealed; no new learner solve credited.
