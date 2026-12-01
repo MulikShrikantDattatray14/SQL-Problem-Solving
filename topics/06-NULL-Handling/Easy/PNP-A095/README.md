@@ -1,9 +1,9 @@
-# PNP-A095 — Why does AVG disagree with SUM  COUNT(), and how do you make them
+# PNP-A095 — Why does AVG disagree with SUM / COUNT(*), and how do you make them agree?
 
 - Primary topic: NULL-Handling
 - Difficulty: Easy (Archived practice estimate; source unrated)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original MySQL answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; learner submissions pending; original MySQL answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt and illustrative sample inspected. Archive notes discount is absent from shared order_items schema; no matching dataset supplied. Easy remains a practice estimate. Full README heading restored from archived title; original source link unchanged. No answer generated.
+- Original PDF and answer-key files not separately reopened. Static review only; no new learner solve or independent execution credited.
