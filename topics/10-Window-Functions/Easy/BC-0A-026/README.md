@@ -3,7 +3,7 @@
 - Primary topic: Window-Functions
 - Difficulty: Easy (Archived EASY badge; provider provenance unverified)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner and reference SQL pending
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions and official solution pending.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt and Chinook-style schema inspected. Preserve 2024-only Invoice revenue, YYYY-MM month label, monthly and cumulative revenue rounded to two decimals, ascending month order and exactly 12 expected rows. Missing-month handling is not specified; original conversation image unavailable in archive. Archived Easy badge retained; provider provenance unverified.
+- Static review only; no new learner solution or solve credited; no independent execution.
