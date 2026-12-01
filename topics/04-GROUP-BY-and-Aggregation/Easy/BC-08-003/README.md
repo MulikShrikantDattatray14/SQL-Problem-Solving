@@ -4,6 +4,7 @@
 - Difficulty: Easy (Archive UNRATED; retained reviewer estimate)
 - Source review: Source inspected
 - Historical status (from master index; not newly verified): Historical solved badge; archived learner SQL reported; correctness not independently tested
+- Reconciled classification: Historical solved — evidence inspected (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
@@ -14,3 +15,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `107565a243de042e063ed73f9c0f92d2d4dd5c50`.
+- Recorded solved badge 2026-10-22; SQLite and SQL Server learner SQL present. Class-labeled reference SQL present; provider provenance unverified.
+- Static review: Distinct products per date; ordered aggregate requires SQLite 3.44+; sorted subquery alternative retained; SQL Server STRING_AGG requires prior deduplication.
+- Source link, topic and difficulty checked against master index and canonical inventory. No independent execution or new learner solve credited.
