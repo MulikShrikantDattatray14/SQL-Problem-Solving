@@ -1,9 +1,9 @@
-# PNP-P072 — Same product on several lines of one order split or duplicate
+# PNP-P072 — Same product on several lines of one order: split or duplicate?
 
 - Primary topic: Data-Quality-and-Deduplication
 - Difficulty: Hard (Archived source-assigned label)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original PDF/ZIP answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, schema and illustrative sample inspected. Preserve every line of repeated (OrderID, ProductID) groups, line position by OrderDetailID, group count and summed Quantity, exact supplier-based verdicts and per-line actions. Multi-supplier groups keep every line; same-supplier groups retain first line with total quantity and mark remaining lines remove. Preserve requested sorting. NULL supplier IDs and quantities not addressed by illustrative sample. This is an action report, not an actual update/delete. Full heading punctuation restored; original source link preserved.
+- Hard is source-assigned in the archived record.
+- Original PDF/ZIP and answer not separately reopened. No answer generated or revealed; no new learner solve credited.
