@@ -3,7 +3,7 @@
 - Primary topic: String-Functions-and-Pattern-Matching
 - Difficulty: Easy (Archived EASY badge; provider provenance not independently verified)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Historical solved badge 2026-10-13; archived learner and labeled reference SQL present; no new execution
+- Historical status: Archived solved badge and both dialect submissions inspected; correctness not independently executed.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Recorded solved date: 2026-10-13.
+- Both dialect submissions and archived official-labeled SQLite reference inspected. INSTR/CHARINDEX finds the single space; substring boundaries and four output aliases match the stated requirement, with CustomerID ascending. Learner SQLite length argument is redundant but equivalent under the stated one-space assumption. Archive reports illustrative SQLite execution; full 93-row output and reference provenance not independently verified. Linked question image not separately inspected. Retain archived EASY badge with provider provenance unverified.
+- Static review only; no new learner solve credited.
