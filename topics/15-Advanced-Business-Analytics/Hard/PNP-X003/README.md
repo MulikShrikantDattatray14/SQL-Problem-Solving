@@ -3,7 +3,7 @@
 - Primary topic: Advanced-Business-Analytics
 - Difficulty: Hard (Archived practice estimate; source unrated)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; no official answer key supplied
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; no official answer key supplied according to archived record.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, schema and illustrative sample inspected. Preserve product-level selection within each sub-category using strictly above average rating and strictly below median units sold. Illustrative sample uses three rated products and one line each; zero-selling products, unrated products in median population, even-sized median and repeated sub-category names across categories are not explicitly resolved. Retain separately from P078 (price percentile rather than rating average) and P083 (sub-category performance rather than individual products).
+- Hard is a practice estimate, not source-assigned. Archived record states no official answer key supplied; original bundle README not separately reopened.
+- No answer generated or revealed; no new learner solve credited.
