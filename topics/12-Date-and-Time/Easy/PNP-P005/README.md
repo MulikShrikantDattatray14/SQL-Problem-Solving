@@ -3,7 +3,7 @@
 - Primary topic: Date-and-Time
 - Difficulty: Easy (Archived source-assigned label)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Verified reattempt
+- Historical status: Verified reattempt retained; archived solved badge confirmed, recorded 2026-10-27; both dialect submissions and archived PostgreSQL reference present.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,8 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived prompt, schema and illustrative sample inspected. Static review confirms half-open Q1 2025 date range, four requested columns and ordering by full OrderDate then OrderID. Archived notes report SQLite sample and timestamp boundary tests; not independently rerun in this audit. Archived PostgreSQL reference uses typed DATE literals and equivalent bounds; original answer-key file not separately reopened. Easy is source-assigned. Preserve verified reattempt status without crediting a new solve.
+- No independent SQL execution in this audit. No new learner solve credited.
