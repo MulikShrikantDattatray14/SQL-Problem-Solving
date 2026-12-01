@@ -3,7 +3,7 @@
 - Primary topic: CTEs
 - Difficulty: Medium (Archived source-assigned label)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source indexed; pending independent verification
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original PDF/ZIP answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, Commerce v2 Orders schema and illustrative sample inspected. Preserve lifetime order count, One-time (exactly one order), Repeat (two or more), exclusion of non-ordering customers, and each group's percentage of ordering customers rounded to two decimals. NULL CustomerID treatment is not explicitly specified in the archived prompt.
+- Source-assigned Medium difficulty retained.
+- Original PDF and answer materials not separately reopened. No answer generated or revealed; no new learner solve credited.
