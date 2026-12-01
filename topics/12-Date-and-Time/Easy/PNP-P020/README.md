@@ -3,7 +3,7 @@
 - Primary topic: Date-and-Time
 - Difficulty: Easy (Archived source-assigned label)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original PDF/ZIP answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, schema and illustrative sample inspected. Preserve every order placed in November 2025, all three dates, whole-day intervals from OrderDate to ShipDate and from OrderDate to DeliveryDate, independent NULL propagation and sorting by OrderDate then OrderID. Sample excludes October order despite November shipment and preserves unshipped order. Negative intervals and fractional-day rounding unspecified. Easy is source-assigned.
+- Original course materials and answer not separately reopened. No answer generated or revealed; no new learner solve credited.
