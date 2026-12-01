@@ -3,7 +3,7 @@
 - Primary topic: Advanced-Business-Analytics
 - Difficulty: Medium (Archived practice estimate; source unrated)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; no official answer key supplied
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; no official answer key supplied.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, schema and illustrative sample inspected. Preserve category-level rated product share including products whose CategoryID lacks a Category match. Illustrative sample treats non-NULL Rating as rated, retains missing category ID with NULL name and reports product_count, rated_count and rated_share_pct; these are illustrative details rather than source-mandated output columns. NULL CategoryID, categories with no products, rating validity and sorting unspecified. Medium is a practice estimate, not source-assigned. Archived record states bundle supplies no official answer key; bundle README not separately reopened. Retain separately from X002 brand-level average rating.
+- No answer generated or revealed; no new learner solve credited.
