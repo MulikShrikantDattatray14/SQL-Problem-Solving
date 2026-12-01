@@ -3,7 +3,7 @@
 - Primary topic: Subqueries
 - Difficulty: Easy (reviewer estimate)
 - Source review: archived question inspected
-- Historical status: Historical solved badge; archived SQLite SQL present; not independently tested
+- Historical status: Archived solved badge and both dialect submissions inspected; correctness not independently executed.
 
 ## Original question
 
@@ -15,4 +15,10 @@ Not supplied in the inspected practice-set record. No official answer invented.
 
 ## My solution and attempts
 
-Archived SQLite SQL is preserved through the source link; independent correctness and authorship verification pending. No new learner solve credited.
+Archived SQLite and SQL Server SQL are preserved through the source link; independent correctness and authorship verification pending. No new learner solve credited.
+
+## Historical evidence audit — 2026-12-01
+
+- Recorded solved date: 2026-10-19.
+- Both dialects use NOT IN against all employee primary keys, strict salary < 30000 and ascending employee ID ordering. A NULL manager ID is excluded by the predicate for the nonempty employee table. No official solution supplied.
+- Static review only; no new learner solve or independent execution credited.
