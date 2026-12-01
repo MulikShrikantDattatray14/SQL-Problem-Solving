@@ -3,7 +3,7 @@
 - Primary topic: Set-Operations
 - Difficulty: Medium (source-stated)
 - Source review: archived question inspected
-- Historical status: Source indexed; pending independent verification
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original PDF/ZIP answer deferred.
 
 ## Original question
 
@@ -16,3 +16,9 @@ Deferred to original course PDF/ZIP; not independently inspected. No official an
 ## My solution and attempts
 
 Pending learner submission and verification. No new learner solve credited.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, Suppliers and Shippers schema and illustrative sample inspected. Preserve both partner roles even for the same company, NULL email and country for shippers, six output columns and company name/partner type/ID ordering. Source-assigned Medium retained. Original PDF and ZIP answer not separately reopened.
+- Static review only; no new learner solution generated or solve credited; no independent execution.
