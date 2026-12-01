@@ -4,6 +4,7 @@
 - Difficulty: Hard (estimated in archived advanced-volume record)
 - Source review: archived question inspected
 - Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original MySQL answer deferred.
+- Reconciled classification: Recorded unsolved (metadata; no new execution credited)
 
 ## Original question
 
