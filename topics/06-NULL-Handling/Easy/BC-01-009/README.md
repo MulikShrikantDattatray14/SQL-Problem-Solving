@@ -3,7 +3,7 @@
 - Primary topic: NULL-Handling
 - Difficulty: Easy (Archive UNRATED; retained reviewer estimate)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Historical coursework reported; individual evidence pending
+- Historical status: Archived solved badge and both dialect submissions inspected; correctness not independently executed.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Recorded solved date: 2026-10-26.
+- Both archived queries explicitly include NULL referee IDs with IS NULL alongside the inequality predicate, matching the stated requirement. No ordering is required; no official solution supplied. Archive UNRATED; retain reviewer Easy estimate.
+- Static review only; no new learner solve or independent execution credited.
