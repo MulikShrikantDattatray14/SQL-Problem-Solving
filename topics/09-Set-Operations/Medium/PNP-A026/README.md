@@ -1,9 +1,9 @@
-# PNP-A026 — Unpivot turn three metric columns of a summary table into labelval
+# PNP-A026 — Unpivot: turn three metric columns of a summary table into label/value rows
 
 - Primary topic: Set-Operations
 - Difficulty: Medium (Archived practice estimate; source unrated)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source indexed; pending independent verification
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original MySQL answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, schema and illustrative sample inspected. Archive notes cust_summary is absent from shared seven-table schema. Sample uses delivered, cancelled and placed metrics; NULL metric handling not explicitly specified. Retain separately from BC-01-004 because inputs and output requirements differ. Full heading restored; original link preserved. Medium is a practice estimate. Original PDF and answer not separately reopened.
+- Static review only; no new learner solution generated or solve credited; no independent execution.
