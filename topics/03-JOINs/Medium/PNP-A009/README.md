@@ -4,6 +4,7 @@
 - Difficulty: Medium (estimated in archived advanced-volume record)
 - Source review: inspected archived question record
 - Historical status: Source indexed; pending independent verification
+- Reconciled classification: Recorded unsolved (metadata; no new execution credited)
 
 ## Original question and official solution
 
@@ -14,3 +15,10 @@ The original paid-course text and answer are referenced, not republished. The li
 ## My solution and attempts
 
 Historical evidence remains in the linked record. New learner submissions, corrections and test evidence will be stored separately here after practice. No new solve credited.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `6bcfa001f4a28934d4e06d277463eb242822a4de`.
+- Archived NOT SOLVED YET badge; SQLite and SQL Server learner sections pending. Original answer retained in the MySQL PDF according to the archive; not reopened or copied in this pass.
+- Practice target: Bucket every product into a price band using a non-equi join. No learner solution evaluated or supplied.
+- Source link, primary topic and difficulty checked against master index and canonical inventory. No independent execution or new learner solve credited.
