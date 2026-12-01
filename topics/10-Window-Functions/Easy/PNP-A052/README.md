@@ -3,7 +3,7 @@
 - Primary topic: Window-Functions
 - Difficulty: Easy (Archived practice estimate; source unrated)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original MySQL answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original MySQL answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, shared schema and illustrative sample inspected. Preserve salary ranking within each department, with ranks restarting per department and equal salaries sharing rank in the illustrative example. The short prompt and sample do not distinguish gaps from dense ranking after ties; NULL handling is unspecified.
+- Easy remains a practice estimate, not a source-assigned difficulty. Shared advanced schema has no matching dataset supplied.
+- Original PDF and MySQL answer not separately reopened. No answer generated or revealed; no new learner solve credited.
