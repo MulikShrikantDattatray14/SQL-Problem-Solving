@@ -4,6 +4,7 @@
 - Difficulty: Easy (Archive UNRATED; retained reviewer estimate)
 - Source review: Source inspected
 - Historical status (from master index; not newly verified): Historical solved badge; archived learner SQL reported; correctness not independently tested
+- Reconciled classification: Historical solved — evidence inspected (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
