@@ -1,9 +1,9 @@
-# PNP-A042 — Compare every department average against the company average in on
+# PNP-A042 — Compare every department average against the company average in one pass
 
 - Primary topic: CTEs
 - Difficulty: Hard (Archived practice estimate; source unrated)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source indexed; pending independent verification
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original MySQL answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, shared schema and illustrative sample inspected. Preserve the one-pass department-versus-company average requirement. Sample calculates the company average across individual employees, not an unweighted average of department averages. The four-column output is illustrative, not an explicitly mandated source format. Empty departments, NULL salaries and the precise meaning of one pass are not specified in the short prompt.
+- Full README heading restored from archived title; original source link preserved. Hard remains a practice estimate, not a source-assigned difficulty. Shared schema has no matching dataset supplied in the archive.
+- Original PDF and MySQL answer not separately reopened. No answer generated or revealed; no new learner solve credited.
