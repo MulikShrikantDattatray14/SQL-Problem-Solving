@@ -1,9 +1,9 @@
-# PNP-A038 — Customers who have bought every product in the Audio category (rel
+# PNP-A038 — Customers who have bought every product in the Audio category (relational division)
 
 - Primary topic: Subqueries
 - Difficulty: Hard (estimated in archived advanced-volume record)
 - Source review: archived question inspected
-- Historical status: Source indexed; pending independent verification
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original MySQL answer deferred.
 
 ## Original question
 
@@ -16,3 +16,10 @@ Deferred to original course PDF/ZIP; not independently inspected. No official so
 ## My solution and attempts
 
 Pending learner submission and verification. No new solve credited.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt and illustrative sample inspected. Preserve relational division requirement covering every Audio product, not merely any product. Empty category behavior is not specified. Full README heading restored from archived title; source link unchanged.
+- Hard remains a practice estimate, not a source-assigned difficulty. Shared schema has no matching dataset supplied in the archive.
+- Original PDF and MySQL answer not separately reopened. No answer generated or revealed; no new learner solve credited.
