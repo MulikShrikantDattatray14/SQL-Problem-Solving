@@ -3,7 +3,7 @@
 - Primary topic: NULL-Handling
 - Difficulty: Easy (Archived practice estimate; source unrated)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original MySQL answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; learner submissions pending; original MySQL answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect. The SQL block in the question is supplied prompt material, not a learner submission.
+- Archived question, schema and illustrative sample inspected. Easy remains a practice estimate, not a source-assigned difficulty. No new answer generated; original PDF and MySQL answer not separately reopened.
+- Static review only; no new learner solve or independent execution credited.
