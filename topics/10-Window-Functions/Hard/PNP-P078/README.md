@@ -3,7 +3,7 @@
 - Primary topic: Window-Functions
 - Difficulty: Hard (Archived source-assigned label)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original PDF/ZIP answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,8 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived prompt, schema and sample inspected. Preserve sub-category price PERCENT_RANK at least 0.75, strictly below median units, minimum 20 products, inclusion of unsold products with zero units in the median population, and prescribed sorting. Price rank displayed to two decimals; threshold concerns underlying rank. NULL prices/sub-categories unspecified. Sample includes 20 products but no price ties. Retain separately from A072 and A054 because combined population, metric and eligibility differ. Hard is source-assigned in archive. Original PDF/ZIP and answer not separately reopened.
+- No new learner solve credited.
