@@ -3,7 +3,7 @@
 - Primary topic: Advanced-Business-Analytics
 - Difficulty: Hard (Archived source-assigned label)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original PDF/ZIP answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, schema and illustrative sample inspected. Preserve descending product list-price value (Quantity times Sale_Price over all order lines), individual and cumulative shares to two decimals, and exact Top 80%/Long tail labels. Include the first product crossing 80%; illustrative sample reaches 90% with second product and includes it. Equal-value tie ordering, zero-sales products, zero total and NULL prices unspecified. Retain separately from A073 (top 20% customers by spend rather than cumulative product value) and P060 (category/subcategory share).
+- Hard is source-assigned in the archived record.
+- Original PDF/ZIP and answer not separately reopened. No answer generated or revealed; no new learner solve credited.
