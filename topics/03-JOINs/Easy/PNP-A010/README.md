@@ -4,6 +4,7 @@
 - Difficulty: Easy (estimated in archived advanced-volume record)
 - Source review: inspected archived question record
 - Historical status: Previously solved baseline
+- Reconciled classification: Historical solved — evidence inspected (metadata; no new execution credited)
 
 ## Original question and official solution
 
@@ -14,3 +15,10 @@ The original paid-course text and answer are referenced, not republished. The li
 ## My solution and attempts
 
 Historical evidence remains in the linked record. New learner submissions, corrections and test evidence will be stored separately here after practice. No new solve credited.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `8443513ecb9e95928d475f636011d63c01f1fcf5`.
+- Recorded solved badge 2026-10-28; SQLite and SQL Server learner SQL and source-labeled reference SQL present. Original provider material not independently authenticated in this pass.
+- Static review: Self-join compares employee with own manager using strict salary inequality; reference projects salary and manager details rather than employee ID.
+- Source link, primary topic and difficulty checked against master index and canonical inventory. No independent execution or new learner solve credited.
