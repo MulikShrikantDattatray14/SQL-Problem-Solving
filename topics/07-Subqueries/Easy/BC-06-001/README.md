@@ -3,7 +3,7 @@
 - Primary topic: Subqueries
 - Difficulty: Easy (reviewer estimate)
 - Source review: archived question inspected
-- Historical status: Historical solved badge; archived SQLite SQL present; not independently tested
+- Historical status: Archived solved badge and both dialect submissions inspected; correctness not independently executed.
 
 ## Original question
 
@@ -15,6 +15,12 @@ Not supplied in the inspected practice-set record. No official answer invented.
 
 ## My solution and attempts
 
-Archived SQLite SQL is preserved through the source link; independent correctness and authorship verification pending. No new learner solve credited.
+Archived SQLite and SQL Server SQL are preserved through the source link; independent correctness and authorship verification pending. No new learner solve credited.
 
 Source inconsistency: sample ordering differs from explicit ascending ID requirement.
+
+## Historical evidence audit — 2026-12-01
+
+- Recorded solved date: 2026-10-19.
+- Both dialects use NOT IN against Departments.id (primary key) and ascending student ID ordering. The supplied sample lists IDs in a different order; saved query follows explicit ordering requirement. NULL student department IDs ordinarily fail NOT IN when the department list is nonempty; empty-list behavior deserves separate testing if NULL departments are allowed. No official solution supplied.
+- Static review only; no new learner solve or independent execution credited.
