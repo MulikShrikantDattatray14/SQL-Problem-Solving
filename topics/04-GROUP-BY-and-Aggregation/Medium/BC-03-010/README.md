@@ -4,6 +4,7 @@
 - Difficulty: Medium (Archive UNRATED; retained reviewer estimate)
 - Source review: Source inspected
 - Historical status (from master index; not newly verified): Archived SQLite SQL present; not independently tested
+- Reconciled classification: Historical solved — evidence inspected (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
@@ -14,3 +15,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `c1080c0fa5ab1b40700ec197be00bf41fefdbf1e`.
+- Recorded solved badge 2026-10-18; SQLite and SQL Server learner SQL present. No official solution supplied.
+- Static review: Separate conditional sums for June and July use inclusive 100 thresholds and price times quantity; half-open dates prevent crossing month boundaries. Archived query aliases name as name; check expected output alias before execution certification.
+- Source link, topic and difficulty checked against master index and canonical inventory. No independent execution or new learner solve credited.
