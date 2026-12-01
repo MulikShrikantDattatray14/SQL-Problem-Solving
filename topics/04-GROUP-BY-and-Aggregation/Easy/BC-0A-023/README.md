@@ -4,6 +4,7 @@
 - Difficulty: Easy (Archived EASY badge; provider provenance unverified)
 - Source review: Source inspected
 - Historical status (from master index; not newly verified): Historical solved badge 2026-10-15; archived learner SQL and labeled reference SQL present; no new execution
+- Reconciled classification: Historical solved — evidence inspected (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
@@ -14,3 +15,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `56b0073a7aeb4a327aaadcb41136941be599a698`.
+- Recorded solved badge 2026-10-15; SQLite and SQL Server learner SQL and labeled reference SQL present. Original provider provenance unverified.
+- Static review: CASE IS NULL and COUNT(*) match contract; SQL Server repeats CASE in GROUP BY rather than using select alias. Empty strings are business under stated NULL rule.
+- Source link, topic and difficulty checked against master index and canonical inventory. No independent execution or new learner solve credited.
