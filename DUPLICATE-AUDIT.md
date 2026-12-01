@@ -60,3 +60,27 @@ All 332 index titles screened for likely overlap; prior six source-reviewed alia
 | BC-05-012 | BC-10-004 |
 | BC-08-008 | BC-08-003 |
 | BC-08-010 | BC-01-007 |
+
+## Repository-wide reconciliation — 2026-12-01
+
+Re-screened all 332 registered exercise titles (excluding BC-00-001), comparing all 54,946 unordered title pairs using lowercase normalization, removal of leading assignment numbering/SQL prefix and punctuation, and token-set Jaccard similarity >= 0.65. Nine normalized exact-title pairs and four additional high-overlap pairs were found. All 26 archived easy-exercise titles were included; none reached this threshold against another exercise. This is title screening, not semantic proof.
+
+Reopened all 26 distinct archived records underlying the 13 candidate pairs, checking question contracts and available schemas/examples. The six existing aliases remain supported by matching requirements; the other seven pairs are distinct variants. No additional merge or deletion is justified.
+
+| Candidate pair | Reconciliation decision |
+|---|---|
+| BC-01-007 / BC-08-010 | Alias retained: all Japanese CITY attributes, JPN, no order requirement; spelling discrepancy already documented. |
+| BC-02-006 / BC-05-004 | Alias retained: every student-subject combination including zero attendance, repeated exam rows and identical ordering. |
+| BC-04-004 / BC-05-005 | Alias retained: unique earliest order per customer, immediate percentage rounded to two decimals. |
+| BC-05-011 / BC-10-003 | Alias retained: quiet student definition, exclude never-tested students, order by student_id. Earlier unsolved and later solved records both preserved. |
+| BC-05-012 / BC-10-004 | Alias retained: contiguous same-state daily intervals in 2019, order by start_date. Earlier unsolved and later solved records both preserved. |
+| BC-08-003 / BC-08-008 | Alias retained: distinct products per date, lexicographic names and chronological output. |
+| BC-05-001 / BC-08-004 | Retain: query_name ordering versus any order. |
+| PNP-A030 / PNP-P032 | Retain: general category comparison versus Beverages 5009, explicit average and sorting. |
+| BC-08-006 / BC-08-007 | Retain: any order versus units DESC and product name DESC. |
+| PNP-P055 / PNP-P073 | Retain: category value growth percentage versus category mix-share change in percentage points. |
+| BC-04-005 / BC-04-007 | Retain: next-day login retention fraction versus first login date per player. |
+| BC-08-001 / BC-08-009 | Retain: any order versus ascending patient_id. |
+| BC-02-005 / BC-03-008 | Retain: DELETE duplicate rows keeping minimum id versus SELECT duplicate email values, with non-NULL guarantee in latter. |
+
+Existing targeted variant decisions above retained; not every previously reviewed pair was independently reopened in this pass. Conservative working count remains 332 source exercises minus six aliases = 326 canonical practice candidates. Low title similarity cannot rule out semantic duplication; original PDFs/images and exhaustive prompt-pair comparison remain outside this pass. No source files, folder mappings or learner statuses changed; no SQL executed and no new solves credited.
