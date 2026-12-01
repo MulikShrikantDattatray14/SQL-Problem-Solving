@@ -4,6 +4,7 @@
 - Difficulty: Easy (archived source-assigned label)
 - Source review: Source inspected
 - Historical status (from master index; not newly verified): Previously solved baseline
+- Reconciled classification: Historical solved — evidence inspected (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
@@ -14,3 +15,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `a7821e2ffaa2dca14311e87f2faa042350ad3705`.
+- Recorded solved badge 2026-10-27; SQLite and SQL Server learner SQL present. Quoted Q8 answer-key SQL present; original key not reopened in this pass.
+- Static review: Explicit CASE ranges handle decimal boundaries 200 and 700, and ELSE handles NULL; ordered by product ID.
+- Source link, primary topic and difficulty checked against master index and canonical inventory. No independent execution or new learner solve credited.
