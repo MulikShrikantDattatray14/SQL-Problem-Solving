@@ -3,7 +3,7 @@
 - Primary topic: String-Functions-and-Pattern-Matching
 - Difficulty: Easy (Archived source-assigned label)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner SQL in either dialect.
+- Archived prompt, schema and illustrative sample inspected; Easy label retained. Requirements include case-insensitive category matching, strict price boundary, sugar-free exclusion and price/ProductID ordering. No solution generated or revealed; original PDF/ZIP answer remains deferred until learner attempt. Original PDF not separately reopened.
+- Static review only; no new learner solve or independent execution credited.
