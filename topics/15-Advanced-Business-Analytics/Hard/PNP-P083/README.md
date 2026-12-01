@@ -3,7 +3,7 @@
 - Primary topic: Advanced-Business-Analytics
 - Difficulty: Hard (Archived source-assigned label)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original PDF/ZIP answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, schema and illustrative sample inspected. Preserve active categories only, every listed sub-category including zero sellers, six-month window ending at latest OrderDate, listed product count, units per listed product, within-category 25th percentile and strictly below threshold filter. Illustrative sample explicitly assumes continuous percentile; distinguish this assumption from task wording. Sort category then units per product ascending. Exact lower date endpoint, active flag vocabulary, NULL subcategories and rounding before threshold comparison unspecified. Retain separately from P078 (product-level price and sales percentile screening).
+- Hard is source-assigned in the archived record.
+- Original PDF/ZIP and answer not separately reopened. No answer generated or revealed; no new learner solve credited.
