@@ -3,7 +3,7 @@
 - Primary topic: Data-Quality-and-Deduplication
 - Difficulty: Medium (Archived source-assigned label)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original PDF/ZIP answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, schema and illustrative sample inspected. Preserve every Payments row including unused methods, raw Allowed flag and normalized boolean, order counts and total value with zero for unused methods, exact four status labels and violations-first then PaymentID sorting. Blank and NULL flags count as not allowed; sample confirms Y/N normalization, while full accepted token set is not enumerated. Missing payment references and NULL amounts unspecified. Payments is a method lookup in this dataset, unlike advanced payments transaction records. Medium is source-assigned.
+- Original course materials and answer not separately reopened. No answer generated or revealed; no new learner solve credited.
