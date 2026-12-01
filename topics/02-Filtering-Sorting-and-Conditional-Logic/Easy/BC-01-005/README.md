@@ -4,6 +4,7 @@
 - Difficulty: Easy (reviewer estimate; archived record UNRATED)
 - Source review: Source inspected
 - Historical status (from master index; not newly verified): Historical coursework reported; individual evidence pending
+- Reconciled classification: Historical solved — evidence inspected (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
