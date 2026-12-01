@@ -1,9 +1,9 @@
-# PNP-A043 — Filter on a window function result — why WHERE fails and what to d
+# PNP-A043 — Filter on a window function result — why WHERE fails and what to do
 
 - Primary topic: CTEs
 - Difficulty: Medium (Archived practice estimate; source unrated)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source indexed; pending independent verification
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original MySQL answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt and illustrative sample inspected. Supplied failing SQL is part of the question, not a learner submission. Preserve explanation and rewrite requirement, salary RANK and rank <= 5 filter. Sample contains no salary ties; no corrected query supplied in this audit.
+- Full README heading restored from archived title; original source link preserved. Medium remains a practice estimate, not a source-assigned difficulty. Shared schema has no matching dataset supplied in the archive.
+- Original PDF and MySQL answer not separately reopened. No answer generated or revealed; no new learner solve credited.
