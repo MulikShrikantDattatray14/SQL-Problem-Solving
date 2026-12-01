@@ -1,9 +1,10 @@
-# PNP-P052 — Where shipping time goes dispatch vs transit by shipper
+# PNP-P052 — Where shipping time goes: dispatch vs transit by shipper
 
 - Primary topic: GROUP-BY-and-Aggregation
 - Difficulty: Medium (Archived source-assigned label)
 - Source review: Source inspected
 - Historical status (from master index; not newly verified): Source indexed; pending independent verification
+- Reconciled classification: Recorded unsolved (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
@@ -14,3 +15,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `aef86827cfe0cc05c73a38b9220b7643fcb00932`.
+- Archived NOT SOLVED YET badge; SQLite and SQL Server learner sections pending. Original answer retained in PDF/ZIP according to archive; not independently reopened or copied in this pass.
+- Practice target: Where shipping time goes: dispatch vs transit by shipper. No learner solution evaluated or supplied.
+- Source link, topic and difficulty checked against master index and canonical inventory. No independent execution or new learner solve credited.
