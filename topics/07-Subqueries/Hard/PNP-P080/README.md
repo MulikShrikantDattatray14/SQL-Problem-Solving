@@ -4,6 +4,7 @@
 - Difficulty: Hard (source-stated)
 - Source review: archived question inspected
 - Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original PDF/ZIP answer deferred.
+- Reconciled classification: Recorded unsolved (metadata; no new execution credited)
 
 ## Original question
 
