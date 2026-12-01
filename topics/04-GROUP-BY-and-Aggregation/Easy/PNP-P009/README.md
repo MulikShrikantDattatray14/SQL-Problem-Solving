@@ -4,6 +4,7 @@
 - Difficulty: Easy (Archived source-assigned label)
 - Source review: Source inspected
 - Historical status (from master index; not newly verified): Source indexed; pending independent verification
+- Reconciled classification: Recorded unsolved (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
@@ -14,3 +15,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `f05436e3324db07b77b278e3db0caeafe3d68dc8`.
+- Archived NOT SOLVED YET badge; SQLite and SQL Server learner sections pending. Original answer retained in the PDF/ZIP according to archive; not independently reopened or copied in this pass.
+- Practice target: Check how Active and Allowed are encoded. No learner solution evaluated or supplied.
+- Source link, topic and difficulty checked against master index and canonical inventory. No independent execution or new learner solve credited.
