@@ -4,6 +4,7 @@
 - Difficulty: Easy (Archive UNRATED; retained reviewer estimate)
 - Source review: Source inspected
 - Historical status (from master index; not newly verified): Archived SQLite SQL present; not independently tested
+- Reconciled classification: Historical solved — evidence inspected (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
@@ -14,3 +15,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `8c75c51584f8a9fd42b9bb4684e40b3cdc835159`.
+- Recorded solved badge 2026-10-18; SQLite and SQL Server learner SQL present. No official solution supplied.
+- Static review: Group actor/director pair; primary-key timestamp count and inclusive threshold three; order by actor.
+- Source link, topic and difficulty checked against master index and canonical inventory. No independent execution or new learner solve credited.
