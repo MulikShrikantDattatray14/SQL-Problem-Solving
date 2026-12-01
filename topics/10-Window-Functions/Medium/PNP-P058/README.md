@@ -3,7 +3,7 @@
 - Primary topic: Window-Functions
 - Difficulty: Medium (Archived source-assigned label)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original PDF/ZIP answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, schema and illustrative sample inspected. Preserve exactly one latest order per CustomerID in Orders, higher OrderID for same-day ties, customer name or Unknown customer for unmatched customer records, latest order amount and descending date then CustomerID sorting. Illustrative sample demonstrates higher-ID tie-break but no unmatched customer. Retain separately from A079 and A029 because dataset, projection, explicit tie-break and unknown-customer handling differ.
+- Medium is source-assigned in the archived record.
+- Original PDF/ZIP and answer not separately reopened. No answer generated or revealed; no new learner solve credited.
