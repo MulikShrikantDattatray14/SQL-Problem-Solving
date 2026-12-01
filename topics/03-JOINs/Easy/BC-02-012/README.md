@@ -4,6 +4,7 @@
 - Difficulty: Easy (reviewer estimate; archived record UNRATED)
 - Source review: Source inspected
 - Historical status (from master index; not newly verified): Historical coursework reported; individual evidence pending
+- Reconciled classification: Historical solved — evidence inspected (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
@@ -14,3 +15,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `6d3779e56636dfe19c5684389a964b049d965ae0`.
+- Recorded solved badge 2026-10-26; SQLite and SQL Server learner SQL present. No official solution supplied.
+- Static review: Half-open 2020 date range and NULL exclusion inside NOT IN preserve sellers without sales; ascending seller name.
+- Source link, primary topic and difficulty checked against master index and canonical inventory. No independent execution or new learner solve credited.
