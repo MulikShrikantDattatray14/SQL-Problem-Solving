@@ -3,7 +3,7 @@
 - Primary topic: Data-Quality-and-Deduplication
 - Difficulty: Easy (Archived practice estimate; source unrated)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original MySQL answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original MySQL answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, shared schema and illustrative sample inspected. Preserve duplicate detection on composite (order_id, paid_at), one row per duplicated combination with row_count as illustrated. Different payment IDs do not prevent a duplicate key; amount is not part of the specified key. NULL key semantics and final ordering unspecified. Retain separately from A086 (earliest payment selection) and A088 (deletion and MySQL troubleshooting).
+- Easy remains a practice estimate, not source-assigned difficulty. Shared advanced schema has no matching dataset supplied.
+- Original PDF and MySQL answer not separately reopened. No answer generated or revealed; no new learner solve credited.
