@@ -1,9 +1,10 @@
-# PNP-A022 — Turn order status into columns one row per customer, counts per st
+# PNP-A022 — Turn order status into columns: one row per customer, counts per status
 
 - Primary topic: GROUP-BY-and-Aggregation
 - Difficulty: Medium (Archived practice estimate; source unrated)
 - Source review: Source inspected
 - Historical status (from master index; not newly verified): Source indexed; pending independent verification
+- Reconciled classification: Recorded unsolved (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
@@ -14,3 +15,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `0ea4e11d0f88dbc1f493c8bf988dc75b0018a91f`.
+- Archived NOT SOLVED YET badge; SQLite and SQL Server learner sections pending. Original answer retained in MySQL PDF according to archive; not independently reopened or copied in this pass.
+- Practice target: Turn order status into columns: one row per customer, counts per status. No learner solution evaluated or supplied.
+- Source link, topic and difficulty checked against master index and canonical inventory. No independent execution or new learner solve credited.
