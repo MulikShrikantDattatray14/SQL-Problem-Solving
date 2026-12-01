@@ -4,6 +4,7 @@
 - Difficulty: Medium (Archive UNRATED; retained reviewer estimate)
 - Source review: Source inspected
 - Historical status: Historical solved badge confirmed; recorded 2026-10-26; both dialect submissions and archived classroom reference present; correctness not independently executed.
+- Reconciled classification: Historical solved — evidence inspected (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
