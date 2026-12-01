@@ -3,7 +3,7 @@
 - Primary topic: String-Functions-and-Pattern-Matching
 - Difficulty: Easy (Archived source-assigned label)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Verified reattempt
+- Historical status: Verified reattempt (existing master-index status); archived solved badge and both dialect submissions inspected.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Recorded solved date: 2026-10-27.
+- Repeated CASE and CTE alternatives preserve issue priority (Missing, Contains a space, Not in name@domain.tld form), original Email value and CustomerID ordering. Archived answer-key query uses equivalent OR filters and CASE labels. The LIKE pattern checks only the requested simplified shape, not actual deliverability or full email validity; multiple @ characters can pass, and TRIM/space matching does not cover all whitespace. SQL Server TRIM requires 2017 or later; trailing-space LIKE behavior depends on dialect/type. Original PDF and answer-key file not separately reopened.
+- Static review only; no new learner solve or independent execution credited.
