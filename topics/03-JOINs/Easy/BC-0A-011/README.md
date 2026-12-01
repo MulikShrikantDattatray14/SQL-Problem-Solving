@@ -4,6 +4,7 @@
 - Difficulty: Easy (archived difficulty badge; provider provenance unverified)
 - Source review: Source inspected
 - Historical status (from master index; not newly verified): Historical solved badge 2026-10-13; archived SQLite/SQL Server learner SQL and labeled reference SQL present; no new execution
+- Reconciled classification: Historical solved — evidence inspected (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
@@ -14,3 +15,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `91deb496495d7067269f76fbe58642bc0364582f`.
+- Recorded solved badge 2026-10-13; SQLite and SQL Server learner SQL and labeled reference SQL present. Provider provenance unverified.
+- Static review: Inner join preserves one row per customer under stated matching-representative guarantee; dialect-specific concatenation and customer-name sorting match.
+- Source link, primary topic and difficulty checked against master index and canonical inventory. No independent execution or new learner solve credited.
