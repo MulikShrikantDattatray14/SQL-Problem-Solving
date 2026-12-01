@@ -20,7 +20,7 @@ Difficulty provenance: BC-07-002 carries an archived MEDIUM badge; original prov
 
 | ID | Question | Review | Historical status |
 |---|---|---|---|
-| BC-01-004 | [4.Sql Rearrange Products Table](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/1.%20Intro%20to%20SQL%20and%20Advanced%20Select/4.Sql%20Rearrange%20Products%20Table.md>) | Source inspected | Historical coursework reported; individual evidence pending |
+| BC-01-004 | [4.Sql Rearrange Products Table](<https://github.com/MulikShrikantDattatray14/Data-Engineering-Mastry-Journey/blob/main/99.%20Reference%20Materials/Original%20Mastery%20Snapshot/1.%20SQL%20Mastery/1.%20SQL%20Mastry/1.Bosscoder%20Academy%20-%20foundational%20notes%20and%20Assignments/1.%20Intro%20to%20SQL%20and%20Advanced%20Select/4.Sql%20Rearrange%20Products%20Table.md>) | Source inspected | Archived submissions inspected; execution pending |
 
 ## Medium
 
