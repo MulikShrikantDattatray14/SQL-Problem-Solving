@@ -5,9 +5,9 @@ All 326 canonical source-register and topic-index records reconciled at inventor
 ## Evidence classification (conservative interim)
 
 - Verified reattempt: 6
-- Historical solved — evidence inspected: 126
+- Historical solved — evidence inspected: 132
 - Recorded unsolved: 188
-- Historical solution reported — recheck pending: 6
+- Historical solution reported — recheck pending: 0
 
 The reported-only classification is deliberately not upgraded automatically. Evidence pending includes PNP records whose source-register status is stale; these require per-record reconciliation with the actual archived document or existing individual audit. Some early canonical READMEs still lack historical audit sections (e.g. BC-0A-004 and PNP-P002). This pass does not establish full direct source or README coverage. Continue with per-record reconciliation before final totals and index changes.
 
@@ -332,12 +332,12 @@ The reported-only classification is deliberately not upgraded automatically. Evi
 | BC-0A-017 | Historical solved — evidence inspected | Historical solved badge 2026-10-13; archived learner and labeled reference SQL present; no new execution |
 | BC-0A-018 | Historical solved — evidence inspected | Historical solved badge 2026-10-13; archived learner and labeled reference SQL present; no new execution |
 | BC-0A-019 | Historical solved — evidence inspected | Historical solved badge 2026-10-13; archived learner and labeled reference SQL present; no new execution |
-| BC-0A-020 | Historical solution reported — recheck pending | Historical solved badge 2026-10-13; archived learner and labeled reference SQL present; no new execution |
-| BC-0A-021 | Historical solution reported — recheck pending | Historical solved badge 2026-10-13; archived SQLite/SQL Server learner SQL and labeled reference SQL present; no new execution |
-| BC-0A-022 | Historical solution reported — recheck pending | Historical solved badge 2026-10-15; archived learner SQL and labeled reference SQL present; no new execution |
-| BC-0A-023 | Historical solution reported — recheck pending | Historical solved badge 2026-10-15; archived learner SQL and labeled reference SQL present; no new execution |
-| BC-0A-024 | Historical solution reported — recheck pending | Historical solved badge 2026-10-15; archived learner SQL and labeled reference SQL present; no new execution |
-| BC-0A-025 | Historical solution reported — recheck pending | Historical solved badge 2026-10-15; archived learner SQL and labeled reference SQL present; no new execution |
+| BC-0A-020 | Historical solved — evidence inspected | Historical solved badge 2026-10-13; archived learner and labeled reference SQL present; no new execution |
+| BC-0A-021 | Historical solved — evidence inspected | Historical solved badge 2026-10-13; archived SQLite/SQL Server learner SQL and labeled reference SQL present; no new execution |
+| BC-0A-022 | Historical solved — evidence inspected | Historical solved badge 2026-10-15; archived learner SQL and labeled reference SQL present; no new execution |
+| BC-0A-023 | Historical solved — evidence inspected | Historical solved badge 2026-10-15; archived learner SQL and labeled reference SQL present; no new execution |
+| BC-0A-024 | Historical solved — evidence inspected | Historical solved badge 2026-10-15; archived learner SQL and labeled reference SQL present; no new execution |
+| BC-0A-025 | Historical solved — evidence inspected | Historical solved badge 2026-10-15; archived learner SQL and labeled reference SQL present; no new execution |
 | BC-0A-026 | Recorded unsolved | Source not-solved badge; learner and reference SQL pending |
 
 ## Direct evidence follow-up — batch 1 (2026-12-01)
@@ -647,3 +647,16 @@ No learner SQL executed. Missing audit sections are flagged, not silently treate
 | BC-0A-019 | Solved | Present / Present | Yes | Historical solved — evidence inspected |
 
 All seven archived documents contain labeled reference SQL. No learner SQL executed. Missing audit sections are flagged, not silently treated as complete.
+
+## Direct evidence follow-up — batch 23 (2026-12-01)
+
+| ID | Archived badge | Learner SQL blocks by dialect | Individual audit exists | Classification |
+|---|---|---|---|---|
+| BC-0A-020 | Solved | Present / Present | Yes | Historical solved — evidence inspected |
+| BC-0A-021 | Solved | Present / Present | No | Historical solved — evidence inspected |
+| BC-0A-022 | Solved | Present / Present | No | Historical solved — evidence inspected |
+| BC-0A-023 | Solved | Present / Present | No | Historical solved — evidence inspected |
+| BC-0A-024 | Solved | Present / Present | No | Historical solved — evidence inspected |
+| BC-0A-025 | Solved | Present / Present | No | Historical solved — evidence inspected |
+
+All six archived documents contain labeled reference SQL. No learner SQL executed. Missing audit sections are flagged, not silently treated as complete. The pending historical classification queue is now empty (132 historical inspected, 6 verified reattempts, 188 recorded unsolved; 326 total). This does not establish universal direct source or individual README audit coverage, independent SQL correctness, or synchronization of the other indexes. Final repository audit remains pending.
