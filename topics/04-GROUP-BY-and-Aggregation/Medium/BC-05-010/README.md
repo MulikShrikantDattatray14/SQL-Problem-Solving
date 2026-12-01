@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Recorded solved date: 2026-10-19.
+- Both archived dialect submissions present; no official solution supplied. Static review: OR join counts each call endpoint, preserving duplicate call records; global doubled numerator and denominator are equivalent to AVG for nonempty non-NULL durations. Country-code extraction preserves leading zeros. Grouping by country name assumes names uniquely identify countries.
+- No new learner solve or independent execution credited.
