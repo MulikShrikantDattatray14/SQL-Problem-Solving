@@ -3,7 +3,7 @@
 - Primary topic: Subqueries
 - Difficulty: Medium (source-stated)
 - Source review: archived question inspected
-- Historical status: Source indexed; pending independent verification
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original PDF/ZIP answer deferred.
 
 ## Original question
 
@@ -16,3 +16,9 @@ Deferred to original course PDF/ZIP; not independently inspected. No official so
 ## My solution and attempts
 
 Pending learner submission and verification. No new solve credited.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, schema and illustrative sample inspected. Preserve lifetime gross spend, average across ordering customers rather than all registered customers, Unknown customer fallback for unmatched ID, strictly above-average filter and percentage output. Illustrative sample does not exercise unmatched IDs.
+- Medium source-assigned difficulty retained. Original PDF and ZIP answer not separately reopened. No answer generated or revealed; no new learner solve credited.
