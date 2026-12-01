@@ -3,7 +3,7 @@
 - Primary topic: Window-Functions
 - Difficulty: Medium (Archived practice estimate; source unrated)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original MySQL answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original MySQL answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, shared schema and illustrative sample inspected. Preserve top three products by revenue within each category, including categories with fewer than three products as illustrated. Revenue sample uses unit_price with qty = 1; boundary ties, zero-sale products and order-status filtering are unspecified. Retain separately from A056, which ranks categories, and A032, which asks for the best-selling product per category.
+- Medium remains a practice estimate, not source-assigned difficulty. Shared advanced schema has no matching dataset supplied.
+- Original PDF and MySQL answer not separately reopened. No answer generated or revealed; no new learner solve credited.
