@@ -5,9 +5,9 @@ All 326 canonical source-register and topic-index records reconciled at inventor
 ## Evidence classification (conservative interim)
 
 - Verified reattempt: 6
-- Historical solved — evidence inspected: 48
+- Historical solved — evidence inspected: 55
 - Recorded unsolved: 140
-- Historical solution reported — recheck pending: 84
+- Historical solution reported — recheck pending: 77
 - Evidence pending: 48
 
 The reported-only classification is deliberately not upgraded automatically. Evidence pending includes PNP records whose source-register status is stale; these require per-record reconciliation with the actual archived document or existing individual audit. Some early canonical READMEs still lack historical audit sections (e.g. BC-0A-004 and PNP-P002). This pass does not establish full direct source or README coverage. Continue with per-record reconciliation before final totals and index changes.
@@ -85,14 +85,14 @@ The reported-only classification is deliberately not upgraded automatically. Evi
 | PNP-P050 | Recorded unsolved | Source indexed; pending independent verification |
 | BC-03-001 | Historical solved — evidence inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 | BC-03-002 | Historical solved — evidence inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
-| BC-03-003 | Historical solution reported — recheck pending | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-03-003 | Historical solved — evidence inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 | BC-03-004 | Historical solved — evidence inspected | Historical solved badge; learner evidence pending |
-| BC-03-005 | Historical solution reported — recheck pending | Historical solved badge; archived learner SQL reported; correctness not independently tested |
-| BC-03-006 | Historical solution reported — recheck pending | Historical solved badge; archived learner SQL reported; correctness not independently tested |
-| BC-03-007 | Historical solution reported — recheck pending | Historical solved badge; archived learner SQL reported; correctness not independently tested |
-| BC-03-008 | Historical solution reported — recheck pending | Historical solved badge; archived learner SQL reported; correctness not independently tested |
-| BC-03-009 | Historical solution reported — recheck pending | Archived SQLite SQL present; not independently tested |
-| BC-03-010 | Historical solution reported — recheck pending | Archived SQLite SQL present; not independently tested |
+| BC-03-005 | Historical solved — evidence inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-03-006 | Historical solved — evidence inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-03-007 | Historical solved — evidence inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-03-008 | Historical solved — evidence inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-03-009 | Historical solved — evidence inspected | Archived SQLite SQL present; not independently tested |
+| BC-03-010 | Historical solved — evidence inspected | Archived SQLite SQL present; not independently tested |
 | BC-03-011 | Historical solution reported — recheck pending | Archived SQLite SQL present; not independently tested |
 | PNP-A019 | Evidence pending | Source indexed; pending independent verification |
 | PNP-A020 | Evidence pending | Source indexed; pending independent verification |
@@ -394,5 +394,19 @@ No learner SQL executed. Missing audit sections are flagged, not silently treate
 | PNP-P050 | Unsolved | Absent / Absent | No | Recorded unsolved |
 | BC-03-001 | Solved | Present / Present | No | Historical solved — evidence inspected |
 | BC-03-002 | Solved | Present / Present | No | Historical solved — evidence inspected |
+
+No learner SQL executed. Missing audit sections are flagged, not silently treated as complete.
+
+## Direct evidence follow-up — batch 5 (2026-12-01)
+
+| ID | Archived badge | Learner SQL blocks by dialect | Individual audit exists | Classification |
+|---|---|---|---|---|
+| BC-03-003 | Solved | Present / Present | No | Historical solved — evidence inspected |
+| BC-03-005 | Solved | Present / Present | No | Historical solved — evidence inspected |
+| BC-03-006 | Solved | Present / Present | No | Historical solved — evidence inspected |
+| BC-03-007 | Solved | Present / Present | No | Historical solved — evidence inspected |
+| BC-03-008 | Solved | Present / Present | No | Historical solved — evidence inspected |
+| BC-03-009 | Solved | Present / Present | No | Historical solved — evidence inspected |
+| BC-03-010 | Solved | Present / Present | No | Historical solved — evidence inspected |
 
 No learner SQL executed. Missing audit sections are flagged, not silently treated as complete.
