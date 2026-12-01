@@ -4,6 +4,7 @@
 - Difficulty: Medium (Archived practice estimate; source unrated)
 - Source review: Source inspected
 - Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; no official answer key supplied according to archived record.
+- Reconciled classification: Recorded unsolved (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
