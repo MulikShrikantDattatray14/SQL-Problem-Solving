@@ -4,6 +4,7 @@
 - Difficulty: Easy (Archived source-assigned label)
 - Source review: Source inspected
 - Historical status: Previously solved baseline (existing master-index status); archived solved badge and both dialect submissions inspected.
+- Reconciled classification: Historical solved — evidence inspected (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
