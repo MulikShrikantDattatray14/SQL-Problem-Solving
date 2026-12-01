@@ -3,7 +3,7 @@
 - Primary topic: Window-Functions
 - Difficulty: Medium (Archived practice estimate; source unrated)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original MySQL answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original MySQL answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,8 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived prompt, schema and sample inspected. Preserve days between consecutive orders per customer, one row per order and NULL for first order as illustrated. Same-date ordering and NULL dates unspecified. Retain separately from P045 because this exercise reports individual gaps, not average and maximum gaps for customers with at least three orders. Medium remains a practice estimate; shared advanced schema has no matching dataset supplied.
+- No recorded solved date or learner submission in either dialect. Original PDF and MySQL answer not separately reopened. No new learner solve credited.
