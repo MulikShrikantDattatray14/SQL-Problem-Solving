@@ -3,7 +3,7 @@
 - Primary topic: Advanced-Business-Analytics
 - Difficulty: Hard (Archived source-assigned label)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original PDF/ZIP answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, schema and illustrative sample inspected. Preserve payment-type grouping including Unknown for NULL or unmatched PaymentID, counts of orders with non-NULL Total_Order_Amount, mean, 50th percentile median and mean-to-median ratio, two-decimal outputs and descending ratio. Sample illustrates Card mean 40 median 10 ratio 4 versus UPI mean/median 20 ratio 1. Even-sized median convention, zero median, methods without known totals, NULL PaymentType and tie ordering not separately specified. Retain separately from A072 median salary and P028 payment mix shares.
+- Hard is source-assigned in the archived record.
+- Original PDF/ZIP and answer not separately reopened. No answer generated or revealed; no new learner solve credited.
