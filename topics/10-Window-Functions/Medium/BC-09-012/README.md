@@ -3,7 +3,7 @@
 - Primary topic: Window-Functions
 - Difficulty: Medium (Archive UNRATED; retained reviewer estimate)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Historical solved badge; archived learner SQL reported; correctness not independently tested
+- Historical status: Archived solved badge and both dialect submissions inspected; correctness not independently executed.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Recorded solved date: 2026-10-26.
+- Both dialects join project assignments to employees, use RANK partitioned by project ID and descending experience, retain all rank-1 ties and sort by project ID then employee ID. Composite assignment key and employee primary key preserved. NULL experience treatment is unspecified. Assignment question 7 is archived as question 12.
+- Official solution pending user-provided material. Archive UNRATED; Medium reviewer estimate retained. Static review only; no new learner solve or independent execution credited.
