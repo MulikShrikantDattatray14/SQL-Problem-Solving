@@ -3,7 +3,7 @@
 - Primary topic: String-Functions-and-Pattern-Matching
 - Difficulty: Easy (Archive UNRATED; retained reviewer estimate)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Historical coursework reported; individual evidence pending
+- Historical status: Archived solved badge and both dialect submissions inspected; correctness not independently executed.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Recorded solved date: 2026-10-22.
+- Both dialect submissions use uppercase first character and lowercase remainder, ordered by user_id. Archived class reference uses CONCAT and SUBSTR; equivalent for stated ordinary letter names, not independently authenticated. SQLite default case conversion is ASCII only.
+- Static review only; no new learner solve credited.
