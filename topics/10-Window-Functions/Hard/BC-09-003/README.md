@@ -3,7 +3,7 @@
 - Primary topic: Window-Functions
 - Difficulty: Hard (Archive UNRATED; retained reviewer estimate)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Historical solved badge; archived learner SQL reported; correctness not independently tested
+- Historical status: Archived solved badge and both dialect submissions inspected; correctness not independently executed.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Recorded solved date: 2026-10-23.
+- Both dialects use DENSE_RANK partitioned by department ID to retain all employees at the three highest distinct salaries. Required department, salary and employee ordering preserved; sample covers tied salaries and fewer than three distinct values. Retain separately from PNP-A078, which explicitly forbids window functions.
+- Official solution pending in archive. Archive UNRATED; Hard reviewer estimate retained. Static review only; no new learner solve or independent execution credited.
