@@ -4,6 +4,7 @@
 - Difficulty: Easy (reviewer estimate; archived record UNRATED)
 - Source review: Source inspected
 - Historical status (from master index; not newly verified): Historical solved badge; archived learner SQL reported; correctness not independently tested
+- Reconciled classification: Historical solved — evidence inspected (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
@@ -14,3 +15,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `2a665c1e0b273fff6537e0794437778ae08ecb38`.
+- Recorded solved badge 2026-10-20; SQLite and SQL Server learner SQL present. No official solution supplied.
+- Static review: LEFT JOIN followed by transaction_id IS NULL counts unmatched visits per customer, not customers with no transactions across their entire history. Assumes matched transaction IDs are non-NULL; any output order allowed.
+- Archive UNRATED; reviewer difficulty estimate retained. Source link, topic and difficulty checked against master index and inventory. No independent execution or new learner solve credited.
