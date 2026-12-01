@@ -4,6 +4,7 @@
 - Difficulty: Medium (reviewer estimate; archived record UNRATED)
 - Source review: Source inspected
 - Historical status (from master index; not newly verified): Historical coursework reported; individual evidence pending
+- Reconciled classification: Recorded unsolved (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
@@ -14,3 +15,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `6838deac30e856fb547987b4bfff8ad830b550fe`.
+- Archived NOT SOLVED YET badge; both learner sections pending. Lecture solution mentioned but SQL not supplied in this record.
+- Static review: Practice target: exclude salespersons with any RED-company order, including those with no orders; preserve unsolved status.
+- Source link, primary topic and difficulty checked against master index and canonical inventory. No independent execution or new learner solve credited.
