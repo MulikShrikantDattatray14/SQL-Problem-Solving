@@ -1,9 +1,9 @@
-# BC-10-001 — 1.Sql All People Report To The Given Manager
+# BC-10-001 — SQL All People Report To The Given Manager
 
 - Primary topic: Recursive-CTEs
 - Difficulty: Medium (Archive UNRATED; retained reviewer estimate)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Historical solved badge 2026-10-26; archived learner SQL and classroom reference present
+- Historical status: Historical solved badge confirmed; recorded 2026-10-26; both dialect submissions and archived classroom reference present; correctness not independently executed.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,8 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived prompt, schema and sample inspected. Both dialects preserve nonrecursive three-level and recursive depth-limited approaches. Static review confirms head ID 1 excluded at anchor, maximum three links, disconnected self-referencing branch excluded, ascending assignment order. Archived classroom reference agrees with recursive approach; original classroom material not independently authenticated. Retain separately from A047 (manager 5, arbitrary depth and level output). Archive UNRATED; Medium retained reviewer estimate. Heading normalized; no question image supplied.
+- Static review only; no independent SQL execution. No new learner solve credited.
