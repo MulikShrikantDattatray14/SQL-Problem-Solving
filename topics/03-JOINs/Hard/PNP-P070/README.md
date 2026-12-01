@@ -4,6 +4,7 @@
 - Difficulty: Hard (source-stated in commerce volume)
 - Source review: inspected archived question record in preceding batch
 - Historical status: Source indexed; pending independent verification
+- Reconciled classification: Recorded unsolved (metadata; no new execution credited)
 
 ## Original question and official solution
 
@@ -14,3 +15,10 @@ Original paid-course material is referenced, not republished. Official answer de
 ## My solution and attempts
 
 Historical evidence remains in the linked record. New learner submissions, corrections and test evidence will be stored here separately after practice. No new solve credited.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `17ae031a4000d0974a5c1043c684732cc8ae136a`.
+- Archived NOT SOLVED YET badge; SQLite and SQL Server learner sections pending. Original answer retained in the PDF/ZIP according to the archive; not reopened or copied in this pass.
+- Practice target: Sub-categories most often bought together. No learner solution evaluated or supplied.
+- Source link, primary topic and difficulty checked against master index and canonical inventory. No independent execution or new learner solve credited.
