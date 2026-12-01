@@ -5,10 +5,10 @@ All 326 canonical source-register and topic-index records reconciled at inventor
 ## Evidence classification (conservative interim)
 
 - Verified reattempt: 6
-- Historical solved — evidence inspected: 70
-- Recorded unsolved: 167
-- Historical solution reported — recheck pending: 62
-- Evidence pending: 21
+- Historical solved — evidence inspected: 74
+- Recorded unsolved: 170
+- Evidence pending: 18
+- Historical solution reported — recheck pending: 58
 
 The reported-only classification is deliberately not upgraded automatically. Evidence pending includes PNP records whose source-register status is stale; these require per-record reconciliation with the actual archived document or existing individual audit. Some early canonical READMEs still lack historical audit sections (e.g. BC-0A-004 and PNP-P002). This pass does not establish full direct source or README coverage. Continue with per-record reconciliation before final totals and index changes.
 
@@ -135,13 +135,13 @@ The reported-only classification is deliberately not upgraded automatically. Evi
 | BC-05-002 | Historical solved — evidence inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 | BC-05-003 | Historical solved — evidence inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 | BC-05-006 | Historical solved — evidence inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
-| BC-05-007 | Historical solution reported — recheck pending | Historical solved badge; archived learner SQL reported; correctness not independently tested |
-| BC-05-008 | Historical solution reported — recheck pending | Historical solved badge; archived learner SQL reported; correctness not independently tested |
-| BC-05-009 | Historical solution reported — recheck pending | Historical solved badge; archived learner SQL reported; correctness not independently tested |
-| BC-05-010 | Historical solution reported — recheck pending | Historical solved badge; archived learner SQL reported; correctness not independently tested |
-| PNP-A002 | Evidence pending | Source indexed; pending independent verification |
-| PNP-A007 | Evidence pending | Source indexed; pending independent verification |
-| PNP-A028 | Evidence pending | Source indexed; pending independent verification |
+| BC-05-007 | Historical solved — evidence inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-05-008 | Historical solved — evidence inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-05-009 | Historical solved — evidence inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| BC-05-010 | Historical solved — evidence inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
+| PNP-A002 | Recorded unsolved | Source indexed; pending independent verification |
+| PNP-A007 | Recorded unsolved | Source indexed; pending independent verification |
+| PNP-A028 | Recorded unsolved | Source indexed; pending independent verification |
 | PNP-A029 | Evidence pending | Source indexed; pending independent verification |
 | PNP-A030 | Evidence pending | Source indexed; pending independent verification |
 | PNP-A031 | Evidence pending | Source indexed; pending independent verification |
@@ -492,5 +492,19 @@ No learner SQL executed. Missing audit sections are flagged, not silently treate
 | BC-05-002 | Solved | Present / Present | No | Historical solved — evidence inspected |
 | BC-05-003 | Solved | Present / Present | No | Historical solved — evidence inspected |
 | BC-05-006 | Solved | Present / Present | No | Historical solved — evidence inspected |
+
+No learner SQL executed. Missing audit sections are flagged, not silently treated as complete.
+
+## Direct evidence follow-up — batch 12 (2026-12-01)
+
+| ID | Archived badge | Learner SQL blocks by dialect | Individual audit exists | Classification |
+|---|---|---|---|---|
+| BC-05-007 | Solved | Present / Present | Yes | Historical solved — evidence inspected |
+| BC-05-008 | Solved | Present / Present | No | Historical solved — evidence inspected |
+| BC-05-009 | Solved | Present / Present | No | Historical solved — evidence inspected |
+| BC-05-010 | Solved | Present / Present | Yes | Historical solved — evidence inspected |
+| PNP-A002 | Unsolved | Absent / Absent | Yes | Recorded unsolved |
+| PNP-A007 | Unsolved | Absent / Absent | Yes | Recorded unsolved |
+| PNP-A028 | Unsolved | Absent / Absent | Yes | Recorded unsolved |
 
 No learner SQL executed. Missing audit sections are flagged, not silently treated as complete.
