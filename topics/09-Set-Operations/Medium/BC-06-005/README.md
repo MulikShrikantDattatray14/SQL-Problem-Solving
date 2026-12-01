@@ -3,7 +3,7 @@
 - Primary topic: Set-Operations
 - Difficulty: Medium (reviewer estimate)
 - Source review: archived question inspected
-- Historical status: Historical solved badge; archived SQLite SQL present; not independently tested
+- Historical status: Archived solved badge and both dialect submissions inspected; correctness not independently executed.
 
 ## Original question
 
@@ -15,4 +15,10 @@ Not supplied in the inspected practice-set record. No official answer invented.
 
 ## My solution and attempts
 
-Archived SQLite SQL is preserved through the source link; independent correctness and authorship verification pending. No new learner solve credited.
+Archived SQLite and SQL Server SQL are preserved through the source link; independent correctness and authorship verification pending. No new learner solve credited.
+
+## Historical evidence audit — 2026-12-01
+
+- Recorded solved date: 2026-10-20.
+- Both FULL OUTER JOIN and UNION ALL approaches preserved in SQLite and SQL Server. Unique maximum is guaranteed by prompt. Both count accepted request incidences; reciprocal rows or self-requests would require clarification if allowed. Archive reports practice platform rejected FULL OUTER JOIN; UNION ALL alternative retained. Archived local walkthrough execution is reported, not independently repeated. No official solution supplied. Archive UNRATED; Medium reviewer estimate retained.
+- Static review only; no new learner solution generated or solve credited; no independent execution.
