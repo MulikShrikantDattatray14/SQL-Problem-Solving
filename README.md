@@ -17,3 +17,7 @@ Review exact source, classify by primary topic and Easy/Medium/Hard, retain orig
 - [Current progress and remaining source verification](PROGRESS.md)
 
 All 332 exercise classifications and difficulty records reconciled against archived sources; all 16 topic indexes checked. Working canonical count 326 after six confirmed aliases. Folder arrangement: 326/326 expected folders after batch 15 (all 16 topics arranged; zero missing); see [canonical folder inventory](FOLDER-INVENTORY.md) and PROGRESS.md. Original materials and solution execution are not independently verified. The public repository links to existing source material rather than republishing unlicensed course content.
+
+## Final audit
+
+[Final audit report](FINAL-AUDIT-REPORT.md) — repository arrangement and metadata reconciliation passed (326 canonical questions, 16 topics). See report for verification boundaries.

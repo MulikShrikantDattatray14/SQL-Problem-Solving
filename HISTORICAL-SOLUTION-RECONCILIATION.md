@@ -660,3 +660,7 @@ All seven archived documents contain labeled reference SQL. No learner SQL execu
 | BC-0A-025 | Solved | Present / Present | No | Historical solved — evidence inspected |
 
 All six archived documents contain labeled reference SQL. No learner SQL executed. Missing audit sections are flagged, not silently treated as complete. The pending historical classification queue is now empty (132 historical inspected, 6 verified reattempts, 188 recorded unsolved; 326 total). This does not establish universal direct source or individual README audit coverage, independent SQL correctness, or synchronization of the other indexes. Final repository audit remains pending.
+
+## Final repository-wide reconciliation — 2026-12-01
+
+Repository arrangement and metadata verification passed: 333/333 archived source paths, 332 exercise entries, six aliases, 326/326 canonical README audit headings and classification fields, 16/16 topic indexes. Historical totals remain 6 verified reattempts, 132 historical solved — evidence inspected, 188 recorded unsolved. Earlier pending notes above describe earlier stages, not the current arrangement state. See [final audit report](FINAL-AUDIT-REPORT.md) for scope and limitations. Original external course completeness and independent SQL correctness are not certified.

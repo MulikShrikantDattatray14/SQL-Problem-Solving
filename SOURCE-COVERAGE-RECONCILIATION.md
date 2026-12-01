@@ -32,3 +32,7 @@ All 333 registered IDs and source paths are unique; all exist in the archived tr
 ## Limitations and next stages
 
 The archive scope contains 33 other Markdown files not registered as exercises: foundation notes, guides, README files and instructor documentation; these are not numbered exercise records. Their contents were not independently classified in this pass. Original binary PDFs/ZIPs and any classroom materials outside this archive have not been independently enumerated; this is archive-level coverage, not proof of completeness against every original course delivery. Alias validity was checked structurally, not a new semantic comparison of every question pair. Historical solution correctness, individual audit completeness, difficulty provenance and index status/title synchronization remain separate checks. No new learner solves credited and no source or question files altered.
+
+## Final repository-wide reconciliation — 2026-12-01
+
+Repository arrangement and metadata verification passed: 333/333 archived source paths, 332 exercise entries, six aliases, 326/326 canonical README audit headings and classification fields, 16/16 topic indexes. Historical totals remain 6 verified reattempts, 132 historical solved — evidence inspected, 188 recorded unsolved. Earlier pending notes above describe earlier stages, not the current arrangement state. See [final audit report](FINAL-AUDIT-REPORT.md) for scope and limitations. Original external course completeness and independent SQL correctness are not certified.

@@ -85,3 +85,7 @@ Canonical classification (2026-12-01): 326 questions; 6 verified reattempts, 132
 - Master index: 332 unique exercise IDs, six alias mappings, 326 canonical question IDs. Added canonical folder navigation and reconciled status annotations without overwriting historical evidence.
 - Historical classification counts match the reconciliation register. No new learner solves credited, no SQL executed, no new difficulty or duplicate decisions.
 - Pending: synchronize all 16 topic indexes, independently verify every canonical README and original source coverage, fill missing individual audit sections, and publish the final audit report. Original provider answer keys and SQL correctness remain subject to verification.
+
+## Final repository-wide reconciliation — 2026-12-01
+
+Repository arrangement and metadata verification passed: 333/333 archived source paths, 332 exercise entries, six aliases, 326/326 canonical README audit headings and classification fields, 16/16 topic indexes. Historical totals remain 6 verified reattempts, 132 historical solved — evidence inspected, 188 recorded unsolved. Earlier pending notes above describe earlier stages, not the current arrangement state. See [final audit report](FINAL-AUDIT-REPORT.md) for scope and limitations. Original external course completeness and independent SQL correctness are not certified.
