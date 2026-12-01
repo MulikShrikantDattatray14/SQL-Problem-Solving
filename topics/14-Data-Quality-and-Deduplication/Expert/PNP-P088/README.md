@@ -3,7 +3,7 @@
 - Primary topic: Data-Quality-and-Deduplication
 - Difficulty: Expert (Archived source-assigned label)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original PDF/ZIP answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, schema and illustrative sample inspected. Preserve all nine scorecard rules including zero violations, severity (rules 1–5 error, 6–9 warning), Orders denominator for rules 1–8 and Customers for rule 9, two-decimal violation rates and up to five lowest example IDs, NULL if none. Preserve strict greater-than seven-day delivery rule and inclusive 14+ day unshipped rule anchored to latest dataset order date, with both ship and delivery dates absent. Preserve separate row-level exception list referenced as Step 10; archive does not supply that step's detailed contract. Zero-record denominator and unmatched customer handling unspecified. Retain separately from P020 duration report and P087 referential audit.
+- Expert is source-assigned in the archived record.
+- Original PDF/ZIP and answer not separately reopened. No answer generated or revealed; no new learner solve credited.
