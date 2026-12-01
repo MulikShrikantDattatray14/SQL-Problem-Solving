@@ -4,6 +4,7 @@
 - Difficulty: Easy (estimated in advanced-volume archive)
 - Source review: inspected archived question record in preceding batch
 - Historical status: Previously solved baseline
+- Reconciled classification: Historical solved — evidence inspected (metadata; no new execution credited)
 
 ## Original question and official solution
 
@@ -14,3 +15,10 @@ Original paid-course material is referenced, not republished. Source-attributed 
 ## My solution and attempts
 
 Historical evidence remains in the linked record. New learner submissions, corrections and test evidence will be stored here separately after practice. No new solve credited.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `638cb50c24be32c94818a26285a45664ccd756df`.
+- Recorded solved badge 2026-10-28; SQLite and SQL Server learner SQL and source-labeled reference SQL present. Original provider material not independently authenticated in this pass.
+- Static review: NULL-filtered NOT IN identifies employees with no direct reports; reference NOT EXISTS is equivalent for non-null employee IDs.
+- Source link, primary topic and difficulty checked against master index and canonical inventory. No independent execution or new learner solve credited.
