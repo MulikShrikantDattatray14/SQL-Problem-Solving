@@ -5,10 +5,10 @@ All 326 canonical source-register and topic-index records reconciled at inventor
 ## Evidence classification (conservative interim)
 
 - Verified reattempt: 6
-- Historical solved — evidence inspected: 55
-- Recorded unsolved: 140
-- Historical solution reported — recheck pending: 77
-- Evidence pending: 48
+- Historical solved — evidence inspected: 56
+- Recorded unsolved: 146
+- Evidence pending: 42
+- Historical solution reported — recheck pending: 76
 
 The reported-only classification is deliberately not upgraded automatically. Evidence pending includes PNP records whose source-register status is stale; these require per-record reconciliation with the actual archived document or existing individual audit. Some early canonical READMEs still lack historical audit sections (e.g. BC-0A-004 and PNP-P002). This pass does not establish full direct source or README coverage. Continue with per-record reconciliation before final totals and index changes.
 
@@ -93,13 +93,13 @@ The reported-only classification is deliberately not upgraded automatically. Evi
 | BC-03-008 | Historical solved — evidence inspected | Historical solved badge; archived learner SQL reported; correctness not independently tested |
 | BC-03-009 | Historical solved — evidence inspected | Archived SQLite SQL present; not independently tested |
 | BC-03-010 | Historical solved — evidence inspected | Archived SQLite SQL present; not independently tested |
-| BC-03-011 | Historical solution reported — recheck pending | Archived SQLite SQL present; not independently tested |
-| PNP-A019 | Evidence pending | Source indexed; pending independent verification |
-| PNP-A020 | Evidence pending | Source indexed; pending independent verification |
-| PNP-A022 | Evidence pending | Source indexed; pending independent verification |
-| PNP-A023 | Evidence pending | Source indexed; pending independent verification |
-| PNP-A024 | Evidence pending | Source indexed; pending independent verification |
-| PNP-A026 | Evidence pending | Source indexed; pending independent verification |
+| BC-03-011 | Historical solved — evidence inspected | Archived SQLite SQL present; not independently tested |
+| PNP-A019 | Recorded unsolved | Source indexed; pending independent verification |
+| PNP-A020 | Recorded unsolved | Source indexed; pending independent verification |
+| PNP-A022 | Recorded unsolved | Source indexed; pending independent verification |
+| PNP-A023 | Recorded unsolved | Source indexed; pending independent verification |
+| PNP-A024 | Recorded unsolved | Source indexed; pending independent verification |
+| PNP-A026 | Recorded unsolved | Source indexed; pending independent verification |
 | PNP-A027 | Evidence pending | Source indexed; pending independent verification |
 | PNP-P010 | Evidence pending | Source indexed; pending independent verification |
 | PNP-P011 | Evidence pending | Source indexed; pending independent verification |
@@ -408,5 +408,19 @@ No learner SQL executed. Missing audit sections are flagged, not silently treate
 | BC-03-008 | Solved | Present / Present | No | Historical solved — evidence inspected |
 | BC-03-009 | Solved | Present / Present | No | Historical solved — evidence inspected |
 | BC-03-010 | Solved | Present / Present | No | Historical solved — evidence inspected |
+
+No learner SQL executed. Missing audit sections are flagged, not silently treated as complete.
+
+## Direct evidence follow-up — batch 6 (2026-12-01)
+
+| ID | Archived badge | Learner SQL blocks by dialect | Individual audit exists | Classification |
+|---|---|---|---|---|
+| BC-03-011 | Solved | Present / Present | No | Historical solved — evidence inspected |
+| PNP-A019 | Unsolved | Absent / Absent | No | Recorded unsolved |
+| PNP-A020 | Unsolved | Absent / Absent | No | Recorded unsolved |
+| PNP-A022 | Unsolved | Absent / Absent | No | Recorded unsolved |
+| PNP-A023 | Unsolved | Absent / Absent | No | Recorded unsolved |
+| PNP-A024 | Unsolved | Absent / Absent | No | Recorded unsolved |
+| PNP-A026 | Unsolved | Absent / Absent | Yes | Recorded unsolved |
 
 No learner SQL executed. Missing audit sections are flagged, not silently treated as complete.
