@@ -3,7 +3,7 @@
 - Primary topic: NULL-Handling
 - Difficulty: Easy (Archived source-assigned label)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Verified reattempt
+- Historical status: Verified reattempt (existing master-index status); archived solved badge and both dialect submissions inspected.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Recorded solved date: 2026-10-27.
+- Direct zero-difference predicate excludes unknown prices through NULL arithmetic and selects full-price products; SQLite LIMIT and SQL Server TOP preserve requested ordering and limit. Archived PostgreSQL reference explicitly constructs nullable discount with NULLIF and excludes missing prices. Same final rows under ordinary numeric price semantics; learner query does not explicitly materialize nullable discount as requested. Floating-point equality depends on stored types.
+- Original PDF and answer-key files not separately reopened. Static review only; no new learner solve or independent execution credited.
