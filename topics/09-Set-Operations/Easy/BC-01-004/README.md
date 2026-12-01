@@ -3,7 +3,7 @@
 - Primary topic: Set-Operations
 - Difficulty: Easy (Archive UNRATED; retained reviewer estimate)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Historical coursework reported; individual evidence pending
+- Historical status: Archived solved badge and both dialect submissions inspected; correctness not independently executed.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Recorded solved date: 2026-10-26.
+- Both dialects use three UNION ALL branches, remove NULL prices but retain zero prices, and sort by store. Archived handout reference omits ordering; saved learner query adds the archived question's explicit sort requirement. Within-store ties are unspecified. Handout provenance not independently authenticated.
+- Archive UNRATED; Easy reviewer estimate retained. Static review only; no new learner solve or independent execution credited.
