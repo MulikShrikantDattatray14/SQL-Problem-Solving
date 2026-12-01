@@ -3,7 +3,7 @@
 - Primary topic: Window-Functions
 - Difficulty: Medium (Archived practice estimate; source unrated)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original MySQL answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original MySQL answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, schema and illustrative sample inspected. Preserve whole latest order row per customer and explicit no-CTE restriction. Illustrative sample includes pending status; no delivered-only filter specified. Same-date ties and NULL dates unspecified. Retain separately from A029 because the latter permits latest-date ties and this prompt explicitly restricts CTE use.
+- Medium remains a practice estimate; shared advanced schema has no matching dataset supplied.
+- Original course materials and answer not separately reopened. No answer generated or revealed; no new learner solve credited.
