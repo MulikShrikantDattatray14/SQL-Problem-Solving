@@ -1,9 +1,9 @@
-# PNP-A007 — Product IDs that exist in products but were never ordered — set-op
+# PNP-A007 — Product IDs that exist in products but were never ordered — set-operator version
 
 - Primary topic: Set-Operations
 - Difficulty: Medium (estimated in archived advanced-volume record)
 - Source review: archived question inspected
-- Historical status: Source indexed; pending independent verification
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original MySQL answer deferred.
 
 ## Original question
 
@@ -16,3 +16,9 @@ Deferred to original course PDF/ZIP; not independently inspected. No official an
 ## My solution and attempts
 
 Pending learner submission and verification. No new learner solve credited.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, schema and illustrative sample inspected. Preserve set-operator requirement and optional source follow-up using NOT EXISTS and comparing anti-join approaches. Retain separately from PNP-P033 because schema, output and required approach differ. Full heading restored; original link preserved. Medium is a practice estimate. Original PDF and answer not separately reopened.
+- Static review only; no new learner solution generated or solve credited; no independent execution.
