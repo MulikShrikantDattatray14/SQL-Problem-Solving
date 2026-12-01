@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Recorded solved date: 2026-10-20.
+- Both archived dialect submissions present; no official solution supplied. Archived statement identifies LeetCode 1407 as Easy, though archive badge is UNRATED. Static review: LEFT JOIN preserves users without rides, grouping by user ID and name avoids merging identical names or unmatched users, COALESCE supplies zero, and tie ordering matches requirement. Source reports sample execution in SQLite; not independently repeated in this audit.
+- No new learner solve or independent execution credited.
