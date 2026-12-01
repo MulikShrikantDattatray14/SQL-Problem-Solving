@@ -3,7 +3,7 @@
 - Primary topic: NULL-Handling
 - Difficulty: Easy (Archived EASY badge; provider provenance not independently verified)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Historical solved badge 2026-10-13; archived learner and labeled reference SQL present; no new execution
+- Historical status: Archived solved badge and both dialect submissions inspected; correctness not independently executed.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,9 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Recorded solved date: 2026-10-13.
+- Both dialect submissions and archived reference inspected. CASE and COALESCE produce equivalent region labels; existing literal Unknown values join the same group as NULL values as requested. COUNT(CustomerID) equals reference COUNT(*) provided IDs are non-NULL. SQL Server repeats the grouping expression instead of using its SELECT alias. Full ten-row output, linked image and reference provenance not independently verified. Retain archived EASY badge.
+- Static review only; no new learner solve or independent execution credited.
