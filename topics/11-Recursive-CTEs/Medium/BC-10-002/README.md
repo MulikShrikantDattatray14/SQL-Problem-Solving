@@ -1,9 +1,9 @@
-# BC-10-002 — 2.Sql Find The Subtasks That Did Not Execute
+# BC-10-002 — SQL Find The Subtasks That Did Not Execute
 
 - Primary topic: Recursive-CTEs
 - Difficulty: Medium (Archive UNRATED; retained reviewer estimate)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Historical solved badge 2026-10-26; archived learner SQL; no official answer supplied
+- Historical status: Historical solved badge confirmed; recorded 2026-10-26; both dialect submissions present; no official answer supplied; correctness not independently executed.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,8 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived prompt, schema and sample inspected. Both dialects preserve bounded numbers-list and recursive sequence variants. Static review confirms subtask count 2–20, inclusive sequence 1 through count, anti-join on both IDs, tasks without executions retained and assignment sorting. SQL Server uses derived VALUES table and recursion depth within default limit. No official answer or question image supplied. Archive UNRATED; Medium retained reviewer estimate. Heading normalized.
+- Static review only; no independent SQL execution. No new learner solve credited.
