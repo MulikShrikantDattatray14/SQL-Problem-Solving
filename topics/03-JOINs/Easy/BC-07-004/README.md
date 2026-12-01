@@ -4,6 +4,7 @@
 - Difficulty: Easy (reviewer estimate; archived record UNRATED)
 - Source review: Source inspected
 - Historical status (from master index; not newly verified): Historical solved badge; archived learner SQL reported; correctness not independently tested
+- Reconciled classification: Historical solved — evidence inspected (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
@@ -14,3 +15,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `c408d6613da0b918a01de48d05eb6d03f15b585e`.
+- Recorded solved badge 2026-10-20; SQLite and SQL Server learner SQL present. No official solution supplied.
+- Static review: Self-join pairs start and end by machine and process, using the stated unique activity key; AVG of durations rounded to three decimals. SQL Server brackets delimit timestamp; numeric timestamp type required.
+- Archive UNRATED; reviewer difficulty estimate retained. Source link, topic and difficulty checked against master index and inventory. No independent execution or new learner solve credited.
