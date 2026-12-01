@@ -4,6 +4,7 @@
 - Difficulty: Easy (archived source-assigned label)
 - Source review: Source inspected
 - Historical status (from master index; not newly verified): Verified reattempt
+- Reconciled classification: Verified reattempt (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
