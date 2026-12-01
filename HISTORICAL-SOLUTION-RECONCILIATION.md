@@ -5,9 +5,9 @@ All 326 canonical source-register and topic-index records reconciled at inventor
 ## Evidence classification (conservative interim)
 
 - Verified reattempt: 6
-- Historical solved — evidence inspected: 119
+- Historical solved — evidence inspected: 126
 - Recorded unsolved: 188
-- Historical solution reported — recheck pending: 13
+- Historical solution reported — recheck pending: 6
 
 The reported-only classification is deliberately not upgraded automatically. Evidence pending includes PNP records whose source-register status is stale; these require per-record reconciliation with the actual archived document or existing individual audit. Some early canonical READMEs still lack historical audit sections (e.g. BC-0A-004 and PNP-P002). This pass does not establish full direct source or README coverage. Continue with per-record reconciliation before final totals and index changes.
 
@@ -325,13 +325,13 @@ The reported-only classification is deliberately not upgraded automatically. Evi
 | BC-0A-010 | Historical solved — evidence inspected | Historical solved badge 2026-10-13; archived SQLite/SQL Server learner SQL and labeled reference SQL present; no new execution |
 | BC-0A-011 | Historical solved — evidence inspected | Historical solved badge 2026-10-13; archived SQLite/SQL Server learner SQL and labeled reference SQL present; no new execution |
 | BC-0A-012 | Historical solved — evidence inspected | Historical solved badge 2026-10-13; archived learner SQL and labeled reference SQL present; no new execution |
-| BC-0A-013 | Historical solution reported — recheck pending | Historical solved badge 2026-10-13; archived learner SQL and reference SQL present; no new execution |
-| BC-0A-014 | Historical solution reported — recheck pending | Historical solved badge 2026-10-13; archived learner SQL and labeled reference SQL present; no new execution |
-| BC-0A-015 | Historical solution reported — recheck pending | Historical solved badge 2026-10-13; archived SQLite/SQL Server learner SQL and labeled reference SQL present; no new execution |
-| BC-0A-016 | Historical solution reported — recheck pending | Historical solved badge 2026-10-13; archived SQLite/SQL Server learner SQL and labeled reference SQL present; no new execution |
-| BC-0A-017 | Historical solution reported — recheck pending | Historical solved badge 2026-10-13; archived learner and labeled reference SQL present; no new execution |
-| BC-0A-018 | Historical solution reported — recheck pending | Historical solved badge 2026-10-13; archived learner and labeled reference SQL present; no new execution |
-| BC-0A-019 | Historical solution reported — recheck pending | Historical solved badge 2026-10-13; archived learner and labeled reference SQL present; no new execution |
+| BC-0A-013 | Historical solved — evidence inspected | Historical solved badge 2026-10-13; archived learner SQL and reference SQL present; no new execution |
+| BC-0A-014 | Historical solved — evidence inspected | Historical solved badge 2026-10-13; archived learner SQL and labeled reference SQL present; no new execution |
+| BC-0A-015 | Historical solved — evidence inspected | Historical solved badge 2026-10-13; archived SQLite/SQL Server learner SQL and labeled reference SQL present; no new execution |
+| BC-0A-016 | Historical solved — evidence inspected | Historical solved badge 2026-10-13; archived SQLite/SQL Server learner SQL and labeled reference SQL present; no new execution |
+| BC-0A-017 | Historical solved — evidence inspected | Historical solved badge 2026-10-13; archived learner and labeled reference SQL present; no new execution |
+| BC-0A-018 | Historical solved — evidence inspected | Historical solved badge 2026-10-13; archived learner and labeled reference SQL present; no new execution |
+| BC-0A-019 | Historical solved — evidence inspected | Historical solved badge 2026-10-13; archived learner and labeled reference SQL present; no new execution |
 | BC-0A-020 | Historical solution reported — recheck pending | Historical solved badge 2026-10-13; archived learner and labeled reference SQL present; no new execution |
 | BC-0A-021 | Historical solution reported — recheck pending | Historical solved badge 2026-10-13; archived SQLite/SQL Server learner SQL and labeled reference SQL present; no new execution |
 | BC-0A-022 | Historical solution reported — recheck pending | Historical solved badge 2026-10-15; archived learner SQL and labeled reference SQL present; no new execution |
@@ -633,3 +633,17 @@ No learner SQL executed. Missing audit sections are flagged, not silently treate
 | BC-0A-012 | Solved | Present / Present | No | Historical solved — evidence inspected |
 
 No learner SQL executed. Missing audit sections are flagged, not silently treated as complete.
+
+## Direct evidence follow-up — batch 22 (2026-12-01)
+
+| ID | Archived badge | Learner SQL blocks by dialect | Individual audit exists | Classification |
+|---|---|---|---|---|
+| BC-0A-013 | Solved | Present / Present | No | Historical solved — evidence inspected |
+| BC-0A-014 | Solved | Present / Present | No | Historical solved — evidence inspected |
+| BC-0A-015 | Solved | Present / Present | No | Historical solved — evidence inspected |
+| BC-0A-016 | Solved | Present / Present | No | Historical solved — evidence inspected |
+| BC-0A-017 | Solved | Present / Present | Yes | Historical solved — evidence inspected |
+| BC-0A-018 | Solved | Present / Present | Yes | Historical solved — evidence inspected |
+| BC-0A-019 | Solved | Present / Present | Yes | Historical solved — evidence inspected |
+
+All seven archived documents contain labeled reference SQL. No learner SQL executed. Missing audit sections are flagged, not silently treated as complete.
