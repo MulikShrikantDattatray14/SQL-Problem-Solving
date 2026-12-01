@@ -3,7 +3,7 @@
 - Primary topic: Window-Functions
 - Difficulty: Medium (Archived practice estimate; source unrated)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original MySQL answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original MySQL answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,8 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived prompt, schema and sample inspected. Preserve company-wide salary percentile position; illustrative sample uses ascending salary and fractional percentile rank 0, 0.5, 1. Tie handling, NULL salary and singleton population are not specified in the short prompt. Retain separately from A055 because percentile rank and inclusive cumulative share differ. Medium remains a practice estimate; shared advanced schema has no matching dataset supplied.
+- No recorded solved date or learner submission in either dialect. Original PDF and MySQL answer not separately reopened. No new learner solve credited.
