@@ -3,7 +3,7 @@
 - Primary topic: Window-Functions
 - Difficulty: Medium (Archived practice estimate; source unrated)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original MySQL answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original MySQL answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, shared schema and illustrative sample inspected. Preserve second-most-recent order per customer; illustrative sample excludes the customer with only one order. Equal order dates, NULL dates and status filters are unspecified. Retain separately from A061 because selecting the second order differs from comparing the latest order amount to its predecessor.
+- Medium remains a practice estimate, not source-assigned difficulty. Shared advanced schema has no matching dataset supplied.
+- Original PDF and MySQL answer not separately reopened. No answer generated or revealed; no new learner solve credited.
