@@ -3,7 +3,7 @@
 - Primary topic: Advanced-Business-Analytics
 - Difficulty: Hard (Archived source-assigned label)
 - Source review: Source inspected
-- Historical status (from master index; not newly verified): Source not-solved badge; learner SQL pending; original PDF/ZIP answer deferred
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original PDF/ZIP answer deferred.
 
 ## Original question and solution provenance
 
@@ -14,3 +14,10 @@ The original question, schema, examples and any archived solutions remain in the
 ## My solution and attempts
 
 Existing historical work remains in the linked source. No new learner submission, execution or solve is credited by this folder creation. Save future learner submissions and review evidence here separately.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, schema and illustrative sample inspected. Preserve registered customers with at least one order, recency in days anchored to MAX(OrderDate), frequency and monetary totals, three 1–5 quintile scores with 5 best (lower recency is better), identical metric values receiving identical scores, and first-match precedence: Champions R>=4 F>=4 M>=4; Loyal R>=3 F>=4; New or promising R>=4 F<=2; At risk R<=2 F>=3; Hibernating R<=2 F<=2; Needs attention otherwise. Sample gives all identical frequencies score 1 and distinct recency/monetary scores 1–5; exact tie-preserving quintile algorithm beyond sample, NULL amounts/dates and final ordering unspecified. Retain separately from A069 spend quartiles and P085 win-back events.
+- Hard is source-assigned in the archived record.
+- Original PDF/ZIP and answer not separately reopened. No answer generated or revealed; no new learner solve credited.
