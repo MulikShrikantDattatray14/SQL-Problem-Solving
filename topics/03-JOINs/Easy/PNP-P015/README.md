@@ -4,6 +4,7 @@
 - Difficulty: Easy (source-stated in commerce volume)
 - Source review: inspected archived question record in preceding batch
 - Historical status: Previously solved baseline
+- Reconciled classification: Historical solved — evidence inspected (metadata; no new execution credited)
 
 ## Original question and official solution
 
@@ -14,3 +15,10 @@ Original paid-course material is referenced, not republished. Source-attributed 
 ## My solution and attempts
 
 Historical evidence remains in the linked record. New learner submissions, corrections and test evidence will be stored here separately after practice. No new solve credited.
+
+## Historical evidence audit — 2026-12-01
+
+- Archived source blob: `1a7920340ec3b70b7c84d429c0c334d11c0e6e55`.
+- Recorded solved badge 2026-10-27; SQLite and SQL Server learner SQL and source-labeled reference SQL present. Original provider material not independently authenticated in this pass.
+- Static review: LEFT JOIN with COUNT(ProductID) preserves empty categories with zero count; sorting matches reference.
+- Source link, primary topic and difficulty checked against master index and canonical inventory. No independent execution or new learner solve credited.
