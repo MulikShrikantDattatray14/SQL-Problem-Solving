@@ -4,6 +4,7 @@
 - Difficulty: Easy (Archived practice estimate; source unrated)
 - Source review: Source inspected
 - Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original MySQL answer deferred.
+- Reconciled classification: Recorded unsolved (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
