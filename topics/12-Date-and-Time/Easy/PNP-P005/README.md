@@ -4,6 +4,7 @@
 - Difficulty: Easy (Archived source-assigned label)
 - Source review: Source inspected
 - Historical status: Verified reattempt retained; archived solved badge confirmed, recorded 2026-10-27; both dialect submissions and archived PostgreSQL reference present.
+- Reconciled classification: Verified reattempt (metadata; no new execution credited)
 
 ## Original question and solution provenance
 
