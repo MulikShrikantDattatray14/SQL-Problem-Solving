@@ -3,7 +3,7 @@
 - Primary topic: Subqueries
 - Difficulty: Hard (source-stated)
 - Source review: archived question inspected
-- Historical status: Source indexed; pending independent verification
+- Historical status: Archived NOT SOLVED YET badge confirmed; both learner submissions pending; original PDF/ZIP answer deferred.
 
 ## Original question
 
@@ -16,3 +16,9 @@ Deferred to original course PDF/ZIP; not independently inspected. No official an
 ## My solution and attempts
 
 Pending learner submission and verification. No new learner solve credited.
+
+## Historical evidence audit — 2026-12-01
+
+- No recorded solved date or learner submission in either dialect.
+- Archived prompt, three-table schema and compact illustrative example inspected. Preserve sub-category grain, first purchase per customer, full 90-day observation window anchored to latest dataset OrderDate, later-day repeat within 90 days, minimum 30 eligible buyers, distinct customer counts and descending two-decimal repurchase rate. Sample uses ranges to represent underlying individual rows; not a full dataset execution.
+- Source-assigned Hard difficulty retained. Original PDF and ZIP answer not separately reopened. No answer generated or revealed; no new learner solve credited.
